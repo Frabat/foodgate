@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/09-transcript-proviamo-per-la-primissima-volta-il-fastfood-di-cicciogamer-oddio-siamo-rimasti-verament/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/09-transcript-proviamo-per-la-primissima-volta-il-fastfood-di-cicciogamer-oddio-siamo-rimasti-verament/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # PROVIAMO PER LA PRIMISSIMA VOLTA IL FASTFOOD DI CICCIOGAMER - ODDIO SIAMO RIMASTI VERAMENTE DELUSI? 
 
-- **Uploader:** Riccardo Dose
+- **Canale:** Riccardo Dose
 - **URL:** https://www.youtube.com/watch?v=3-A4A5SX-hU
-- **Duration:** 38:54
-- **Playlist index:** 9
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 38:54
+- **Posizione nella playlist:** 9
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Amici, buongiorno. Guardate quanto è bello il mio la Bubi. Oggi io e il signor Dani Nelson stiamo prendendo un treno diretto per Roma perché lo sgarro di oggi sarà a Roma. Vi dico solo che sarà uno sgarro molto importante, non aggiungo altro. direttamente >> da >> da Dublino. >> Da Dublino. Prendi anche uno scudo. >> Ragazzi, stiamo partendo. Ancora non ho detto dove stiamo andando. Buongiorno. Wcon. Ve lo dico io. Stiamo andando. >> Tanto c'è scritto sul titolo di Keope. >> C'è scritto sul titolo. Ogni volta diciamo non non diciamo non diciamo niente e c'è scritto sul titolo. È così la vita >> è così. >> Eccoci qua. Che rumore fa? Fai >> sio forti oggi. >> È straniss è un po' vattato. Ragazzi, siamo appena arrivati a Roma. Abbiamo preso una macchina a caso a noleggio per evitare €80 di taxi, dato che c'è anche il giubileo. >> Quindi i prezzi >> pensate che appena scesi dalla stazione stiamo andando direttamente dove >> dove >> a provare il fast food di Ciccio Gamer. Vamos.
 

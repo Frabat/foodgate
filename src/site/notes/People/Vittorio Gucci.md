@@ -1,21 +1,21 @@
 ---
-{"dg-publish":true,"permalink":"/people/vittorio-gucci/","tags":["person","gucci","21-agency"],"dg-note-properties":{"type":"person","aliases":["Vito Plescia","Gucci","Food King"],"role":"Sandwich maker, TV personality","tags":["person","gucci","21-agency"]}}
+{"dg-publish":true,"permalink":"/people/vittorio-gucci/","tags":["person","gucci","21-agency"],"noteIcon":"","dg-note-properties":{"type":"person","aliases":["Vito Plescia","Gucci","Food King"],"role":"Panino-maker, personaggio televisivo","tags":["person","gucci","21-agency"]}}
 ---
 
 # Vittorio Gucci
 
-## Bio
-Sandwich maker and TV personality, formerly of Food Network's "Il Panino Perfetto". He runs [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] on Viale Bligny in Milan and is a client of [[Companies/21 Agency\|21 Agency]].
+## Biografia
+Panino-maker e personaggio televisivo, in passato nel programma "Il Panino Perfetto" di Food Network. Gestisce [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] in Viale Bligny a Milano ed è cliente di [[Companies/21 Agency\|21 Agency]].
 
-Sandwich maker / creator, ex Food Network "Il Panino Perfetto". Legal name very likely **Vito Plescia** (registry birth data matches the transcripts) → owns 90% of [[Companies/V.G. Food Image S.r.l.\|V.G. Food Image S.r.l.]].
+Panino-maker / creator, ex "Il Panino Perfetto" di Food Network. Il nome anagrafico è molto probabilmente **Vito Plescia** (i dati di nascita del registro corrispondono alle trascrizioni) → detiene il 90% di [[Companies/V.G. Food Image S.r.l.\|V.G. Food Image S.r.l.]].
 
-## Business
-- [[Venues/Il Panino Perfetto\|Il Panino Perfetto]], Viale Bligny, Milan (opened ~Sep 2025); claims 400 sandwiches/day (video 13); plans Palermo, Turin, Padua.
-- Earlier Milan shop closed; ex-employee alleges unpaid wages and suppliers (video 15) — claim.
-- Masterclass with Rio Mare at Metro (video 14).
+## Attività
+- [[Venues/Il Panino Perfetto\|Il Panino Perfetto]], Viale Bligny, Milano (aperto circa a set 2025); dichiara 400 panini al giorno (video 13); progetti per Palermo, Torino, Padova.
+- Il precedente locale milanese ha chiuso; un ex dipendente denuncia stipendi e fornitori non pagati (video 15) — affermazione.
+- Masterclass con Rio Mare da Metro (video 14).
 
-## Role in the saga
-- Client of [[Companies/21 Agency\|21 Agency]]; praised [[Venues/Space Patty\|Space Patty]] saying he didn't know the owners → [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]].
-- Attacked [[People/CiccioGamer89\|CiccioGamer89]] (video 13), clashed with [[People/Franchino Er Criminale\|Franchino Er Criminale]] (refused table, video 15).
-- 30 Apr 2026: public apology to Ciccio on TikTok (video 34).
-- Collabs with [[People/Secondo Luca\|Secondo Luca]] ([[Venues/Melo Rosso\|Melo Rosso]]) questioned as staged/undisclosed (videos 14, 20, 26).
+## Ruolo nella vicenda
+- Cliente di [[Companies/21 Agency\|21 Agency]]; ha elogiato [[Venues/Space Patty\|Space Patty]] dicendo di non conoscerne i proprietari → [[Topics/21 Agency conflict of interest\|Conflitto di interessi di 21 Agency]].
+- Ha attaccato [[People/CiccioGamer89\|CiccioGamer89]] (video 13), si è scontrato con [[People/Franchino Er Criminale\|Franchino Er Criminale]] (tavolo negato, video 15).
+- 30 apr 2026: scuse pubbliche a Ciccio su TikTok (video 34).
+- Le collaborazioni con [[People/Secondo Luca\|Secondo Luca]] ([[Venues/Melo Rosso\|Melo Rosso]]) messe in dubbio perché ritenute costruite/non dichiarate (video 14, 20, 26).

@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/people/cristian-traviglia/","tags":["person","ciccio"],"dg-note-properties":{"type":"person","aliases":[],"role":"Founder/CEO of IDNTT","tags":["person","ciccio"]}}
+{"dg-publish":true,"permalink":"/people/cristian-traviglia/","tags":["person","ciccio"],"noteIcon":"","dg-note-properties":{"type":"person","aliases":[],"role":"Fondatore/CEO di IDNTT","tags":["person","ciccio"]}}
 ---
 
 # Cristian Traviglia
 
-## Bio
-Founder and CEO of [[Companies/IDNTT SA\|IDNTT SA]], according to [[People/Robugin\|Robugin]] (video 34). He has no other role in the saga. The spelling of his name is unconfirmed.
+## Biografia
+Fondatore e CEO di [[Companies/IDNTT SA\|IDNTT SA]], secondo [[People/Robugin\|Robugin]] (video 34). Non ha altri ruoli nella vicenda. La grafia del nome non è confermata.
 
-Founder, CEO and controlling shareholder of [[Companies/IDNTT SA\|IDNTT SA]] per [[People/Robugin\|Robugin]] (video 34). Spelling uncertain. Not otherwise in the saga.
+Fondatore, CEO e azionista di controllo di [[Companies/IDNTT SA\|IDNTT SA]] secondo [[People/Robugin\|Robugin]] (video 34). Grafia incerta. Per il resto non compare nella vicenda.

@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/people/angelo-masullo/","tags":["person","channel"],"dg-note-properties":{"type":"person","aliases":["Masullo"],"role":"Creator","tags":["person","channel"]}}
+{"dg-publish":true,"permalink":"/people/angelo-masullo/","tags":["person","channel"],"noteIcon":"","dg-note-properties":{"type":"person","aliases":["Masullo"],"role":"Creator","tags":["person","channel"]}}
 ---
 
 # Angelo Masullo
 
-## Bio
-Content creator. In this saga he appears only as co-host of [[People/CavernaRewinD\|CavernaRewinD]]'s reaction to the CiccioGamer89 vs Giulia Crossbow clash (video 07).
+## Biografia
+Content creator. In questa vicenda compare solo come co-conduttore della reaction di [[People/CavernaRewinD\|CavernaRewinD]] allo scontro tra CiccioGamer89 e Giulia Crossbow (video 07).
 
-Co-reacted with [[People/CavernaRewinD\|CavernaRewinD]] (video 07).
+Ha fatto la reaction insieme a [[People/CavernaRewinD\|CavernaRewinD]] (video 07).

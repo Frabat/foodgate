@@ -1,23 +1,23 @@
 ---
-{"dg-publish":true,"permalink":"/people/riccardo-dose/","tags":["person","space-patty","21-agency"],"dg-note-properties":{"type":"person","aliases":["Dose","Riccardo Dose"],"role":"YouTuber, co-founder of Space Patty","tags":["person","space-patty","21-agency"]}}
+{"dg-publish":true,"permalink":"/people/riccardo-dose/","tags":["person","space-patty","21-agency"],"noteIcon":"","dg-note-properties":{"type":"person","aliases":["Dose","Riccardo Dose"],"role":"YouTuber, cofondatore di Space Patty","tags":["person","space-patty","21-agency"]}}
 ---
 
 # Riccardo Dose
 
 ![riccardo-dose.jpg\|200](/img/user/Assets/people/riccardo-dose.jpg)
 
-## Bio
-Italian YouTuber and entrepreneur, and director of [[Companies/DND S.r.l.\|DND S.r.l.]] through his production company [[Companies/Dose S.r.l.\|Dose S.r.l.]]. He co-founded [[Venues/Space Patty\|Space Patty]] with [[People/Dadda\|Dadda]], and his ties to [[Companies/21 Agency\|21 Agency]] became one of the saga's main threads.
+## Biografia
+YouTuber e imprenditore italiano, amministratore di [[Companies/DND S.r.l.\|DND S.r.l.]] tramite la sua società di produzione [[Companies/Dose S.r.l.\|Dose S.r.l.]]. Ha cofondato [[Venues/Space Patty\|Space Patty]] con [[People/Dadda\|Dadda]], e i suoi legami con [[Companies/21 Agency\|21 Agency]] sono diventati uno dei filoni principali della vicenda.
 
-YouTuber, co-founder of [[Venues/Space Patty\|Space Patty]] with [[People/Dadda\|Dadda]].
+YouTuber, cofondatore di [[Venues/Space Patty\|Space Patty]] con [[People/Dadda\|Dadda]].
 
-## Business
-- Director of [[Companies/DND S.r.l.\|DND S.r.l.]]; holds 34% via [[Companies/Dose S.r.l.\|Dose S.r.l.]] (registry).
-- Dose S.r.l.: his production company, >€1M turnover claimed (video 16).
-- Claimed 40% of [[Companies/21 Agency\|21 Agency]] (video 16) → later admitted not yet bought; Dubai company (videos 24, 27).
+## Attività
+- Amministratore di [[Companies/DND S.r.l.\|DND S.r.l.]]; detiene il 34% tramite [[Companies/Dose S.r.l.\|Dose S.r.l.]] (registro).
+- Dose S.r.l.: la sua società di produzione, fatturato dichiarato >1 M€ (video 16).
+- Ha affermato di avere il 40% di [[Companies/21 Agency\|21 Agency]] (video 16) → poi ha ammesso che non l'aveva ancora acquistato; società di Dubai (video 24, 27).
 
-## Role in the saga
-- Reviewed [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] (video 09) and visited it (video 11).
-- Video 16: revealed he owns "three businesses"; presented Space Patty as "io e Dadda" — [[People/Nicolas Zappella\|Nicolas Zappella]] is also a 33% partner → [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]].
-- Answered the scandals live at [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]] (video 27).
-- Reviewed [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] with Dadda (video 28) — meal offered free, no ADV label (claim).
+## Ruolo nella vicenda
+- Ha recensito [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] (video 09) e lo ha visitato (video 11).
+- Video 16: ha rivelato di possedere "tre attività"; ha presentato Space Patty come "io e Dadda" — [[People/Nicolas Zappella\|Nicolas Zappella]] è anch'egli socio al 33% → [[Topics/21 Agency conflict of interest\|Conflitto di interessi di 21 Agency]].
+- Ha risposto in diretta agli scandali a [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]] (video 27).
+- Ha recensito [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] con Dadda (video 28) — pasto offerto gratis, nessuna indicazione ADV (affermazione).

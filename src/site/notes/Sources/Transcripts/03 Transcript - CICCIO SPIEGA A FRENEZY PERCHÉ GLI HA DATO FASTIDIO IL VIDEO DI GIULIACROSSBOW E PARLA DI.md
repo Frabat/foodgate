@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/03-transcript-ciccio-spiega-a-frenezy-perche-gli-ha-dato-fastidio-il-video-di-giuliacrossbow-e-parla-di/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/03-transcript-ciccio-spiega-a-frenezy-perche-gli-ha-dato-fastidio-il-video-di-giuliacrossbow-e-parla-di/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # CICCIO SPIEGA A FRENEZY PERCHÉ GLI HA DATO FASTIDIO IL VIDEO DI GIULIACROSSBOW E PARLA DI FRANCHINO
 
-- **Uploader:** In quel di Twitch
+- **Canale:** In quel di Twitch
 - **URL:** https://www.youtube.com/watch?v=wPQ31CGKR3k
-- **Duration:** 27:26
-- **Playlist index:** 3
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 27:26
+- **Posizione nella playlist:** 3
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:01]** Secondo me bisogna avere delle priorità, degli obiettivi. Cioè se tu adesso c'hai principalmente l'obiettivo dell'amburgheria o quello che è inevitabilmente uno deve sta un po' più tranquillo con le live, che non significa non farle, ma significa farle magari di durata inferiore rispetto a quelle che facevi prima o con meno frequenza rispetto a quelle che facevi prima. No, ma deve essere tutto Ma tutto un equilibrio, no? Quello ci sta. Deve essere tutto un equilibrio perché proprio fisicamente se io sto in hamburgeria non posso essere qua, cioè proprio impossibile. Però a prescindere da quello, perché io non c'ho problemi su quello, perché io mi diverto a fare tutto, senò non lo farei, ma è proprio che uno io cerco di essere un po' più sereno, cioè è impossibile, però è il mio obiettivo, però non è una cosa che che posso avere in questo momento, cioè lo so, non ne sono ti faccio un esempio stupido, poi oh, ci sono anche de a volte uno riesce a coinciliare tutte e due le cose. Ad esempio, su io ti butto un'idea lì. Se
 

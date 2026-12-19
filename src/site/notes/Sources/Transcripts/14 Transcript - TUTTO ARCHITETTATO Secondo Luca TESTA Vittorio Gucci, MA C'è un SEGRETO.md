@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/14-transcript-tutto-architettato-secondo-luca-testa-vittorio-gucci-ma-c-e-un-segreto/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/14-transcript-tutto-architettato-secondo-luca-testa-vittorio-gucci-ma-c-e-un-segreto/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # TUTTO ARCHITETTATO? Secondo Luca "TESTA" Vittorio Gucci, MA C'è un SEGRETO... 🤫
 
-- **Uploader:** DBG Archives
+- **Canale:** DBG Archives
 - **URL:** https://www.youtube.com/watch?v=a_26lQTmy1k
-- **Duration:** 43:47
-- **Playlist index:** 14
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 43:47
+- **Posizione nella playlist:** 14
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Io vorrei fare il secondo segmento di questa live, se è possibile, andando a indagare proprio, scusate, raga, mi rendo conto che sta settimana è stata molto monotematica, però mi sento un po' ritornato ai periodi della panineria di Ciccio, cioè in realtà mi fa piacere perché è ritornato un mezzo monografico il canale e sono contento. Io vorrei rimettere alla prova, tramite il video di secondo Luca, la collab di Vittorio Gucci con Ayotos, visto che mi sembra che il percorso da Villen sia delineato. Abbiamo notato il fatto che anche lui va a collaborare. Allora, aspettate, adesso ve lo cerco. Secondo Luca Aio Tacos. che tra l'altro vi ricordo, vi ricordo, aspettate, adesso ve lo ve lo apro così vi faccio vedere tutto. Se vedete e lui l'aveva già provato e mi pare che sto video l'abbiamo visto, però non so se è più su YouTube e non gli era piaciuto
 

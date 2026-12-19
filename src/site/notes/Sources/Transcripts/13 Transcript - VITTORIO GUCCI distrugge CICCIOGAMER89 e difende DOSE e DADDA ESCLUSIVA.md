@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/13-transcript-vittorio-gucci-distrugge-cicciogamer-89-e-difende-dose-e-dadda-esclusiva/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/13-transcript-vittorio-gucci-distrugge-cicciogamer-89-e-difende-dose-e-dadda-esclusiva/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # 🍔VITTORIO GUCCI distrugge CICCIOGAMER89 e difende DOSE e DADDA | 🚨ESCLUSIVA
 
-- **Uploader:** Senza Luci
+- **Canale:** Senza Luci
 - **URL:** https://www.youtube.com/watch?v=kBdDcx_mkp4
-- **Duration:** 1:01:32
-- **Playlist index:** 13
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 1:01:32
+- **Posizione nella playlist:** 13
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Vittorio Gucci smaschera tutti i food blogger d'Italia, è venuto qui al Senza luci a raccontarci la verità, quindi mi raccomando Vittorio, cosa possiamo chiedere? Mettete punti hype e seguite senza luci, perché anche voi, come me, mangiate tutto tra due fette di pane. Buonasera senza luci da luna in poi. Buonasera al comandante, al mio papà Emanuele Pantano. Canella cannella giovane italiano in alto la buonasera. Buonasera Italia.
 

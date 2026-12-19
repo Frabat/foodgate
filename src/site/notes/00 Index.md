@@ -1,32 +1,32 @@
 ---
-{"dg-publish":true,"permalink":"/00-index/","tags":["index","gardenEntry"],"dg-note-properties":{"type":"index","tags":["index","gardenEntry"]}}
+{"dg-publish":true,"permalink":"/00-index/","tags":["index","gardenEntry"],"noteIcon":"","dg-note-properties":{"type":"index","tags":["index","gardenEntry"]}}
 ---
 
-# Norimburger — Food Gate notebook
+# Norimburger — Quaderno sul Food Gate
 
-Research notebook on the 2025–2026 Italian food-influencer saga, built from 34 videos (YouTube playlist "Norimburger"), their transcripts, and official registry extracts.
+Quaderno di ricerca sulla vicenda dei food influencer italiani del 2025–2026, costruito a partire da 34 video (playlist YouTube "Norimburger"), dalle relative trascrizioni e da visure camerali ufficiali.
 
-## Start here
-- [[Topics/Food Gate\|Food Gate]] — overview of the arcs
-- [[Timeline\|Timeline]] — dated events
-- [[Registry/Registry analysis\|Registry analysis]] — what the business register confirms/contradicts (with ownership map)
-- [[Registry/Registry requests\|Registry requests]] — what to order next
-- [[Other names\|Other names]] — glossary of minor people & brands
+## Da dove iniziare
+- [[Topics/Food Gate\|Food Gate]] — panoramica dei filoni
+- [[Timeline\|Cronologia]] — eventi datati
+- [[Registry/Registry analysis\|Analisi del registro]] — cosa conferma o smentisce il registro delle imprese (con mappa delle proprietà)
+- [[Registry/Registry requests\|Richieste al registro]] — cosa richiedere in seguito
+- [[Other names\|Altri nomi]] — glossario di persone e marchi minori
 
-## Topics
+## Temi
 [[Topics/Legal threat against Franchino\|Legal threat against Franchino]] · [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]] · [[Topics/Undisclosed advertising\|Undisclosed advertising]] · [[Topics/Secondo Luca vs Franchino\|Secondo Luca vs Franchino]] · [[Topics/Habibi controversy\|Habibi controversy]] · [[Topics/Fake reviews\|Fake reviews]]
 
-## Key companies
+## Società principali
 [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]] · [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]] · [[Companies/In-Sane S.r.l.\|In-Sane S.r.l.]] · [[Companies/Kuiri S.r.l.\|Kuiri S.r.l.]] · [[Companies/IDNTT SA\|IDNTT SA]] · [[Companies/Cicciogamer89 S.r.l.s.\|Cicciogamer89 S.r.l.s.]] · [[Companies/DND S.r.l.\|DND S.r.l.]] · [[Companies/Dose S.r.l.\|Dose S.r.l.]] · [[Companies/10 S.r.l.\|10 S.r.l.]] · [[Companies/V.G. Food Image S.r.l.\|V.G. Food Image S.r.l.]] · [[Companies/21 Agency\|21 Agency]]
 
-## Key people
+## Persone principali
 [[People/CiccioGamer89\|CiccioGamer89]] · [[People/Giulia Crossbow\|Giulia Crossbow]] · [[People/Franchino Er Criminale\|Franchino Er Criminale]] · [[People/Riccardo Dose\|Riccardo Dose]] · [[People/Dadda\|Dadda]] · [[People/Nicolas Zappella\|Nicolas Zappella]] · [[People/Vittorio Gucci\|Vittorio Gucci]] · [[People/Habibi\|Habibi]] · [[People/Secondo Luca\|Secondo Luca]] · [[People/Charlotte Matteini\|Charlotte Matteini]] · [[People/Marco Gentile\|Marco Gentile]]
 
-## Venues
+## Locali
 [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] · [[Venues/Space Patty\|Space Patty]] · [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] · [[Venues/Habibi restaurant\|Habibi restaurant]] · [[Venues/Franchino's trattoria\|Franchino's trattoria]] · [[Venues/Il Tubo\|Il Tubo]]
 
 ## Videos
-| # | Video | Channel |
+| # | Video | Canale |
 |---|---|---|
 | 01 | [[Videos/01 - PROVO il FAST FOOD di CiccioGamer89 con KODOMO\|PROVO il FAST FOOD di CiccioGamer89 con KODOMO]] | [[People/Giulia Crossbow\|Giulia Crossbow]] |
 | 02 | [[Videos/02 - REAGISCO A PROVO il FAST FOOD di CiccioGamer89\|REAGISCO A PROVO il FAST FOOD di CiccioGamer89]] | [[People/CiccioGamer89\|CiccioGamer89]] |
@@ -63,15 +63,15 @@ Research notebook on the 2025–2026 Italian food-influencer saga, built from 34
 | 33 | [[Videos/33 - ANDIAMO da HABIBI per un CONFRONTO FACCIA a FACCIA! la confessione\|ANDIAMO da HABIBI per un CONFRONTO FACCIA a FACCIA! la confe]] | [[People/Senza Luci\|Senza Luci]] |
 | 34 | [[Videos/34 - La folle spirale dei food influencer italiani\|La folle spirale dei food influencer italiani]] | [[People/Robugin\|Robugin]] |
 
-Video 35 of the playlist is private (no transcript).
+Il video 35 della playlist è privato (nessuna trascrizione).
 
-## Conventions
-- **Claims vs facts:** statements from videos are attributed claims; `verified: registry` in frontmatter = confirmed by a visura.
-- Transcripts are YouTube auto-captions — names often misspelled.
-- Personal tax codes / home addresses deliberately omitted (see PDFs in `Sources/Visure`).
-- Link names: [[_Canonical names\|_Canonical names]].
+## Convenzioni
+- **Affermazioni e fatti:** le dichiarazioni tratte dai video sono affermazioni attribuite; `verified: registry` nel frontmatter = confermato da una visura.
+- Le trascrizioni sono sottotitoli automatici di YouTube — i nomi sono spesso scritti in modo errato.
+- Codici fiscali personali e indirizzi di residenza omessi deliberatamente (vedi i PDF in `Sources/Visure`).
+- Nomi dei link: [[_Canonical names\|Nomi canonici]].
 
-## Dataview (optional plugin)
+## Dataview (plugin opzionale)
 ```dataview
 TABLE legal_form, founded, verified FROM "Companies" SORT file.name
 ```

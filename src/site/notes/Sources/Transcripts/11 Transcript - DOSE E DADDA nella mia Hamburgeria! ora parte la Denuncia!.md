@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/11-transcript-dose-e-dadda-nella-mia-hamburgeria-ora-parte-la-denuncia/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/11-transcript-dose-e-dadda-nella-mia-hamburgeria-ora-parte-la-denuncia/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # DOSE E DADDA nella mia Hamburgeria! ora parte la Denuncia!
 
-- **Uploader:** CiccioGamer89
+- **Canale:** CiccioGamer89
 - **URL:** https://www.youtube.com/watch?v=wafxCBWPVvU
-- **Duration:** 41:28
-- **Playlist index:** 11
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 41:28
+- **Posizione nella playlist:** 11
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Tra l'altro, no, io voglio dire una cosa, ma sotto i commenti di Dadda e di Dose, amo Ciccio Varage Bait, va, ma perché vi Ma quanto sperate che possa succedere una roba del genere? Ma signori Akuna Matata, ben ritrovati dal vostro Cicciogamer 89 sul primo canale con una nuova reaction. Prima di iniziare vi voglio ricordare che ho il mio terzo canale YouTube, Ciccio Reaction 89. Quindi se ti piacciono le reaction, se mi vuoi vedere vedere dei video a mia volta, che fai, non ti iscrivi? L'iscrizione è gratuita? Che fai? Te ne privi, non te ne puoi privare. Ciccio Reaction 89, mi avete chiesto veramente in tantissimi di guardare. Proviamo per la primissima volta il fast food di Ciccio Gamer. Oddio, siamo rimasti veramente delusi. Allora, sta roba che giustamente per fare visualizzazioni uno deve sempre utilizzare aggettivi negativi. Eh, ragazzi, questo è l'internet attuale.
 

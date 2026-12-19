@@ -1,17 +1,17 @@
 ---
-{"dg-publish":true,"permalink":"/people/secondo-luca/","tags":["person","luca"],"dg-note-properties":{"type":"person","aliases":["Luca De Martino","Luca"],"role":"Chef, consultant, creator","tags":["person","luca"]}}
+{"dg-publish":true,"permalink":"/people/secondo-luca/","tags":["person","luca"],"noteIcon":"","dg-note-properties":{"type":"person","aliases":["Luca De Martino","Luca"],"role":"Chef, consulente, creator","tags":["person","luca"]}}
 ---
 
 # Secondo Luca
 
 ![secondo-luca.jpg\|200](/img/user/Assets/people/secondo-luca.jpg)
 
-## Bio
-Luca De Martino, restaurateur and chef with about twenty years' experience. He describes his channel as honest food reviews where judgement "can't be bought". He runs [[Venues/Pro Kitchen\|Pro Kitchen]] and had a long feud with [[People/Franchino Er Criminale\|Franchino Er Criminale]] and [[People/DBG\|DBG]].
+## Biografia
+Luca De Martino, ristoratore e chef con circa vent'anni di esperienza. Descrive il suo canale come recensioni di cibo oneste in cui il giudizio "non si compra". Gestisce [[Venues/Pro Kitchen\|Pro Kitchen]] e ha avuto una lunga faida con [[People/Franchino Er Criminale\|Franchino Er Criminale]] e [[People/DBG\|DBG]].
 
-Luca De Martino, chef/consultant/creator; business [[Venues/Pro Kitchen\|Pro Kitchen]] (private dinners, catering, consulting).
+Luca De Martino, chef/consulente/creator; attività [[Venues/Pro Kitchen\|Pro Kitchen]] (cene private, catering, consulenza).
 
-- Face-to-face with [[People/Habibi\|Habibi]] (video 08), "Habibi ha fatto il bullo?" (video 10).
-- Collabs with [[People/Vittorio Gucci\|Vittorio Gucci]] ([[Venues/Melo Rosso\|Melo Rosso]], Ayo Tacos, Rio Mare/Metro masterclass) — accused of undisclosed/paid content.
-- Denies being part of [[Companies/21 Agency\|21 Agency]].
-- Feud with [[People/Franchino Er Criminale\|Franchino Er Criminale]] / [[People/DBG\|DBG]] → [[Topics/Secondo Luca vs Franchino\|Secondo Luca vs Franchino]].
+- Faccia a faccia con [[People/Habibi\|Habibi]] (video 08), "Habibi ha fatto il bullo?" (video 10).
+- Collaborazioni con [[People/Vittorio Gucci\|Vittorio Gucci]] ([[Venues/Melo Rosso\|Melo Rosso]], Ayo Tacos, masterclass Rio Mare/Metro) — accusato di contenuti non dichiarati/a pagamento.
+- Nega di far parte di [[Companies/21 Agency\|21 Agency]].
+- Faida con [[People/Franchino Er Criminale\|Franchino Er Criminale]] / [[People/DBG\|DBG]] → [[Topics/Secondo Luca vs Franchino\|Secondo Luca contro Franchino]].

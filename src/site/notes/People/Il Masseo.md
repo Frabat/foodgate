@@ -1,12 +1,12 @@
 ---
-{"dg-publish":true,"permalink":"/people/il-masseo/","tags":["person","reviewer"],"dg-note-properties":{"type":"person","aliases":["Masseo"],"role":"Food creator","tags":["person","reviewer"]}}
+{"dg-publish":true,"permalink":"/people/il-masseo/","tags":["person","reviewer"],"noteIcon":"","dg-note-properties":{"type":"person","aliases":["Masseo"],"role":"Food creator","tags":["person","reviewer"]}}
 ---
 
 # Il Masseo
 
 ![il-masseo.jpg\|200](/img/user/Assets/people/il-masseo.jpg)
 
-## Bio
-Food creator ("ilMasseo") listed in the AGCOM creator register (channel description). He took part in [[People/Senza Luci\|Senza Luci]]'s blind test of the Food Gate sandwiches.
+## Biografia
+Food creator ("ilMasseo") presente nel registro dei creator AGCOM (descrizione del canale). Ha partecipato al test alla cieca di [[People/Senza Luci\|Senza Luci]] sui panini del Food Gate.
 
-Guest at [[People/Senza Luci\|Senza Luci]]'s blind test of the Food Gate sandwiches (video 32); in [[People/Franchino Er Criminale\|Franchino Er Criminale]]'s creator agency (video 20).
+Ospite del test alla cieca di [[People/Senza Luci\|Senza Luci]] sui panini del Food Gate (video 32); nell'agenzia di creator di [[People/Franchino Er Criminale\|Franchino Er Criminale]] (video 20).

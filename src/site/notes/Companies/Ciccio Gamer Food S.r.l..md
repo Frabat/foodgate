@@ -1,33 +1,33 @@
 ---
-{"dg-publish":true,"permalink":"/companies/ciccio-gamer-food-s-r-l/","tags":["company","ciccio","verified"],"dg-note-properties":{"type":"company","aliases":["Cicciogamerfood","CICCIOGAMERFOOD S.R.L.","Ciccio Gamer Food 89 srl"],"legal_form":"S.r.l.","registry":"CCIAA Milano Monza Brianza Lodi","rea":"MI-2743777","vat":"13789120964","founded":"2024-10-08","status":"active","verified":"registry","tags":["company","ciccio","verified"]}}
+{"dg-publish":true,"permalink":"/companies/ciccio-gamer-food-s-r-l/","tags":["company","ciccio","verified"],"noteIcon":"","dg-note-properties":{"type":"company","aliases":["Cicciogamerfood","CICCIOGAMERFOOD S.R.L.","Ciccio Gamer Food 89 srl"],"legal_form":"S.r.l.","registry":"CCIAA Milano Monza Brianza Lodi","rea":"MI-2743777","vat":"13789120964","founded":"2024-10-08","status":"active","verified":"registry","tags":["company","ciccio","verified"]}}
 ---
 
 # Ciccio Gamer Food S.r.l.
 
-Operating company of [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] (Rome). Source: historical registry extract (visura storica) dated 19/12/2026 → <iframe src="/img/user/Sources/Visure/cicciogamerfood.pdf" width="100%" height="900px" title="cicciogamerfood.pdf" style="border:1px solid #ccc;"></iframe>
+Società operativa di [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] (Roma). Fonte: visura storica del 19/12/2026 → <iframe src="/img/user/Sources/Visure/cicciogamerfood.pdf" width="100%" height="900px" title="cicciogamerfood.pdf" style="border:1px solid #ccc;"></iframe>
 
-## Registry facts
-- **Seat:** Viale Col di Lana 8, Milan (same as [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]])
-- **Founded:** 8 Oct 2024 (notary deed, Milan) — registered 22 Oct 2024. Share capital €10,000 fully paid.
-- **Purpose:** food & beverage service, delivery, catering, pop-up stores, merchandising, cooking courses.
-- **Shareholders (since 24 Oct 2024):**
+## Dati del registro
+- **Sede legale:** Viale Col di Lana 8, Milano (stesso indirizzo di [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]])
+- **Costituzione:** 8 ott 2024 (atto notarile, Milano) — iscritta il 22 ott 2024. Capitale sociale € 10.000 interamente versato.
+- **Oggetto sociale:** servizio di ristorazione e bevande, consegna a domicilio, catering, pop-up store, merchandising, corsi di cucina.
+- **Soci (dal 24 ott 2024):**
   - [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]] — 67%
-  - [[Companies/Cicciogamer89 S.r.l.s.\|Cicciogamer89 S.r.l.s.]] (Rome) — 33% → this is how [[People/CiccioGamer89\|CiccioGamer89]] holds his stake
-  - At founding Star Kitchen was **sole shareholder**; Ciccio's company bought in on 24 Oct 2024.
-- **Directors:** [[People/Paolo Colapietro\|Paolo Colapietro]] + Alberto Martinelli (from 8 Oct 2024) → Martinelli ceased 1 Dec 2025; Colapietro sole director (filed 6 Mar 2026). Same change on the same date at [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]].
-- **Local unit:** Via Massaciuccoli 50, Rome — restaurant, SCIA filed 29 May 2025 (public opening 15 Jun 2025).
-- **Employees (INPS):** 11 (Q3 2025) → 16 (Q4 2025) → 11 (Q1–Q2 2026).
-- **2025 accounts** filed 22 Jul 2026 (abbreviated) — *not yet obtained*.
-- **Dec 2026:** acquired a going concern from Impasta S.r.l. (deed 4 Dec 2026, with retention of title) + pending filing to open a new local unit → likely second location.
+  - [[Companies/Cicciogamer89 S.r.l.s.\|Cicciogamer89 S.r.l.s.]] (Roma) — 33% → è così che [[People/CiccioGamer89\|CiccioGamer89]] detiene la sua quota
+  - Alla costituzione Star Kitchen era **socio unico**; la società di Ciccio è entrata il 24 ott 2024.
+- **Amministratori:** [[People/Paolo Colapietro\|Paolo Colapietro]] + Alberto Martinelli (dall'8 ott 2024) → Martinelli cessato l'1 dic 2025; Colapietro amministratore unico (depositato il 6 mar 2026). Stessa variazione, nella stessa data, in [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]].
+- **Unità locale:** Via Massaciuccoli 50, Roma — ristorante, SCIA presentata il 29 mag 2025 (apertura al pubblico il 15 giu 2025).
+- **Dipendenti (INPS):** 11 (3° trim. 2025) → 16 (4° trim. 2025) → 11 (1°–2° trim. 2026).
+- **Bilancio 2025** depositato il 22 lug 2026 (abbreviato) — *non ancora ottenuto*.
+- **Dic 2026:** ha acquisito un ramo d'azienda da Impasta S.r.l. (atto del 4 dic 2026, con riserva di proprietà) + pratica pendente per l'apertura di una nuova unità locale → probabile seconda sede.
 
-## Contradictions with public narrative
-- [[People/Robugin\|Robugin]] (video 34) says the company was born in Rome as "Ciccio Gamer 89 Food srls" and moved to Milan in 2025 → **false per registry**: founded directly in Milan as S.r.l. He likely conflated it with [[Companies/Cicciogamer89 S.r.l.s.\|Cicciogamer89 S.r.l.s.]].
-- Video 34 says Ciccio 33–34% / Star Kitchen 66% → registry: 33% via S.r.l.s. / **67%**.
+## Contraddizioni con la narrazione pubblica
+- [[People/Robugin\|Robugin]] (video 34) afferma che la società sia nata a Roma come "Ciccio Gamer 89 Food srls" e si sia trasferita a Milano nel 2025 → **falso secondo il registro**: costituita direttamente a Milano come S.r.l. Probabilmente l'ha confusa con [[Companies/Cicciogamer89 S.r.l.s.\|Cicciogamer89 S.r.l.s.]].
+- Il video 34 dice che Ciccio detiene il 33–34% e Star Kitchen il 66% → registro: 33% tramite la S.r.l.s. / **67%**.
 
-## Role in the saga
-- Co-signed (with Star Kitchen) the July 2025 statement threatening legal action → [[Topics/Legal threat against Franchino\|Legal threat against Franchino]].
-- Its parent chain leads to listed company [[Companies/IDNTT SA\|IDNTT SA]] → see [[Topics/Food Gate\|Food Gate]].
+## Ruolo nella vicenda
+- Ha co-firmato (con Star Kitchen) il comunicato di luglio 2025 che minacciava azioni legali → [[Topics/Legal threat against Franchino\|Minaccia legale contro Franchino]].
+- La sua catena di controllo porta alla società quotata [[Companies/IDNTT SA\|IDNTT SA]] → vedi [[Topics/Food Gate\|Food Gate]].
 
-## Open questions
-- Does the Dec 2025 director change relate to Ciccio "firing the Milan food agency" (May 2026 live)?
-- Get the 2025 accounts to test [[Companies/IDNTT SA\|IDNTT SA]]'s "successo importante" claim.
+## Questioni aperte
+- La variazione degli amministratori di dic 2025 è collegata al fatto che Ciccio abbia "licenziato l'agenzia food di Milano" (live di maggio 2026)?
+- Ottenere il bilancio 2025 per verificare l'affermazione di [[Companies/IDNTT SA\|IDNTT SA]] sul "successo importante".

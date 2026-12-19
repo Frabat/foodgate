@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/25-transcript-franchino-il-mondo-del-food-ospite-a-arkanight/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/25-transcript-franchino-il-mondo-del-food-ospite-a-arkanight/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # FRANCHINO - IL MONDO DEL FOOD  | Ospite a  @Arkanight
 
-- **Uploader:** Arkanight Remake
+- **Canale:** Arkanight Remake
 - **URL:** https://www.youtube.com/watch?v=rMIv9fxo9qM
-- **Duration:** 33:48
-- **Playlist index:** 25
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 33:48
+- **Posizione nella playlist:** 25
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:02]** Oh, >> buonasera. >> Buonasera. >> Buonasera. Benvenuto. >> Buonasera. Grazie. Cioè, >> come stai? >> Bene. Voi? >> Bene, bene. Ci stiamo divertendo, devo dire. >> Quanto sei? >> Eh, ma quanto sei bello. Vedi pure in pigiama che sei un figurino. Guarda. >> Bella che roba. >> Tiè, guarda là. >> Ma Franchino ce l'hanno tutti con te. Ma che gli hai fatto a questi? Son tutti incazzati neri. >> Tutti incazzati neri. Io poi hai visto scendo in campo a difendere la povera Giulia che non si sa difendere da sola, quindi no >> che non me pare. Eh, io mi sento un po' intimidito in realtà. >> Perché? Perché >> no? No, da quando quando leggo un commento di Giulia dico "Beh, fortunatamente non sto io dall'altra parte". Ma regà, sta cosa, a parte il fatto che non mi sembra sia l'unico a correre in aiuto di Giulia, io sono uno dei tanti Sì, sicuramente sono il primo, sono la persona che le sta più accanto, siamo amici e collaboriamo da anni ormai e comunque mi sento preso sempre in causa, cioè la sento come mia la cosa, molto
 

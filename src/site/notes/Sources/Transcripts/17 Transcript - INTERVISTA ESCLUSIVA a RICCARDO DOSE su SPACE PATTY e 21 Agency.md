@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/17-transcript-intervista-esclusiva-a-riccardo-dose-su-space-patty-e-21-agency/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/17-transcript-intervista-esclusiva-a-riccardo-dose-su-space-patty-e-21-agency/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # 🎙️ INTERVISTA ESCLUSIVA a RICCARDO DOSE su SPACE PATTY e 21 Agency
 
-- **Uploader:** Senza Luci
+- **Canale:** Senza Luci
 - **URL:** https://www.youtube.com/watch?v=YG_HXDbN6bw
-- **Duration:** 40:25
-- **Playlist index:** 17
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 40:25
+- **Posizione nella playlist:** 17
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Riccardo Dose in esclusiva qui con noi al Senza Luci. >> Incredibile, incredibile. L'abbiamo portato qui dopo tutto quello che è successo dopo le indagini, le cose 21. Abbiamo scoperto tante cose, ne parliamo con lui perché lui è praticamente il protagonista, quindi >> e ovviamente dobbiamo arrivare a 10.000 iscritti perché così facciamo senza luce dal vivo. Iscriviti e lascia punti hype perché questo deve andare prima in tendenza oggi. Prima in tendenza >> a 10.000 li facciamo da Space Patti il live. >> Bello. >> Dopo tanto parlare è qui con noi in esclusiva per il senza luci Riccardo Dose, l'inventore insieme a Dadda di Space Patty, il nuovo fast food che sta facendo parlare tutto il web. e non solo. Oggi è qui con noi al Senza Luci. Premessa per voi caro pubblico. Noi qui non facciamo contraddittorio, non mettiamo in difficoltà l'ospite. Noi facciamo una domanda, una riflessione,
 

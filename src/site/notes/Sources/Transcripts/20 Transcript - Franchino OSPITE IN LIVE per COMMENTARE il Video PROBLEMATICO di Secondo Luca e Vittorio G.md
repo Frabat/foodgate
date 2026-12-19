@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/20-transcript-franchino-ospite-in-live-per-commentare-il-video-problematico-di-secondo-luca-e-vittorio-g/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/20-transcript-franchino-ospite-in-live-per-commentare-il-video-problematico-di-secondo-luca-e-vittorio-g/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # Franchino OSPITE IN LIVE per COMMENTARE il Video PROBLEMATICO di Secondo Luca e Vittorio Gucci
 
-- **Uploader:** DBG Archives
+- **Canale:** DBG Archives
 - **URL:** https://www.youtube.com/watch?v=VY_LcWdFIQg
-- **Duration:** 3:07:11
-- **Playlist index:** 20
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 3:07:11
+- **Posizione nella playlist:** 20
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** E allora, oggi è avvenuto un fatto molto molto importante che voglio analizzare insieme a voi. Anzitutto spero che grazie a questa reaction secondo Luca si palesi, visto che gli ho scritto su Instagram ma non m'ha risposto e boh, magari scriverà nella sezione commenti per quella vecchia questione della copertina che io lo ripeto, Luca, se stai vedendo sto video, allora, a parte che eh nel video non associavo mai nella vita il tuo nome a quell'atto di vandalismo, però siccome a te quella copertina non è piaciuta e io non avevo nessun interesse a far passare quel messaggio, l'ho eliminata nell'istante in cui ho letto il tuo messaggio. Se ti dava fastidio me lo potevi scrivere in privato, pubblicamente nei commenti, dove ti pare. In un attimo risolveo, perché non è mia intenzione darti questo tipo di disagi. Zero. Cioè, si poteva fare meglio come copertina, come tutto. Sì, e non ci tenevo a tenerla in particolare perché non volevo neanche passare quel messaggio, quindi se se non ti piaceva l'ho già tolta. Comunque, oggi però è successa una roba eh greve
 

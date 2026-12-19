@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/people/dorel/","tags":["person","dorel"],"dg-note-properties":{"type":"person","aliases":[],"role":"Owner of Bandito Burrito","tags":["person","dorel"]}}
+{"dg-publish":true,"permalink":"/people/dorel/","tags":["person","dorel"],"noteIcon":"","dg-note-properties":{"type":"person","aliases":[],"role":"Titolare di Bandito Burrito","tags":["person","dorel"]}}
 ---
 
 # Dorel
 
-## Bio
-Owner of [[Venues/Bandito Burrito\|Bandito Burrito]] in Reggio Emilia. At [[People/Senza Luci\|Senza Luci]]'s season finale he made allegations against [[People/Marco Gentile\|Marco Gentile]], which Gentile denies.
+## Biografia
+Titolare di [[Venues/Bandito Burrito\|Bandito Burrito]] a Reggio Emilia. Alla finale di stagione di [[People/Senza Luci\|Senza Luci]] ha mosso accuse contro [[People/Marco Gentile\|Marco Gentile]], che Gentile nega.
 
-Owner of [[Venues/Bandito Burrito\|Bandito Burrito]] (Reggio Emilia). Exposé on [[People/Marco Gentile\|Marco Gentile]] at [[People/Senza Luci\|Senza Luci]] (video 19); former diss of [[People/Habibi\|Habibi]] turned collab — he denies it was staged.
+Titolare di [[Venues/Bandito Burrito\|Bandito Burrito]] (Reggio Emilia). Inchiesta su [[People/Marco Gentile\|Marco Gentile]] da [[People/Senza Luci\|Senza Luci]] (video 19); ex dissing contro [[People/Habibi\|Habibi]] trasformato in collaborazione — nega che fosse una messinscena.

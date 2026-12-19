@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/24-transcript-lo-space-patty-di-dose-and-dadda/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/24-transcript-lo-space-patty-di-dose-and-dadda/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # LO SPACE PATTY DI DOSE & DADDA
 
-- **Uploader:** Arkanight Remake
+- **Canale:** Arkanight Remake
 - **URL:** https://www.youtube.com/watch?v=BwY6TmB1GEw
-- **Duration:** 1:22:22
-- **Playlist index:** 24
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 1:22:22
+- **Posizione nella playlist:** 24
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:14]** Ciao ragazzi, come state? Come state? >> Buonasera. Buonasera. Buonasera. >> E spero tutto bene. Spero tutto bene. Oggi sarà lunga. >> Oggi è impegnativo, eh. Oggi è impegnativo, >> roba grossa oggi. [risate] >> Allora ragazzi, cosa è successo? Cosa è successo? Riccardo Dose e Dadda, persone a me completamente sconosciute fino all'altro ieri, hanno aperto questo eh questo questa panineria. Ok. Mh >> mh. La space coso, >> eh? Space panini. Sì, fanno i panini a forma di disco volante. >> Sì. Allora, inizierei guardando il trailer >> della panneria >> del Sì, questo è mi pare, il terzo trailer di tre che hanno fatto, però questo è importante perché fanno vedere effettivamente il panino, è l'unico in cui fanno vedere il panino e quindi ho messo questo [musica] per >> Stiamo aspettando. Lo proviamo. >> Vai. Sembra.
 

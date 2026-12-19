@@ -1,19 +1,19 @@
 ---
-{"dg-publish":true,"permalink":"/people/franchino-er-criminale/","tags":["person","reviewer","franchino"],"dg-note-properties":{"type":"person","aliases":["Franchino","Alessandro Bologna"],"role":"Street-food reviewer, restaurateur (Turin)","tags":["person","reviewer","franchino"]}}
+{"dg-publish":true,"permalink":"/people/franchino-er-criminale/","tags":["person","reviewer","franchino"],"noteIcon":"","dg-note-properties":{"type":"person","aliases":["Franchino","Alessandro Bologna"],"role":"Recensore di street food, ristoratore (Torino)","tags":["person","reviewer","franchino"]}}
 ---
 
 # Franchino Er Criminale
 
 ![franchino-er-criminale.jpg\|200](/img/user/Assets/people/franchino-er-criminale.jpg)
 
-## Bio
-Roman street-food reviewer and creator (legal name Alessandro Bologna, per video 34), registered with AGCOM as a video producer. He also runs [[Venues/Franchino's trattoria\|Franchino's trattoria]] in Turin. His July 2025 review of CiccioGamer89's burgers led to a public legal threat and to long feuds with [[People/Secondo Luca\|Secondo Luca]] and [[People/Vittorio Gucci\|Vittorio Gucci]].
+## Biografia
+Recensore e creator romano di street food (nome anagrafico Alessandro Bologna, secondo il video 34), iscritto all'AGCOM come produttore di video. Gestisce anche [[Venues/Franchino's trattoria\|Franchino's trattoria]] a Torino. La sua recensione di luglio 2025 sui burger di CiccioGamer89 ha portato a una minaccia legale pubblica e a lunghe faide con [[People/Secondo Luca\|Secondo Luca]] e [[People/Vittorio Gucci\|Vittorio Gucci]].
 
-Roman street-food reviewer (legal name Alessandro Bologna, per video 34). Owns [[Venues/Franchino's trattoria\|Franchino's trattoria]] in Turin — self-declared S.r.l. with 12 staff where he's majority partner (video 20).
+Recensore romano di street food (nome anagrafico Alessandro Bologna, secondo il video 34). Titolare di [[Venues/Franchino's trattoria\|Franchino's trattoria]] a Torino — S.r.l. dichiarata da lui stesso, con 12 dipendenti, di cui è socio di maggioranza (video 20).
 
-## Role in the saga
-- 7 Jul 2025: reviewed [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] ("I panini da dieci", video 05) — charred patty, soft bacon, hairs.
-- 10 Jul 2025: [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]] + [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]] publicly threaten legal action → [[Topics/Legal threat against Franchino\|Legal threat against Franchino]].
-- Long feud with [[People/Secondo Luca\|Secondo Luca]] and [[People/Vittorio Gucci\|Vittorio Gucci]] / [[People/Habibi\|Habibi]] → [[Topics/Secondo Luca vs Franchino\|Secondo Luca vs Franchino]], [[Topics/Habibi controversy\|Habibi controversy]].
-- Lives archived by [[People/DBG\|DBG]] channel (videos 12, 14, 20, 21, 23, 26, 28).
-- Runs/belongs to a non-exclusive creator agency (with Giulia, Zano, Fazzone, [[People/Il Masseo\|Il Masseo]]) — video 20.
+## Ruolo nella vicenda
+- 7 lug 2025: ha recensito [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] ("I panini da dieci", video 05) — polpetta bruciata, bacon molle, peli.
+- 10 lug 2025: [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]] + [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]] minacciano pubblicamente azioni legali → [[Topics/Legal threat against Franchino\|Minaccia legale contro Franchino]].
+- Lunga faida con [[People/Secondo Luca\|Secondo Luca]] e [[People/Vittorio Gucci\|Vittorio Gucci]] / [[People/Habibi\|Habibi]] → [[Topics/Secondo Luca vs Franchino\|Secondo Luca contro Franchino]], [[Topics/Habibi controversy\|Controversia Habibi]].
+- Live archiviate dal canale [[People/DBG\|DBG]] (video 12, 14, 20, 21, 23, 26, 28).
+- Gestisce/fa parte di un'agenzia di creator non esclusiva (con Giulia, Zano, Fazzone, [[People/Il Masseo\|Il Masseo]]) — video 20.

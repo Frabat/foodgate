@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/23-transcript-smonto-tutte-le-bugie-di-secondo-luca-e-le-accuse-gravi-che-mi-ha-rivolto-video-complet/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/23-transcript-smonto-tutte-le-bugie-di-secondo-luca-e-le-accuse-gravi-che-mi-ha-rivolto-video-complet/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # SMONTO TUTTE LE BUGIE di Secondo Luca e LE ACCUSE GRAVI Che mi Ha Rivolto! - VIDEO COMPLETO
 
-- **Uploader:** DBG Archives
+- **Canale:** DBG Archives
 - **URL:** https://www.youtube.com/watch?v=fi38zRbXc_w
-- **Duration:** 2:07:45
-- **Playlist index:** 23
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 2:07:45
+- **Posizione nella playlist:** 23
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Allora ragazzi, è successa una cosa che io ritengo grave, d'accordo? Per me è grave, nel senso che eh è arrivato oggi un video accusa, risposta accusa, diciamo così, a una serie di miei contenuti, una serie di mie fatto, cioè questo video accusa viene da secondo Luca. Eh, per chi di voi non l'ha visto, ve lo faccio vedere. Il video in questione è questo qua. È denso di accuse molto pesanti, eh interpretazioni decisamente arbitrarie del mio operato, basate su poca esperienza, come da lui dichiarato, poco poco informarsi sui fatti, da cui derivano, ed è il motivo per cui sto qua, delle grosse bugie che sono state dette nei miei confronti. Quindi oggi mi trovo a rispondere perché sono state dette grandissime bugie. Ora faccio un cappello introduttivo perché lo trovo sensato. Io secondo Luca lo seguo da quest'estate con voi, da quando ho aperto il canale o più o meno o giù di lì. In realtà, per chi se lo ricorda, l'ho
 

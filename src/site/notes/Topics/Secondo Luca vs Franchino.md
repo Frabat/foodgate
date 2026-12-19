@@ -1,7 +1,7 @@
 ---
-{"dg-publish":true,"permalink":"/topics/secondo-luca-vs-franchino/","tags":["topic","luca","franchino"],"dg-note-properties":{"type":"topic","tags":["topic","luca","franchino"]}}
+{"dg-publish":true,"permalink":"/topics/secondo-luca-vs-franchino/","tags":["topic","luca","franchino"],"noteIcon":"","dg-note-properties":{"type":"topic","tags":["topic","luca","franchino"]}}
 ---
 
-# Secondo Luca vs Franchino
+# Secondo Luca contro Franchino
 
-Feud between [[People/Secondo Luca\|Secondo Luca]] and [[People/Franchino Er Criminale\|Franchino Er Criminale]] (with [[People/DBG\|DBG]] channel). Luca's [[People/Habibi\|Habibi]] videos (08, 10) and collabs with [[People/Vittorio Gucci\|Vittorio Gucci]] criticised by Franchino as staged/"imboccato"; Luca accuses Franchino of lies. Peak: live confrontation at [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]] (video 22); follow-ups 20, 21, 23, 26, 29.
+Scontro tra [[People/Secondo Luca\|Secondo Luca]] e [[People/Franchino Er Criminale\|Franchino Er Criminale]] (con il canale [[People/DBG\|DBG]]). I video di Luca su [[People/Habibi\|Habibi]] (08, 10) e le collaborazioni con [[People/Vittorio Gucci\|Vittorio Gucci]] sono criticati da Franchino come costruiti/"imboccato"; Luca accusa Franchino di mentire. Culmine: confronto in diretta a [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]] (video 22); seguiti nei video 20, 21, 23, 26, 29.

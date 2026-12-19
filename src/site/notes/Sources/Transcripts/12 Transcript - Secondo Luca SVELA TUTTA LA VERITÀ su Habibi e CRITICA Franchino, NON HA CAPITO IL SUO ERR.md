@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/12-transcript-secondo-luca-svela-tutta-la-verita-su-habibi-e-critica-franchino-non-ha-capito-il-suo-err/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/12-transcript-secondo-luca-svela-tutta-la-verita-su-habibi-e-critica-franchino-non-ha-capito-il-suo-err/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # Secondo Luca SVELA TUTTA LA VERITÀ su Habibi e CRITICA Franchino, NON HA CAPITO IL SUO ERRORE?
 
-- **Uploader:** DBG Archives
+- **Canale:** DBG Archives
 - **URL:** https://www.youtube.com/watch?v=TFmu_rg_nrU
-- **Duration:** 49:13
-- **Playlist index:** 12
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 49:13
+- **Posizione nella playlist:** 12
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Allora, torniamo sull'argomento più amato dai nostri followers e che è la figura. Una volta era Ciccio Gamer la sua panineria, oggi è Maibi, chi è veramente? E eh torniamo perché in realtà credo sia fondamentale che vi siate recuperati il VOD in cui abbiamo visto il canale di secondo Luca che provava il ristorante di Abibi. È stato intervistato di nuovo al podcast Senza luci per parlare un po' del dietro le quinte. vi faccio un riassunto al volo della situazione. Secondo Luca è uno chef che ha iniziato a fare video, insomma, dove recensisce posti ehm locali su YouTube. Non aveva apprezzato la collab di Kebouts di Abibi, ribadendo l'ovvio crunch fake, ma poi è andato a mangiare da Bibi, si è trovato molto bene nonostante sia stato completamente messo all'angolo da Vivi come impostazione del video, è stato sovrastato eccetera. I follower gli hanno fatto notare questa cosa, cioè del
 

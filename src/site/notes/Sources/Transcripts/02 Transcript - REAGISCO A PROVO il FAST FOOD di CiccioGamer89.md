@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/02-transcript-reagisco-a-provo-il-fast-food-di-ciccio-gamer89/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/02-transcript-reagisco-a-provo-il-fast-food-di-ciccio-gamer89/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # REAGISCO A: PROVO il FAST FOOD di CiccioGamer89
 
-- **Uploader:** CiccioReaction89
+- **Canale:** CiccioReaction89
 - **URL:** https://www.youtube.com/watch?v=NW6FvbDj4gg
-- **Duration:** 51:27
-- **Playlist index:** 2
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 51:27
+- **Posizione nella playlist:** 2
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** su questo video devo fare una premessa. Devo fare una premessa. Già l'ho visto con Big Love e mi ha dato un po' fastidio. Mi ha dato un po' fastidio ehm alcuni atteggiamenti che Giulia non in questo video non c'entra niente. Prima mi ha dato mi hanno dato fastidio alcuni atteggiamenti di Giulia che ha avuto sotto ai suoi social. Ad esempio, le persone gli hanno fatto notare che non è riuscita a distinguere un bacon da un guanciale e eh io non ho avuto problemi del di tutto il video, io non ho avuto nessun problema, però lei mi ha dato fastidio come ha risposto i commenti sotto i suoi social. Ad esempio, fate finta che Mattesava andava sotto al suo TikTok e faceva, "Guarda che mo ciccio, dopo questo video non ti parlerò più" e lei rispondeva: "Eh, cercherò di asciugare al più presto le mie lacrime."
 

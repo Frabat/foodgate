@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/32-transcript-proviamo-in-studio-tutti-i-panini-del-food-gate-ft-il-masseo/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/32-transcript-proviamo-in-studio-tutti-i-panini-del-food-gate-ft-il-masseo/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # PROVIAMO in STUDIO TUTTI i PANINI del FOOD GATE! ft. @ilMasseo
 
-- **Uploader:** Senza Luci
+- **Canale:** Senza Luci
 - **URL:** https://www.youtube.com/watch?v=-8DCyjyzBxM
-- **Duration:** 36:37
-- **Playlist index:** 32
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 36:37
+- **Posizione nella playlist:** 32
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Questa è una cosa che non si mangia. Buono questo, raga. Alzo le mani, di detersivo. No, non ci credo. Eh, lo sapevo. Non è un hamburger. Ma quanto è bello, Dad. Il panino era Eccoci qui, popolo del Senza luce. Oggi è un piccolo passo per l'uomo, ma un grande passo per il senza luci e tutti i disoccupati che lo sentono. È vero, per tutti quelli che alzo studio della Naspi. Esattamente. Sono molto felice ed emozionato perché oggi siamo in studio dal vivo. È la prima volta che ti vede. Effettivamente, ma è incredibile. Appena ho visto il direttore Canella ho detto esattamente come nel video, cioè non mi ha dato nessuna vibe positiva. No, ma come? Dai, no, sapevo già che sarebbe andata male di laera giornata. Una parola giusta per tutto quello che ho fatto. Ti ho preso il volo. Un Ryan Air che che che c'ho 5 ore a venire da pescare il gente privato. Lascia perdere. Stiamo sul punto perché dobbiamo dire grazie a tutti i disoccupati del Senza luci che oggi siamo qui riuniti, ma non solo i non siamo soli perché non avendo badato a spese ho fatto arrivare tutti anche da Barcellona e anche da periferia di Milano.
 

@@ -1,19 +1,19 @@
 ---
-{"dg-publish":true,"permalink":"/registry/registry-analysis/","tags":["registry","analysis"],"dg-note-properties":{"type":"analysis","date":"2026-12-19","tags":["registry","analysis"]}}
+{"dg-publish":true,"permalink":"/registry/registry-analysis/","tags":["registry","analysis"],"noteIcon":"","dg-note-properties":{"type":"analysis","date":"2026-12-19","tags":["registry","analysis"]}}
 ---
 
-# Registry analysis (visure camerali)
+# Analisi del registro (visure camerali)
 
-Historical extracts obtained 19/12/2026 from the Milan business register. PDFs in `Sources/Visure`.
+Visure storiche ottenute il 19/12/2026 dal registro delle imprese di Milano. PDF in `Sources/Visure`.
 
-| Company | File | Owners (registry) | Director |
+| Società | File | Proprietari (registro) | Amministratore |
 |---|---|---|---|
 | [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]] | <iframe src="/img/user/Sources/Visure/cicciogamerfood.pdf" width="100%" height="900px" title="pdf" style="border:1px solid #ccc;"></iframe> | [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]] 67% · [[Companies/Cicciogamer89 S.r.l.s.\|Cicciogamer89 S.r.l.s.]] 33% | [[People/Paolo Colapietro\|Paolo Colapietro]] |
 | [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]] | <iframe src="/img/user/Sources/Visure/star_kitchen.pdf" width="100%" height="900px" title="pdf" style="border:1px solid #ccc;"></iframe> | [[Companies/In-Sane S.r.l.\|In-Sane S.r.l.]] 60% · [[Companies/Kuiri S.r.l.\|Kuiri S.r.l.]] 40% | [[People/Paolo Colapietro\|Paolo Colapietro]] |
 | [[Companies/DND S.r.l.\|DND S.r.l.]] | <iframe src="/img/user/Sources/Visure/dnd_srl.pdf" width="100%" height="900px" title="pdf" style="border:1px solid #ccc;"></iframe> | [[Companies/Dose S.r.l.\|Dose S.r.l.]] 34% · [[People/Dadda\|Dadda]] 33% · [[People/Nicolas Zappella\|Nicolas Zappella]] 33% | [[People/Riccardo Dose\|Riccardo Dose]] |
 | [[Companies/V.G. Food Image S.r.l.\|V.G. Food Image S.r.l.]] | <iframe src="/img/user/Sources/Visure/vg_food_image_1355088836.pdf" width="100%" height="900px" title="pdf" style="border:1px solid #ccc;"></iframe> | Vito Plescia ([[People/Vittorio Gucci\|Vittorio Gucci]]) 90% · F. L. Plescia 10% | F. L. Plescia |
 
-## Ownership map
+## Mappa delle proprietà
 ```mermaid
 graph TD
   IDNTT[IDNTT SA - Chiasso, listed] -. claimed control .-> INS[In-Sane S.r.l.]
@@ -34,20 +34,20 @@ graph TD
   A21 -. client .-> VP
 ```
 
-## Findings that confirm the transcripts
-- DND 34/33/33 with Zappella since founding (13 May 2025) — matches [[People/Charlotte Matteini\|Charlotte Matteini]] (video 18).
-- Ciccio holds a minority (33%) of the restaurant company — matches video 34's core thesis.
+## Riscontri che confermano le trascrizioni
+- DND 34/33/33 con Zappella fin dalla fondazione (13 maggio 2025) — corrisponde a quanto detto da [[People/Charlotte Matteini\|Charlotte Matteini]] (video 18).
+- Ciccio detiene una quota di minoranza (33%) della società del ristorante — coerente con la tesi centrale del video 34.
 
-## Findings that contradict the transcripts
-- **Video 34**: Ciccio Gamer Food was *not* born in Rome as an srls and moved to Milan — founded directly in Milan, 8 Oct 2024.
-- **Video 34**: Star Kitchen not "founded 8 Oct 2024" — it's ex **K Service S.r.l.** (2021), renamed that day.
-- **Video 34**: 66% → **67%**; "Insane 51% / qui srl 49%" → **In-Sane 60% / Kuiri 40%** (as of Apr 2026).
+## Riscontri che contraddicono le trascrizioni
+- **Video 34**: Ciccio Gamer Food *non* è nata a Roma come srls per poi trasferirsi a Milano — è stata fondata direttamente a Milano, l'8 ottobre 2024.
+- **Video 34**: Star Kitchen non è stata "fondata l'8 ottobre 2024" — è l'ex **K Service S.r.l.** (2021), ribattezzata in quella data.
+- **Video 34**: 66% → **67%**; "Insane 51% / qui srl 49%" → **In-Sane 60% / Kuiri 40%** (ad aprile 2026).
 
-## New facts not in any video
-- [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]]'s 2022 restaurant (Via Plinio 64, Milan) was **stopped by the Milan SUAP two days after opening** (1 Apr 2022).
-- Martinelli left both Ciccio companies' boards on 1 Dec 2025.
-- Ciccio Gamer Food bought a business from Impasta S.r.l. (Dec 2026) and is opening a new unit.
-- DND opened a take-away (Porta Volta) and **Space Patty Turin** (20 Oct 2026); bought a business from TacosMex 2.0 S.R.L.
-- [[Companies/V.G. Food Image S.r.l.\|V.G. Food Image S.r.l.]] is registered mainly as a **marketing** company; Viale Bligny is an "administrative unit". 2025 revenue €506k, profit €14k.
+## Fatti nuovi non presenti in nessun video
+- Il ristorante del 2022 di [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]] (Via Plinio 64, Milano) è stato **fermato dal SUAP di Milano due giorni dopo l'apertura** (1 aprile 2022).
+- Martinelli ha lasciato i consigli di amministrazione di entrambe le società di Ciccio il 1° dicembre 2025.
+- Ciccio Gamer Food ha acquistato un ramo d'azienda da Impasta S.r.l. (dic. 2026) e sta aprendo una nuova unità.
+- DND ha aperto un take-away (Porta Volta) e **Space Patty Torino** (20 ott. 2026); ha acquistato un ramo d'azienda da TacosMex 2.0 S.R.L.
+- [[Companies/V.G. Food Image S.r.l.\|V.G. Food Image S.r.l.]] è registrata principalmente come società di **marketing**; Viale Bligny è una "unità amministrativa". Ricavi 2025 €506k, utile €14k.
 
-See [[Registry/Registry requests\|Registry requests]] for what to order next.
+Vedi [[Registry/Registry requests\|Richieste al registro]] per cosa richiedere in seguito.

@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/people/joker/","tags":["person","ciccio"],"dg-note-properties":{"type":"person","aliases":["Simone Alessandrini"],"role":"YouTuber, CiccioGamer89's brother","tags":["person","ciccio"]}}
+{"dg-publish":true,"permalink":"/people/joker/","tags":["person","ciccio"],"noteIcon":"","dg-note-properties":{"type":"person","aliases":["Simone Alessandrini"],"role":"YouTuber, fratello di CiccioGamer89","tags":["person","ciccio"]}}
 ---
 
 # Joker
 
-## Bio
-Simone Alessandrini, YouTuber and brother of [[People/CiccioGamer89\|CiccioGamer89]]. The restaurant's "Casereccio" burger is named after him.
+## Biografia
+Simone Alessandrini, YouTuber e fratello di [[People/CiccioGamer89\|CiccioGamer89]]. Il burger "Casereccio" del ristorante prende il nome da lui.
 
-Simone Alessandrini, brother of [[People/CiccioGamer89\|CiccioGamer89]]. Video of 24 Mar 2026 ("Siamo tornati in hamburgheria da mio fratello") promoted [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] without ad disclosure, per [[People/Robugin\|Robugin]] (video 34) → [[Topics/Undisclosed advertising\|Undisclosed advertising]]. The "Casereccio" burger is named after him (video 09).
+Simone Alessandrini, fratello di [[People/CiccioGamer89\|CiccioGamer89]]. Il video del 24 mar 2026 ("Siamo tornati in hamburgheria da mio fratello") ha promosso [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] senza dichiarare la pubblicità, secondo [[People/Robugin\|Robugin]] (video 34) → [[Topics/Undisclosed advertising\|Pubblicità non dichiarata]]. Il burger "Casereccio" prende il nome da lui (video 09).

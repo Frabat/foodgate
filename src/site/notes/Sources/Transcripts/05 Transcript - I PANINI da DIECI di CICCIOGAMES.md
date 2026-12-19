@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/05-transcript-i-panini-da-dieci-di-cicciogames/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/05-transcript-i-panini-da-dieci-di-cicciogames/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # I PANINI da DIECI di CICCIOGAMES
 
-- **Uploader:** Franchino Er Criminale
+- **Canale:** Franchino Er Criminale
 - **URL:** https://www.youtube.com/watch?v=PcPZKHEk1sc
-- **Duration:** 25:33
-- **Playlist index:** 5
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 25:33
+- **Posizione nella playlist:** 5
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:03]** Ragazzi, io sto leggendo commenti delle persone sul web che lo definiscono megalomane con deliri onnipotenza. Ma ma voi state fuori. Questa cosa è assurda, ma veramente la trovo assurda. Il delirio di onnipotenza è un disturbo psicopatologico caratterizzato da una eh sopravvalutazione esagerata di sé che porta a fantasie deleranti e di grandezza, potere, ricchezza, fama. Le persone affette da questa condizione, ragazzi, spesso mostrano un comportamento grandioso e agiscono al di là delle loro capacità reali. Cioè, ma secondo voi questa definizione rispecchia il suo modo di essere? È assurdo per me è assurdo. Per me proprio no. Ritrovate questa questo significato, questa
 

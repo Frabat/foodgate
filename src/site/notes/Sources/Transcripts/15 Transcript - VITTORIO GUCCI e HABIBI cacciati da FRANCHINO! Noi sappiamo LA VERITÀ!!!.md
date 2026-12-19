@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/15-transcript-vittorio-gucci-e-habibi-cacciati-da-franchino-noi-sappiamo-la-verita/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/15-transcript-vittorio-gucci-e-habibi-cacciati-da-franchino-noi-sappiamo-la-verita/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # VITTORIO GUCCI e HABIBI cacciati da FRANCHINO! Noi sappiamo LA VERITÀ!!!
 
-- **Uploader:** Senza Luci
+- **Canale:** Senza Luci
 - **URL:** https://www.youtube.com/watch?v=V2-ZmwIGLMA
-- **Duration:** 54:38
-- **Playlist index:** 15
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 54:38
+- **Posizione nella playlist:** 15
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Non ci sto >> vergognoso. >> Ci hanno preso in giro. Vittorio Gucci ci ha preso in giro e ne parliamo in questa puntata. Mandate questa puntata in hype mettendo i punti hype come non avete mai fatto e iscrivetevi perché a 10k andiamo in live in teatro. [musica] Eh, oggi è pesante, eh. >> Oggi è pesante. Oggi è pesante. [musica] >> Oddio, oddio, oddio, oddio, oddio, oddio. >> Non si fa, non si fa, non si fa. Quello che è successo è un'indcenza. Un'indecenza. >> No, pesantissimo, pesantissimo. Ragazzi, >> andiamo avanti, andiamo avanti. >> Attenzione, apparecchia. Salutiamo. Alza il tricor, fallo per i casella.
 

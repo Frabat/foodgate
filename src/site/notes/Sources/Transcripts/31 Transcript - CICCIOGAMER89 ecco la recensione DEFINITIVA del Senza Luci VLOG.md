@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/31-transcript-cicciogamer-89-ecco-la-recensione-definitiva-del-senza-luci-vlog/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/31-transcript-cicciogamer-89-ecco-la-recensione-definitiva-del-senza-luci-vlog/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # 🍔 CICCIOGAMER89 ecco la recensione DEFINITIVA del Senza Luci | VLOG
 
-- **Uploader:** Senza Luci
+- **Canale:** Senza Luci
 - **URL:** https://www.youtube.com/watch?v=8LX5gIi8q4w
-- **Duration:** 30:28
-- **Playlist index:** 31
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 30:28
+- **Posizione nella playlist:** 31
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Da un a 5 io gli do un 3 e mezzo. >> Pare un panino che mi faccio io a casa un po' a casa. >> Non ti vogliono più da Space spacc. Inile che cerchi in tutti i modi di ringraziarti do >> Ciccio, [musica] qua per me hai colpato. >> Ma che cazzo di Comunque per la cronaca ho speso €4 per questo caffè. Spoiler, fa cagare alla vostra. Eh, di fianco a me la meno >> Di fianco a me c'è un ragazzo che mi ha riconosato posto perché c'è un ragazzo che mi ha riconosciuto. Ho una domanda da farti. Secondo te il panino di Ciccio Gamer come sarà? >> Secondo me >> no. Ma come no, non posso metterlo. No, pcesi dall'aereo. Sono ancora con Nico che mi sta portando al taxi perché devo andare in stazione da Dellim Mello e ci diiamo un taxi. Giusto. Fantastico. Nico un Salvatore l'ho trovato di fianco
 

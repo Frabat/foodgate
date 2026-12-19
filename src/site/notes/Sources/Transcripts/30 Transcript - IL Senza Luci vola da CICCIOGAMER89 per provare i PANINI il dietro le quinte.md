@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/30-transcript-il-senza-luci-vola-da-cicciogamer-89-per-provare-i-panini-il-dietro-le-quinte/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/30-transcript-il-senza-luci-vola-da-cicciogamer-89-per-provare-i-panini-il-dietro-le-quinte/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # IL Senza Luci vola da CICCIOGAMER89 per provare i PANINI🍔 | *il dietro le quinte*
 
-- **Uploader:** Senza Luci
+- **Canale:** Senza Luci
 - **URL:** https://www.youtube.com/watch?v=6C9-c4lXdWo
-- **Duration:** 26:54
-- **Playlist index:** 30
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 26:54
+- **Posizione nella playlist:** 30
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Sono in bagno perché è tutto il giorno dopo i panini di Ciccio che sono in bagno malissimo, mal di pancia folle. Sto malissimo. Paguro Barber Shop era chiuso, secondo me è fallito. Buonasera popolo del Senza Luci o buongiorno, dipende dal momento in cui guardi questo video, ma è sempre un buon momento guardare il Senza Luci perché anche oggi parleremo di panini. Come stai? Oggi risolviamo, dai che oggi risolviamo una cosa o la complichiamo, vediamo. No, no, no, la risolviamo. E come poteva non esserci il mio compagno di aver di avventura a Roma insieme ad un terzo che è nuovo sul canale, l'abbiamo visto qualche reaction, qualche video, ma oggi era con noi a Roma. Quindi diamo il benvenuto a Delli e a Vic Lay. >> [musica] >> Ciao Delli, ciao Delli, benvenuto. Siediti pure, benvenuto pure pure a Vic Lay.
 

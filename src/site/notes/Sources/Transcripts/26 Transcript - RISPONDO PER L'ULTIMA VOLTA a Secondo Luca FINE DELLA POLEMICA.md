@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/26-transcript-rispondo-per-l-ultima-volta-a-secondo-luca-fine-della-polemica/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/26-transcript-rispondo-per-l-ultima-volta-a-secondo-luca-fine-della-polemica/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # RISPONDO PER L'ULTIMA VOLTA a Secondo Luca FINE DELLA POLEMICA
 
-- **Uploader:** DBG Archives
+- **Canale:** DBG Archives
 - **URL:** https://www.youtube.com/watch?v=K2rCO-icanQ
-- **Duration:** 2:01:51
-- **Playlist index:** 26
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 2:01:51
+- **Posizione nella playlist:** 26
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Allora, vi spiego perché facciamo questa cosa. Uno, Dely mi aveva avvisato che avrebbe fatto sta live, m'ha detto ovviamente, insomma, mooh, non dico siamo amici, però ci rispettiamo molto, questo è sicuro. è stato in live da me, sono state live piacevolissime, ne sto organizzando una bella intera, in cui parleremo di tanti temi, eh, e m'ha detto "Comunque cercheremo di prendere le tue difese" e quindi io sono stato molto contento, anche perché lui m'aveva molto appoggiato sta cosa del "Finché non ci sono delle scuse non si guarda." Ora io vi dico la verità, so che c'è la live di Gianluca, cioè lo so e non c'ho niente contro Gianluca e voce zero. che quel giorno era il giorno del casino e credo che fosse proprio inutile un confronto. Ho saputo, perché anche qui devo essere onesto, io non ho visto tutto, ho visto delle clip, ma avete detto che si è girato intorno al discorso della finestra, si è girato intorno a un sacco di roba, quindi non la vedrò mai, probabilmente, oppure sarà anche un bonus. Sì, perché diciamolo
 

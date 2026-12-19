@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/01-transcript-provo-il-fast-food-di-ciccio-gamer89-con-kodomo/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/01-transcript-provo-il-fast-food-di-ciccio-gamer89-con-kodomo/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # PROVO il FAST FOOD di CiccioGamer89 con KODOMO
 
-- **Uploader:** Giuliacrossbow
+- **Canale:** Giuliacrossbow
 - **URL:** https://www.youtube.com/watch?v=g7p9DsJOu6g
-- **Duration:** 25:49
-- **Playlist index:** 1
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 25:49
+- **Posizione nella playlist:** 1
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Allora regà, siamo all'anteprima di Elio e io devo fare questa proposta a Chiara Ma che lei non sa. Sì. Ah, i va sì di accompagnarmi da questa pazzia, ovvero andare a provare la nuova hamburgeria di Ciccio Gamer. Ma che stai a di? Ma non è vero. Daje, sì, daje, sì, troppo lo stav a fa' Oh, comunque posso dire una cosa? La cosa positiva delle anteprime, vedi che te te nutrono, te danno da magna pure, quindi e che roba carinella. Roba di una certa qualità. Sì, il paninetto, la pizzetta, guarda che carinelli che sono. Tipo per bambini, caramellette. Va che carinelli. Qua c'è il popcorn. Popcorn. Sì, qua c'è i popcorn. Cap Mango i panini adesso. Sì, sì. squagliate, letteralmente qualche giorno dopo. Madonna regà che caldo. Se creva, se schiatta di caldo. Oggi è il primo giorno di vero caldo estivo. Secondo me Ma è una cosa assurda. Poi tra l'altro io poi i ragazzi non lo sanno, ma ho registrato un altro video a pranzo. Voglio voglio schiatta oggi. Mamma mia. Mamma mia
 

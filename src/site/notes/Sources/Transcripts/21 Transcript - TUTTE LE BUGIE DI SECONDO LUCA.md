@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/21-transcript-tutte-le-bugie-di-secondo-luca/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/21-transcript-tutte-le-bugie-di-secondo-luca/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # TUTTE LE BUGIE DI SECONDO LUCA
 
-- **Uploader:** DBG Archives
+- **Canale:** DBG Archives
 - **URL:** https://www.youtube.com/watch?v=SDTaGkSIunQ
-- **Duration:** 23:31
-- **Playlist index:** 21
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 23:31
+- **Posizione nella playlist:** 21
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Ragazzi, è successa una cosa che io ritengo grave. Il video in questione è questo qua, è denso di accuse molto pesanti, interpretazioni decisamente arbitrarie del mio operato, basate su poca esperienza, come da lui dichiarato, da cui derivano, ed è il motivo per cui sto qua, delle grosse bugie. Ripeto, io pensavo fosse uno scherzo, lo dico sinceramente, perché questa impostazione alla falsissimo, ho detto "Vabbè, sarà una parodia, sarà un qualcosa di di parodico". È un video serio, nonostante scimmiotti il format di Corona falsissimo, questa è una scelta sua, se secondo lui dà credibilità a questa cosa, buon per lui. Adesso commento tutto quello che c'è da dire. Poi salta fuori questo personaggio DBG. Le persone dicendo "Guarda Luca che questo qua parla di te, ok? E non ne parla benissimo". Quindi, come vedete, eh, Luca introduce la cosa dicendo che, sostanzialmente, è informato dalle persone. Non non potrei mai basarmi su dei messaggi privati mandati dalle persone maturare un giudizio su qualcuno, soprattutto quando poi uno vuole anche esprimersi nei nei confronti di qualcuno, come seguirà. Ma si parla
 

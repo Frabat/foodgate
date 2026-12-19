@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/06-transcript-reagiamo-a-i-panini-da-dieci-di-cicciogames-di-franchino-reaction-con-dario-moccia/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/06-transcript-reagiamo-a-i-panini-da-dieci-di-cicciogames-di-franchino-reaction-con-dario-moccia/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # REAGIAMO A "I PANINI da DIECI di CICCIOGAMES" DI FRANCHINO | Reaction con Dario Moccia
 
-- **Uploader:** Dario Moccia
+- **Canale:** Dario Moccia
 - **URL:** https://www.youtube.com/watch?v=njC_7kblX4E
-- **Duration:** 58:02
-- **Playlist index:** 6
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 58:02
+- **Posizione nella playlist:** 6
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:01]** Questo video è sponsorizzato da Sili per forza. Come ho detto anche a Mario poco fa, io non so un cazzo, cioè ho visto solamente le reaction di Nanni. So che Giulia è andata a provare fan di Ciccio, Ciccio si era un po' presa perché per i commenti sotto i social, il meme sotto i social, eccetera, eccetera, però abbiamo bisogno di un altro parere perché non possiamo assolutamente farci un'idea sulla questione senza il parere di un altro food blogger che ci propone un altro punto di vista, un'altra campana sull'argomento, secondo me, no? E chi meglio di Franchino può dirci questa cosa? Tra l'altro a parte appena Giulia, no, è stata è stata accusata da Ciccio, ha avuto questo piccolo dising. Franchino, come osi toccare a a mia allieva? Come toccare la mia allieva? Oh! Oh! Non tocca Giulia, ho cresciuto come se fosse la mia pupa. L'ho portata così sulla mano. L'ho levata io, l'ho inventata io, l'ho scoperta io. Ciccio tazzedda. E quindi andò subito a provare Panini col suo sguardo torvo. Sì, se vero. Uh, mi tocca la pupa. Non me tocca la pupa. So franchino son magnato Roma,
 

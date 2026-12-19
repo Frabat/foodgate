@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/27-transcript-riccardo-dose-in-live-per-rispondere-agli-scandali-space-patty-21-agency-giulia-e-franch/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/27-transcript-riccardo-dose-in-live-per-rispondere-agli-scandali-space-patty-21-agency-giulia-e-franch/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # Riccardo Dose in Live per RISPONDERE agli SCANDALI: Space Patty, 21 Agency, Giulia e Franchino Etc
 
-- **Uploader:** NONè il Cerbero Podcast
+- **Canale:** NONè il Cerbero Podcast
 - **URL:** https://www.youtube.com/watch?v=yjtgEIUcGys
-- **Duration:** 1:57:18
-- **Playlist index:** 27
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 1:57:18
+- **Posizione nella playlist:** 27
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Yabadu! E benvenuti in questa nuova trasmissione del non è Buonasera a tutti. Buonasera. Buonasera. Come state? Come state? >> Buonasera. Buonasera a tutti. Voglio dire che abbiamo già testato la pazienza dell'ospite ed è molto paziente perché tu hai detto qualche live fa che non avevamo ancora avuto problemi tecnici quest'anno. >> È vero, ce l'abbiamo avuti stasera. Ecco, arrivo. >> Ma eccoci qua e abbiamo anche il nostro ospite già qui con noi. Diamo il benvenuto al processo di Norim Burger a Riccardo Dose. Buonasera. Buonasera. >> Ciao ragazzi, tutto bene? >> Come va? >> Alla grande a voi? Ma diciamo sto bene, sto bene, pure se in realtà ho affrontato questo weekend dove stavo proprio benissimo, però sto bene, sto bene. >> Ecco. >> Ottimo. Allora, allora io, guarda, partirei subito così, Riccardo, visto che sono state dette tante tante tante
 

@@ -1,13 +1,13 @@
 ---
-{"dg-publish":true,"permalink":"/topics/21-agency-conflict-of-interest/","tags":["topic","21-agency","space-patty"],"dg-note-properties":{"type":"topic","tags":["topic","21-agency","space-patty"]}}
+{"dg-publish":true,"permalink":"/topics/21-agency-conflict-of-interest/","tags":["topic","21-agency","space-patty"],"noteIcon":"","dg-note-properties":{"type":"topic","tags":["topic","21-agency","space-patty"]}}
 ---
 
-# 21 Agency conflict of interest
+# Conflitto di interessi di 21 Agency
 
-**Core fact (registry):** [[People/Nicolas Zappella\|Nicolas Zappella]], founder of [[Companies/21 Agency\|21 Agency]], owns 33% of [[Companies/DND S.r.l.\|DND S.r.l.]] ([[Venues/Space Patty\|Space Patty]]) since 13 May 2025.
+**Fatto centrale (registro):** [[People/Nicolas Zappella\|Nicolas Zappella]], fondatore di [[Companies/21 Agency\|21 Agency]], detiene il 33% di [[Companies/DND S.r.l.\|DND S.r.l.]] ([[Venues/Space Patty\|Space Patty]]) dal 13 maggio 2025.
 
-**Problem:** 21 Agency clients ([[People/Vittorio Gucci\|Vittorio Gucci]], [[People/Habibi\|Habibi]], founders of [[Venues/Il Tubo\|Il Tubo]], others) published positive Space Patty content without disclosing the business link; Gucci said "io loro non li conosco". [[People/Riccardo Dose\|Riccardo Dose]]'s launch video named only himself and Dadda.
+**Problema:** i clienti di 21 Agency ([[People/Vittorio Gucci\|Vittorio Gucci]], [[People/Habibi\|Habibi]], i fondatori di [[Venues/Il Tubo\|Il Tubo]], altri) hanno pubblicato contenuti positivi su Space Patty senza dichiarare il legame commerciale; Gucci ha detto "io loro non li conosco". Il video di lancio di [[People/Riccardo Dose\|Riccardo Dose]] nominava solo lui e Dadda.
 
-**Defence (Dose, video 27):** not hidden — Zappella followed on IG as founder; public registry.
+**Difesa (Dose, video 27):** non era nascosto — Zappella era seguito su IG come fondatore; registro pubblico.
 
-**Other threads:** Dose's claimed 40% of 21 Agency never executed; agency = personal VAT → Dubai company (Feb 2026). Investigation by [[People/Charlotte Matteini\|Charlotte Matteini]] (videos 18, 19, 24). Possible unfair-competition angle (video 18).
+**Altri filoni:** il 40% di 21 Agency affermato da Dose non sarebbe mai stato formalizzato; agenzia = partita IVA personale → società di Dubai (feb. 2026). Indagine di [[People/Charlotte Matteini\|Charlotte Matteini]] (video 18, 19, 24). Possibile profilo di concorrenza sleale (video 18).

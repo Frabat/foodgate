@@ -1,7 +1,7 @@
 ---
-{"dg-publish":true,"permalink":"/venues/gelateria-olimpo/","tags":["venue","21-agency"],"dg-note-properties":{"type":"venue","tags":["venue","21-agency"]}}
+{"dg-publish":true,"permalink":"/venues/gelateria-olimpo/","tags":["venue","21-agency"],"noteIcon":"","dg-note-properties":{"type":"venue","tags":["venue","21-agency"]}}
 ---
 
 # Gelateria Olimpo
 
-Gelato shop; partners claimed: [[People/Stefano Corti\|Stefano Corti]] and [[People/Steven Basalari\|Steven Basalari]] (video 18). [[Companies/21 Agency\|21 Agency]] client.
+Gelateria; soci dichiarati: [[People/Stefano Corti\|Stefano Corti]] e [[People/Steven Basalari\|Steven Basalari]] (video 18). Cliente di [[Companies/21 Agency\|21 Agency]].

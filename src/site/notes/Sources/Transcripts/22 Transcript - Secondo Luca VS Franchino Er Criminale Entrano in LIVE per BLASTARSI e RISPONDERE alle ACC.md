@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/22-transcript-secondo-luca-vs-franchino-er-criminale-entrano-in-live-per-blastarsi-e-rispondere-alle-acc/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/22-transcript-secondo-luca-vs-franchino-er-criminale-entrano-in-live-per-blastarsi-e-rispondere-alle-acc/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # Secondo Luca VS Franchino Er Criminale: Entrano in LIVE per BLASTARSI e RISPONDERE alle ACCUSE 🔥
 
-- **Uploader:** NONè il Cerbero Podcast
+- **Canale:** NONè il Cerbero Podcast
 - **URL:** https://www.youtube.com/watch?v=JS66qDVDlxc
-- **Duration:** 3:40:04
-- **Playlist index:** 22
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 3:40:04
+- **Posizione nella playlist:** 22
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:01]** Ho ricevuto un invito da una persona che ho criticato più volte e capiterà anche oggi. C'ho parlato in privato e l'invito si è anche esteso, però l'invito stesso ha un problema. L'invito consiste nel vieni qui da me a mangiare e dici quello che ne pensi, come vuoi tu, senza filtri. Ti pago il viaggio andata e ritorno e l'hotel. Questa cosa non la sapete neanche voi, eh, ma è stata detta oggi. Mi è stata fatta questa proposta in privato, invece il contenuto pubblico è questo, quindi reaction please. Il king, autocelebrato king dei panini, Vittorio Gucci. Il pancio, Mister Flay, Denny Mello, tutto senza luce. >> No, aspetta però, eh, [schiarire la voce] devi faare una cortesia. Oggi oggi ti voglio sfrutta bene bene. Regia,
 

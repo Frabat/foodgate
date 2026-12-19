@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/28-transcript-dose-e-dadda-recensiscono-vittorio-gucci-abbiamo-un-problema-anzi-21/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/28-transcript-dose-e-dadda-recensiscono-vittorio-gucci-abbiamo-un-problema-anzi-21/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # Dose e Dadda RECENSISCONO Vittorio Gucci ABBIAMO UN PROBLEMA, Anzi 21...
 
-- **Uploader:** DBG Archives
+- **Canale:** DBG Archives
 - **URL:** https://www.youtube.com/watch?v=gsV1H6PEqEY
-- **Duration:** 1:05:37
-- **Playlist index:** 28
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 1:05:37
+- **Posizione nella playlist:** 28
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Allora, eh, io sono blind, eh, non so niente, non so niente, cioè so che e lo faremo il confronto, è stato provato l'SPQR, perché me l'ha detto Rebecca dalla chat che saluto, e quindi possiamo fare il confronto con il video di Bruce che era un video eh, diciamo meno legato a un accordo, forse. Eh, non so neanche sinceramente se qua, nel video che vedremo di Dose, lo dico già, vi introduco all'argomento, Dose e Dada vanno a provare Vittorio Gucci. Ora, eh, piccolo piccola introduzione che forse vi siete persi dalle puntate precedenti, Dose possiede il 40% di 21 Marketing Agency, la quale ha sotto il suo cappello eh, l'influencer Vittorio Gucci, il che quindi configura, diciamo, una collaborazione un po' particolare eh, che non è definibile eh, regolarmente nei negli hashtag consueti che sappiamo del discorso ADV, gifted, eccetera, ma è comunque una una lente con la quale dobbiamo sicuramente
 

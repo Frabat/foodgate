@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/33-transcript-andiamo-da-habibi-per-un-confronto-faccia-a-faccia-la-confessione/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/33-transcript-andiamo-da-habibi-per-un-confronto-faccia-a-faccia-la-confessione/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # 👊🏻 ANDIAMO da HABIBI per un CONFRONTO FACCIA a FACCIA! | la confessione
 
-- **Uploader:** Senza Luci
+- **Canale:** Senza Luci
 - **URL:** https://www.youtube.com/watch?v=CQezIKb60fI
-- **Duration:** 1:08:51
-- **Playlist index:** 33
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 1:08:51
+- **Posizione nella playlist:** 33
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** No, ma io volevo darti uno schiaffo, ma non posso. Minchia, già detto che voleva tirarmi uno schiaffo. Lo attacca per primo sul fake crunch. Gli rompi i [ __ ] dall'inizio. Stai zitto. Metti in discussione la nostra credibilità e dici che noi non siamo seri, allora io metto in risalto una cosa gravissima in cui dimostro che ti [musica] vendi per quello che non sei. Allora c Non mi fa bestimare che io non bestemmo. Io su questo divento pazzo io perché io non fomentare Gucci contro [musica] di noi per vie traversa. Se vuoi ci metti la faccia, vieni qui e ci metti la faccia. Perché Gucci ha detto che noi abbiamo scambiato il suo panino. Ma chi ti chiama del Fotgate? No, dimmelo. Chi ti chiama? Fran cazzo dici, Gabri? Porco duo, non siamo però coerenti né onesti, cioè chiudiamo tutto e basta. Giorno noi abbiamo mangiato la piadina via Bibbi e non era buona. Quanto insicuro dire che Franchino non ha avuto nemmeno le palle [musica] di andare da Bibi. Ma vai da Bibi. Ma che cazzo gliene fotta a Franchino? Mi sto molto per incazzare con i commenti, [musica] eh, non mi incazzo. Franchino annientato. Allora, io non voglio depensanti nel senso della Ok, mi dissocio da ogni dichiarazione che Emanuele Pontano farà. Ora [musica]
 

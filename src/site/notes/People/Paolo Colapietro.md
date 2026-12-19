@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/people/paolo-colapietro/","tags":["person","registry"],"dg-note-properties":{"type":"person","aliases":[],"role":"Company director","tags":["person","registry"]}}
+{"dg-publish":true,"permalink":"/people/paolo-colapietro/","tags":["person","registry"],"noteIcon":"","dg-note-properties":{"type":"person","aliases":[],"role":"Amministratore di società","tags":["person","registry"]}}
 ---
 
 # Paolo Colapietro
 
-## Bio
-Company director listed in the registry for [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]] and [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]]. He is not a public figure; his only role here is that business position.
+## Biografia
+Amministratore di società indicato nel registro per [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]] e [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]]. Non è una figura pubblica; il suo unico ruolo qui è questa carica societaria.
 
-Sole director of both [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]] and [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]] (registry); director of Star Kitchen since 2021 (then K Service S.r.l.). Not a public figure — business role only.
+Amministratore unico sia di [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]] sia di [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]] (registro); amministratore di Star Kitchen dal 2021 (allora K Service S.r.l.). Non è una figura pubblica — solo ruolo societario.

@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/19-transcript-flame-vs-habibi-bandito-burrito-vs-ilkingobiz-gran-finale-stagione-1/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/19-transcript-flame-vs-habibi-bandito-burrito-vs-ilkingobiz-gran-finale-stagione-1/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # 🔥 FLAME vs HABIBI 👿BANDITO BURRITO vs ILKINGOBIZ 📍GRAN FINALE STAGIONE 1
 
-- **Uploader:** Senza Luci
+- **Canale:** Senza Luci
 - **URL:** https://www.youtube.com/watch?v=gs3FTVrl4mY
-- **Duration:** 1:28:06
-- **Playlist index:** 19
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 1:28:06
+- **Posizione nella playlist:** 19
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Puntata finale del Gate sul food, incredibile. È passato Bandito Burrito a parlare con noi. È venuto Mister Flame, è venuta Charlotte Matteini. È stato veramente un casino, un'ora e mezza di delirio totale, vedetevela perché è bellissima. Ma abbiamo aperto anche un altro gate. >> Metti punti hype, metti like e commentate perché i vostri feedback sono importanti, altrimenti diventate pelati come me. >> Buonasera comandante. Come sta? [applauso] Guardare >> che ha f ha chiamato stasera comandante. >> No, non volevo non volevo infierire e quindi sono rimasto in silenzio. >> Ah, dice no, perché prima c'è stato uno scontro, lo dico per gli amici di YouTube tra Pantano e Gianni Bianco. Probabilmente una volta al mese faremo
 

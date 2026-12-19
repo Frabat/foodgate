@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/people/charlotte-matteini/","tags":["person","journalist","21-agency"],"dg-note-properties":{"type":"person","aliases":["Matteini"],"role":"Journalist","tags":["person","journalist","21-agency"]}}
+{"dg-publish":true,"permalink":"/people/charlotte-matteini/","tags":["person","journalist","21-agency"],"noteIcon":"","dg-note-properties":{"type":"person","aliases":["Matteini"],"role":"Giornalista","tags":["person","journalist","21-agency"]}}
 ---
 
 # Charlotte Matteini
 
-## Bio
-Journalist. During the saga she pulled business-registry records on [[Venues/Space Patty\|Space Patty]]'s owners and on [[Companies/21 Agency\|21 Agency]]. Our own registry extract confirms her findings on [[Companies/DND S.r.l.\|DND S.r.l.]].
+## Biografia
+Giornalista. Durante la vicenda ha estratto le visure camerali sui titolari di [[Venues/Space Patty\|Space Patty]] e su [[Companies/21 Agency\|21 Agency]]. La nostra estrazione dal registro conferma i suoi risultati su [[Companies/DND S.r.l.\|DND S.r.l.]].
 
-Journalist who pulled the visure for [[Companies/DND S.r.l.\|DND S.r.l.]], [[Companies/Dose S.r.l.\|Dose S.r.l.]], [[People/Nicolas Zappella\|Nicolas Zappella]] and [[Companies/21 Agency\|21 Agency]] (videos 18, 19, 24, 25). Findings (34/33/33, Zappella partner, 21 Agency = personal VAT → Dubai) **confirmed by our registry extract** for DND.
+Giornalista che ha ottenuto le visure di [[Companies/DND S.r.l.\|DND S.r.l.]], [[Companies/Dose S.r.l.\|Dose S.r.l.]], [[People/Nicolas Zappella\|Nicolas Zappella]] e [[Companies/21 Agency\|21 Agency]] (video 18, 19, 24, 25). Risultati (34/33/33, Zappella socio, 21 Agency = partita IVA personale → Dubai) **confermati dalla nostra estrazione dal registro** per DND.

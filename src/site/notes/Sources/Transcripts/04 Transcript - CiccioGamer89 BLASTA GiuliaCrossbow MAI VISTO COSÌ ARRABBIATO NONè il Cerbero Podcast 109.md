@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/04-transcript-ciccio-gamer89-blasta-giulia-crossbow-mai-visto-cosi-arrabbiato-no-ne-il-cerbero-podcast-109/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/04-transcript-ciccio-gamer89-blasta-giulia-crossbow-mai-visto-cosi-arrabbiato-no-ne-il-cerbero-podcast-109/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # CiccioGamer89 BLASTA GiuliaCrossbow 🍔 MAI VISTO COSÌ ARRABBIATO 😱| NONè il Cerbero Podcast #109
 
-- **Uploader:** NONè il Cerbero Podcast
+- **Canale:** NONè il Cerbero Podcast
 - **URL:** https://www.youtube.com/watch?v=TKzggXkf1cw
-- **Duration:** 2:54:49
-- **Playlist index:** 4
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 2:54:49
+- **Posizione nella playlist:** 4
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** [Musica] Yabad [Musica] e benvenuti in questa nuova trasmissione del non è. Ciao a tutti. Ciao a tutti. Buon lunedì. Come state? Come state? Mamma mia, ragazzi, questa è una settimana che parte col botto. Grazie mille intanto per i sub a Razel e a Duding Darn. Grazie mille. Grazie mille. Vi dico subito, sub scontate del 35% abbiamo attivato la promozione che durerà Ho messo 10 ore. Ragazzi, bicicchiere Smusi, grandissimo, top mod del canale, grazie mille, grazie mille, grande. Quindi questa promozione, ragazzi, durerà solamente 10 ore, quindi se sblocchiamo, come vedete dal sub qua
 

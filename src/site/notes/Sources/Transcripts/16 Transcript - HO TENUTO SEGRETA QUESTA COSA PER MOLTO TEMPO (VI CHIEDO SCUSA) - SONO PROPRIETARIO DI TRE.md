@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/16-transcript-ho-tenuto-segreta-questa-cosa-per-molto-tempo-vi-chiedo-scusa-sono-proprietario-di-tre/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/16-transcript-ho-tenuto-segreta-questa-cosa-per-molto-tempo-vi-chiedo-scusa-sono-proprietario-di-tre/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # HO TENUTO SEGRETA QUESTA COSA PER MOLTO TEMPO (VI CHIEDO SCUSA) - SONO PROPRIETARIO DI  TRE AZIENDE!
 
-- **Uploader:** Riccardo Dose
+- **Canale:** Riccardo Dose
 - **URL:** https://www.youtube.com/watch?v=5tbOU4uxW70
-- **Duration:** 15:39
-- **Playlist index:** 16
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 15:39
+- **Posizione nella playlist:** 16
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Amici, buongiorno. Sono molto contento di realizzare questo video perché oggi vi parlerò di alcune cose di cui non vi ho mai parlato. Lo sapete benissimo che ormai realizzo contenuti su internet da ormai 12 anni. Mi sento vecchio, probabilmente ho rappresentato l'infanzia di molti di voi. Molto spesso mi capita di incontrarvi in giro, mi fermate, mi guardate negli occhi e mi dite "Ma lo sai che io ti seguivo quando ero un ragazzino?" Cioè, "È 10 anni fa, quando avevo 10 anni, guardavo tutti i tuoi video. E ora quanti ne hai?" "20". Dicevo, 12 anni fa ho iniziato a fare video, ho iniziato con dei contenuti totalmente demenziali. ironici, stupidi, chiamateli come volete, per poi con il tempo piano piano evolvermi in altre tipologie di contenuti come possono essere le esplorazioni di luoghi abbandonati, video in generale sul cibo, ristoranti, fast food, supermercati, video sui viaggi, video sugli hotel. Quindi spero che almeno sotto questo punto di vista ci sia stata un'evoluzione positiva, costruttiva. Lo spero. Il denominatore comune multiplo di tutti questi contenuti è sempre stato uno solo. Leggerezza. Ho sempre messo in piano la nostra simpatia, la nostra spontaneità. Non ho mai cercato in nessun modo di appesantire le vostre vite. La mia unica pretesa è che voi
 

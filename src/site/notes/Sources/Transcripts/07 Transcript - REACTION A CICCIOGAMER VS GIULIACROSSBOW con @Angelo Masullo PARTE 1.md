@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/07-transcript-reaction-a-cicciogamer-vs-giuliacrossbow-con-angelo-masullo-parte-1/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/07-transcript-reaction-a-cicciogamer-vs-giuliacrossbow-con-angelo-masullo-parte-1/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # REACTION A CICCIOGAMER VS GIULIACROSSBOW con @Angelo Masullo  PARTE 1
 
-- **Uploader:** CavernaRewinD
+- **Canale:** CavernaRewinD
 - **URL:** https://www.youtube.com/watch?v=KWbuyf8PIEk
-- **Duration:** 1:17:17
-- **Playlist index:** 7
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 1:17:17
+- **Posizione nella playlist:** 7
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Ma no, ma mica la critica è che non è piaciuto l'atteggiamento sottoi suoi social. Nei social, sotto, sotto nei commenti. Nei commenti. Non mi cadere su queste cose. Nei comment. Hai ragione, hai ragione. Fammi indovinare. Giusto. Forse gli ha dato fastidio l'atteggiamento nei suoi social, sotto i suoi social. Forse le risposte che lei ha dato nei commenti sotto i suoi social, non il video in sé. Mi ha dato molto fastidio l'atteggiamento molto irrispettoso di Giulia nei miei confronti sotto i suoi social. Questa questa è il problema è che poi quando sono andato che poi intuisco eh che sta per arrivare una frase dove non è piaciuto l'atteggiamento. L'atteggiamento l'atteggiamento non è piaciuto. Il pane è cambiato. Comincia un attimo a rinunciare a Shell. Ma come ti permetti subito senza motivo, ma sei una pianta grassa vera e propria.
 

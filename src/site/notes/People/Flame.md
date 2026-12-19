@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/people/flame/","tags":["person","habibi"],"dg-note-properties":{"type":"person","aliases":[],"role":"Creator","tags":["person","habibi"]}}
+{"dg-publish":true,"permalink":"/people/flame/","tags":["person","habibi"],"noteIcon":"","dg-note-properties":{"type":"person","aliases":[],"role":"Creator","tags":["person","habibi"]}}
 ---
 
 # Flame
 
-## Bio
-Content creator who faced [[People/Habibi\|Habibi]] in [[People/Senza Luci\|Senza Luci]]'s season-one finale (video 19).
+## Biografia
+Content creator che ha affrontato [[People/Habibi\|Habibi]] nella finale della prima stagione di [[People/Senza Luci\|Senza Luci]] (video 19).
 
-Faced [[People/Habibi\|Habibi]] at [[People/Senza Luci\|Senza Luci]] season finale (video 19).
+Ha affrontato [[People/Habibi\|Habibi]] alla finale di stagione di [[People/Senza Luci\|Senza Luci]] (video 19).

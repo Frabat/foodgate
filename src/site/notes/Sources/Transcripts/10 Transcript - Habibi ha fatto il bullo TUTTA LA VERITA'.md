@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/10-transcript-habibi-ha-fatto-il-bullo-tutta-la-verita/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/10-transcript-habibi-ha-fatto-il-bullo-tutta-la-verita/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # Habibi ha fatto il bullo? TUTTA LA VERITA'....
 
-- **Uploader:** Secondo Luca
+- **Canale:** Secondo Luca
 - **URL:** https://www.youtube.com/watch?v=QTQlo0C4nis
-- **Duration:** 13:36
-- **Playlist index:** 10
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 13:36
+- **Posizione nella playlist:** 10
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Signori, buongiorno. Sono qui perché sento la necessità di fare un contenuto per cercare di rispondere a più persone possibili. Ok? Mi riferisco al video ovviamente di Abibi, nel quale sotto i commenti non sono mancate cose oggettivamente dell'altro mondo. Partiamo da quello più blasonato, il si vede che avevi paura. Allora, io vi inviterei a provare a scrivere su Google eh espressioni di paura e vedere se una di quelle corrisponde a quella che ho avuto io nel video, perché vi faccio un piccolo recap. Ehm, adesso vi metto le clip di come è iniziato il video, così anche un altro di voi mi ha scritto che era, si vede che era tutto preparato. Pensa quanto sei becero, però va bene. Praticamente cosa succede? Lo analizziamo insieme. Io arrivo davanti il mio videomaker pagato, perché anche lì un altro mi ha scritto, "Tutti gli altri video li hai fatti da solo, questo
 

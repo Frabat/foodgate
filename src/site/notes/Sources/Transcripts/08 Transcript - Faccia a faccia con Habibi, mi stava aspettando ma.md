@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/08-transcript-faccia-a-faccia-con-habibi-mi-stava-aspettando-ma/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/08-transcript-faccia-a-faccia-con-habibi-mi-stava-aspettando-ma/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # Faccia a faccia con Habibi, mi stava aspettando ma...
 
-- **Uploader:** Secondo Luca
+- **Canale:** Secondo Luca
 - **URL:** https://www.youtube.com/watch?v=ZO1PxIu6kOw
-- **Duration:** 18:02
-- **Playlist index:** 8
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 18:02
+- **Posizione nella playlist:** 8
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Signori, benvenuti in questo nuovo video. Alle mie spalle Abibi. Siamo qui per scoprire il mondo dello showarma. Me l'avete chiesto in tantissimi fin dal primo video, quindi portiamo a casa questo contenuto e viviamoci l'esperienza. Eccolo. >> Ah, tu hai parlato Non hai parlato bene di me. >> Io invece >> Hai fatto Hai Hai fatto Aspetta, è stato lui? >> È stato lui. Sai che qui >> è è il locale per mangiare bene. Ma non >> E infatti io sono qua per scoprirlo. >> Ok. Sono qua per scoprirlo e mi piacerebbe farlo in maniera clean, pulita, quindi niente tagli, niente cazzate, niente giochi. >> Perché guarda che Allora ragazzi, ve lo dico una cosa, qua è il locale sbagliato per fare i perché qualcuno è venuto e ha preso schiaffi, quindi Sì, >> davvero. Fisicamente schiaffì. Amente schiaffi, quindi non è non è il locale per fare. Allora, tutto quello che vedi su su su internet è vero. Non sono uno tranquillo, sono uno che sta a f da mangiare e io sono il King Kong dell'agnello, sono il re del shawarma, quindi se vuoi venire per mangiare bene educatamente sei benvenuto. Se vuoi fare
 

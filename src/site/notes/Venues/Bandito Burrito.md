@@ -1,7 +1,7 @@
 ---
-{"dg-publish":true,"permalink":"/venues/bandito-burrito/","tags":["venue","dorel"],"dg-note-properties":{"type":"venue","city":"Reggio Emilia","tags":["venue","dorel"]}}
+{"dg-publish":true,"permalink":"/venues/bandito-burrito/","tags":["venue","dorel"],"noteIcon":"","dg-note-properties":{"type":"venue","city":"Reggio Emilia","tags":["venue","dorel"]}}
 ---
 
 # Bandito Burrito
 
-Pub/burrito place of [[People/Dorel\|Dorel]] in Reggio Emilia (video 19).
+Locale pub/burrito di [[People/Dorel\|Dorel]] a Reggio Emilia (video 19).

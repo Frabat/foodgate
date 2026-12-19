@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/18-transcript-la-21-agency-di-riccardo-dose-esiste-davvero-con-il-mori-e-charlotte-matteini/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/18-transcript-la-21-agency-di-riccardo-dose-esiste-davvero-con-il-mori-e-charlotte-matteini/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # LA 21 AGENCY di RICCARDO DOSE esiste davvero???🔥Con Il Mori e Charlotte Matteini
 
-- **Uploader:** Senza Luci
+- **Canale:** Senza Luci
 - **URL:** https://www.youtube.com/watch?v=vC7WU11x5yE
-- **Duration:** 1:29:31
-- **Playlist index:** 18
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 1:29:31
+- **Posizione nella playlist:** 18
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Scandalo 21 Agency. Siamo alla soluzione finale. Oggi ospiti Charlotte Matteini con cui abbiamo fatto l'inchiesta e il Mori a commentarla con noi. Mettete hype e sfondate il canale di like. Madre de Dios, il pantano. Pantano, pantano. Pantano, pantano. >> Oggi è serata importante, Andre. Oggi è serata importante. >> Ah, giacca addirittura. [musica] >> E gia. Eh, ragazzi, ma questa è senza luce, eh. Cioè, non è che >> oggi giacca oggi giacchetta >> è l'inchiesta oggi è da inchiesta oggi oggi è inchiesta. Oggi è inchiesta. Diretor cannella, cannella giovane italiano inalto la fumo lento.
 

@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/people/il-mori/","tags":["person","channel"],"dg-note-properties":{"type":"person","aliases":[],"role":"Creator","tags":["person","channel"]}}
+{"dg-publish":true,"permalink":"/people/il-mori/","tags":["person","channel"],"noteIcon":"","dg-note-properties":{"type":"person","aliases":[],"role":"Creator","tags":["person","channel"]}}
 ---
 
 # Il Mori
 
-## Bio
-Content creator. He joined [[People/Charlotte Matteini\|Charlotte Matteini]] at [[People/Senza Luci\|Senza Luci]] for the episode on whether [[Companies/21 Agency\|21 Agency]] really exists.
+## Biografia
+Content creator. Ha affiancato [[People/Charlotte Matteini\|Charlotte Matteini]] da [[People/Senza Luci\|Senza Luci]] nella puntata su se [[Companies/21 Agency\|21 Agency]] esista davvero.
 
-Guest with [[People/Charlotte Matteini\|Charlotte Matteini]] at [[People/Senza Luci\|Senza Luci]] on whether [[Companies/21 Agency\|21 Agency]] exists (video 18).
+Ospite con [[People/Charlotte Matteini\|Charlotte Matteini]] da [[People/Senza Luci\|Senza Luci]] sull'esistenza di [[Companies/21 Agency\|21 Agency]] (video 18).

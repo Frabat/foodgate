@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/29-transcript-dbg-viene-al-senza-luci-e-risponde-alle-accuse-di-secondo-luca/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/29-transcript-dbg-viene-al-senza-luci-e-risponde-alle-accuse-di-secondo-luca/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # DBG viene al SENZA LUCI e RISPONDE alle ACCUSE di SECONDO LUCA! 😱🔥
 
-- **Uploader:** Senza Luci
+- **Canale:** Senza Luci
 - **URL:** https://www.youtube.com/watch?v=lSvejYjaGsE
-- **Duration:** 40:14
-- **Playlist index:** 29
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 40:14
+- **Posizione nella playlist:** 29
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** DBG contro secondo Luca, signori, dove inizia il bullismo e dove c'è del boomerismo? Scopriamolo insieme. Addentriamoci in questo sottobosco del Footgate. È una voglia di DBG quella di tuzzicare secondo Luca o è secondo Luca che ha bisogno di gbare in nuove bolle? Lasciate like, signori, scopriamolo insieme. Ciao, disoccupati. Pantano, pantano, suena forte senza luanto. Buonasera, compagno. >> Canella, canella. Mamma mia canella mamma mia il direttore in piazza manca la stanza Milano danza. Potevamo andare su il nuovo regolamento del web, potevamo andare sulla guerra, potevamo parlare della crisi e diciamo del
 

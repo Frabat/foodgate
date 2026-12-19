@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/sources/transcripts/34-transcript-la-folle-spirale-dei-food-influencer-italiani/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/sources/transcripts/34-transcript-la-folle-spirale-dei-food-influencer-italiani/","noteIcon":"","dg-note-properties":{}}
 ---
 
 # La folle spirale dei food influencer italiani
 
-- **Uploader:** Robugin
+- **Canale:** Robugin
 - **URL:** https://www.youtube.com/watch?v=re918E056hI
-- **Duration:** 36:21
-- **Playlist index:** 34
-- **Transcript:** Italian (auto-generated)
+- **Durata:** 36:21
+- **Posizione nella playlist:** 34
+- **Trascrizione:** italiano (generata automaticamente)
 
-## Transcript
+## Trascrizione
 
 **[00:00]** Secondo me Allora, secondo me l'inizio i panini facevano cagare al cazzo, cioè proprio, ma perché? Ma perché non erano sotto la mia ala. Noi abbiamo pagato un'agenzia di food di Milano che poi è stata sbolognata a calci in culo da me medesimo. Questo è Mirko Alessandrini. Per milioni di persone cresciute su internet in Italia è semplicemente Ciccio Gamer 89. Le parole che avete appena sentito le ha dette lui in diretta ospite al Senza Luci Podcast. Il 15 maggio 2026 quell'estratto diventa pubblico e quello che dice è preciso il ristorante con il suo nome sull'insegna per mesi ha venduto panini scadenti. La parte strana però non è la missione in sé. Quasi un anno prima qualcun altro aveva detto esattamente la stessa cosa sui suoi panini e per averla detta si era visto arrivare gli avvocati. Tra quel momento e questa missione passano esattamente 309 giorni. Per capire cosa succede in mezzo e chi c'è davvero dietro quel bancone dobbiamo tornare al 15 giugno 2025. Ma prima di entrare nella storia, lo sponsor di oggi è Instant Gaming. Se giocate su PC è la piattaforma dove trovate le key ufficiali a prezzi
 
