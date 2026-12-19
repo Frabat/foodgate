@@ -1,55 +1,55 @@
 ---
-{"dg-publish":true,"permalink":"/videos/15-vittorio-gucci-e-habibi-cacciati-da-franchino-noi-sappiamo-la-verita/","title":"VITTORIO GUCCI e HABIBI cacciati da FRANCHINO! Noi sappiamo LA VERITÀ!!!","tags":["video","podcast","21-agency","habibi","fake-reviews"],"dg-note-properties":{"type":"video","index":15,"title":"VITTORIO GUCCI e HABIBI cacciati da FRANCHINO! Noi sappiamo LA VERITÀ!!!","uploader":"Senza Luci","url":"https://www.youtube.com/watch?v=V2-ZmwIGLMA","duration":"54:38","tags":["video","podcast","21-agency","habibi","fake-reviews"]}}
+{"dg-publish":true,"permalink":"/videos/15-vittorio-gucci-e-habibi-cacciati-da-franchino-noi-sappiamo-la-verita/","title":"VITTORIO GUCCI e HABIBI cacciati da FRANCHINO! Noi sappiamo LA VERITÀ!!!","tags":["video","podcast","21-agency","habibi","fake-reviews"],"noteIcon":"","dg-note-properties":{"type":"video","index":15,"title":"VITTORIO GUCCI e HABIBI cacciati da FRANCHINO! Noi sappiamo LA VERITÀ!!!","uploader":"Senza Luci","url":"https://www.youtube.com/watch?v=V2-ZmwIGLMA","duration":"54:38","tags":["video","podcast","21-agency","habibi","fake-reviews"]}}
 ---
 
 # VITTORIO GUCCI e HABIBI cacciati da FRANCHINO! Noi sappiamo LA VERITÀ!!!
 
-- **Channel:** [[People/Senza Luci\|Senza Luci]]
+- **Canale:** [[People/Senza Luci\|Senza Luci]]
 - **URL:** https://www.youtube.com/watch?v=V2-ZmwIGLMA
-- **Duration:** 54:38
-- **Playlist position:** 15 / 34
-- **Transcript:** [[Sources/Transcripts/15 Transcript - VITTORIO GUCCI e HABIBI cacciati da FRANCHINO! Noi sappiamo LA VERITÀ!!!\|15 Transcript - VITTORIO GUCCI e HABIBI cacciati da FRANCHINO! Noi sappiamo LA VERITÀ!!!]]
+- **Durata:** 54:38
+- **Posizione nella playlist:** 15 / 34
+- **Trascrizione:** [[Sources/Transcripts/15 Transcript - VITTORIO GUCCI e HABIBI cacciati da FRANCHINO! Noi sappiamo LA VERITÀ!!!\|15 Transcript - VITTORIO GUCCI e HABIBI cacciati da FRANCHINO! Noi sappiamo LA VERITÀ!!!]]
 
-## Summary
-An angry [[People/Senza Luci\|Senza Luci]] episode in which the hosts (Delly, Pantano, Gabri, Emanuele and others) say [[People/Vittorio Gucci\|Vittorio Gucci]] "made fools of us". They replay the clip from video 13 in which Gucci said he had eaten at [[Venues/Franchino's trattoria\|Franchino's trattoria]]. They then show a new video Gucci posted with [[People/Habibi\|Habibi]]. In it, Gucci "surprises" Habibi with dinner in Turin at "a friend's place called Franchino". The pair are refused service, Gucci says Franchino "ran away", and Habibi calls the osteria a "centro sociale" and Franchino "Crema anale".
+## Sintesi
+Un episodio arrabbiato di [[People/Senza Luci\|Senza Luci]] in cui i conduttori (Delly, Pantano, Gabri, Emanuele e altri) dicono che [[People/Vittorio Gucci\|Vittorio Gucci]] "ci ha presi in giro". Riproducono la clip del video 13 in cui Gucci diceva di aver mangiato alla [[Venues/Franchino's trattoria\|Franchino's trattoria]]. Mostrano poi un nuovo video che Gucci ha pubblicato con [[People/Habibi\|Habibi]]. In esso, Gucci "sorprende" Habibi con una cena a Torino "da un amico, che si chiama Franchino". I due vengono rifiutati, Gucci dice che Franchino è "scappato", e Habibi definisce l'osteria un "centro sociale" e Franchino "Crema anale".
 
-The hosts argue the video proves Gucci had never eaten at Franchino's when he told them he had. They report that Franchino told Delly privately that his staff had never seen Gucci there before. They then read a comment from a diner who was present that evening, which was later deleted from Gucci's video. It says the pair arrived aggressively with microphones on and a phone hidden in a jacket pocket, threatened staff, and booked a table for three under the name "[[People/NAS\|NAS]]" (Habibi's social media manager) with allegedly fake contact and card details. A second critical comment by the rapper Shade is also discussed. The hosts debate whether a restaurant may lawfully refuse service, and whether "centro sociale" is an insult.
+I conduttori sostengono che il video dimostri che Gucci non aveva mai mangiato da Franchino quando disse loro di averlo fatto. Riferiscono che Franchino ha detto privatamente a Delly che il suo personale non aveva mai visto Gucci lì prima. Leggono poi il commento di un cliente presente quella sera, in seguito cancellato dal video di Gucci. Dice che i due sono arrivati in modo aggressivo con i microfoni accesi e un telefono nascosto nella tasca della giacca, hanno minacciato il personale e hanno prenotato un tavolo per tre a nome "[[People/NAS\|NAS]]" (il social media manager di Habibi) con recapiti e dati della carta presumibilmente falsi. Viene discusso anche un secondo commento critico del rapper Shade. I conduttori dibattono se un ristorante possa legittimamente rifiutare il servizio e se "centro sociale" sia un insulto.
 
-The hosts then broaden the attack. They say Habibi, Gucci and the [[People/Riccardo Dose\|Riccardo Dose]]/[[People/Dadda\|Dadda]] [[Venues/UFO Burger\|UFO Burger]] launch are all handled by [[Companies/21 Agency\|21 Agency]], which Gucci did not disclose while praising Dose & Dadda and disparaging Franchino. They play a wheelchair user's voice message complaining that Gucci cleared his small Milan shop for a creator's visit. They also question his "400 sandwiches a day" claim from the size of his grills. They read a 3.5-star review from a self-described former employee of a previous, now-closed Gucci business, alleging unpaid wages and unpaid suppliers. They end by inviting Gucci to prove them wrong by publishing his video, and say Delly will see him at the Dose & Dadda restaurant opening on Friday.
+I conduttori allargano poi l'attacco. Dicono che Habibi, Gucci e il lancio dell'[[Venues/UFO Burger\|UFO Burger]] di [[People/Riccardo Dose\|Riccardo Dose]]/[[People/Dadda\|Dadda]] sono tutti gestiti da [[Companies/21 Agency\|21 Agency]], cosa che Gucci non ha dichiarato mentre elogiava Dose e Dadda e screditava Franchino. Riproducono il messaggio vocale di un utente in sedia a rotelle che si lamenta del fatto che Gucci abbia fatto sgomberare il suo piccolo locale milanese per la visita di un creator. Mettono inoltre in dubbio l'affermazione dei "400 panini al giorno" in base alle dimensioni delle sue griglie. Leggono una recensione da 3,5 stelle di un sedicente ex dipendente di una precedente attività di Gucci, ora chiusa, che denuncia stipendi e fornitori non pagati. Concludono invitando Gucci a dimostrare che si sbagliano pubblicando il suo video, e dicono che Delly lo vedrà all'inaugurazione del ristorante di Dose e Dadda venerdì.
 
-## Key claims
-- Senza Luci says Gucci falsely claimed on their show (video 13) to have eaten at Franchino's. Per the hosts, his visit took place about a week later and he was not seated [06:22]–[09:30]. A host calls it a "falsa recensione" [06:22]. See [[Topics/Fake reviews\|Fake reviews]].
-- Delly says Franchino told him privately that no staff member recalled Gucci visiting before. Franchino added he could not be 100% sure because the trattoria serves about 150 covers on a Sunday [14:51]–[15:53].
-- Gucci & Habibi's own video says Franchino refused them service and "ran away", leaving his staff [04:16]–[05:19]. Habibi says that with anyone else "it would have ended in a fight" [05:19].
-- A deleted comment by a diner present that evening (a private individual, read on air) says the pair entered with "prepotenza", mics on and a phone filming from a jacket pocket. It says they threatened the chef and floor manager and demanded to be seated with a third person [12:46]. This is an eyewitness claim and unverified.
-- The same comment says the table for three was booked under the name "NAS" with a presumably fake phone number and non-existent card details, blocking a real booking [12:46]–[13:48]. A host says NAS is Habibi's social media manager and may simply have used his own name [16:57]–[18:00].
-- The hosts say Habibi's feud with Franchino began when Franchino mentioned a "fake crunch" in a story without naming him [18:00]–[19:04].
-- A host claims Habibi and Gucci are both represented by [[Companies/21 Agency\|21 Agency]], which is also handling the [[Venues/UFO Burger\|UFO Burger]] launch of [[People/Riccardo Dose\|Riccardo Dose]] and [[People/Dadda\|Dadda]] [19:04], [41:16]–[42:19]. See [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]].
-- A host says Habibi and Franchino have filed lawsuits ("querele") against each other, framed as "tell me if I'm wrong" [21:10]. This is unverified.
-- A host says Franchino's restaurant has 12 employees [20:08].
-- A host says Habibi once told Mr. Flame he would not seat him at his own restaurant either [26:34].
-- A listener's voice message says Gucci asked seated customers to leave so a creator ("RT5" in the captions) could film, and that the shop has architectural barriers for wheelchair users [28:37]–[29:43].
-- A host questions the "400 sandwiches/day" claim from grill capacity, calling it "classic 21 Agency marketing" [30:48]. A host also says Gucci had an earlier business that has closed [31:52].
-- A review read on air, by a self-described ex-employee of a previous Gucci business (worked 21 Nov 2023 – 2 Mar 2024), alleges unpaid wages and unpaid suppliers [38:07]–[39:10]. The hosts say they have not verified it.
-- A host says Gucci's earlier venue also had a 3.5 rating [36:04].
-- A host says Gucci rated Puok in Naples 6.5 in his Food King series, and that two weeks later Puok was named "best sandwich in Italy" [43:21]–[44:25].
-- Delly says he will meet Gucci "on Friday" at the opening of [[People/Riccardo Dose\|Riccardo Dose]] and [[People/Dadda\|Dadda]]'s restaurant [51:54]. This is the [[Venues/Space Patty\|Space Patty]] opening.
+## Affermazioni principali
+- Senza Luci dice che Gucci ha falsamente affermato nel loro show (video 13) di aver mangiato da Franchino. Secondo i conduttori, la sua visita è avvenuta circa una settimana dopo e non è stato fatto accomodare [06:22]–[09:30]. Un conduttore la definisce una "falsa recensione" [06:22]. Vedi [[Topics/Fake reviews\|Fake reviews]].
+- Delly dice che Franchino gli ha detto privatamente che nessun membro del personale ricordava una visita precedente di Gucci. Franchino ha aggiunto di non poterne essere sicuro al 100% perché la trattoria serve circa 150 coperti di domenica [14:51]–[15:53].
+- Il video di Gucci e Habibi dice che Franchino ha rifiutato loro il servizio ed è "scappato", lasciando il suo personale [04:16]–[05:19]. Habibi dice che con chiunque altro "sarebbe finita in rissa" [05:19].
+- Un commento cancellato di un cliente presente quella sera (un privato cittadino, letto in onda) dice che i due sono entrati con "prepotenza", microfoni accesi e un telefono che filmava da una tasca della giacca. Dice che hanno minacciato lo chef e il responsabile di sala e hanno preteso di essere fatti sedere con una terza persona [12:46]. Questa è un'affermazione di un testimone oculare e non verificata.
+- Lo stesso commento dice che il tavolo per tre era stato prenotato a nome "NAS" con un numero di telefono presumibilmente falso e dati di carta inesistenti, bloccando una prenotazione reale [12:46]–[13:48]. Un conduttore dice che NAS è il social media manager di Habibi e potrebbe semplicemente aver usato il proprio nome [16:57]–[18:00].
+- I conduttori dicono che la faida di Habibi con Franchino è iniziata quando Franchino ha menzionato un "croccante finto" in una storia senza nominarlo [18:00]–[19:04].
+- Un conduttore afferma che Habibi e Gucci sono entrambi rappresentati da [[Companies/21 Agency\|21 Agency]], che si occupa anche del lancio dell'[[Venues/UFO Burger\|UFO Burger]] di [[People/Riccardo Dose\|Riccardo Dose]] e [[People/Dadda\|Dadda]] [19:04], [41:16]–[42:19]. Vedi [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]].
+- Un conduttore dice che Habibi e Franchino si sono denunciati a vicenda con querele, presentato come "dimmi se sbaglio" [21:10]. Non verificato.
+- Un conduttore dice che il ristorante di Franchino ha 12 dipendenti [20:08].
+- Un conduttore dice che Habibi una volta disse a Mr. Flame che non lo avrebbe fatto sedere nemmeno nel suo ristorante [26:34].
+- Il messaggio vocale di un ascoltatore dice che Gucci ha chiesto ai clienti seduti di andarsene perché un creator ("RT5" nei sottotitoli) potesse filmare, e che il locale ha barriere architettoniche per le persone in sedia a rotelle [28:37]–[29:43].
+- Un conduttore mette in dubbio l'affermazione dei "400 panini al giorno" in base alla capacità delle griglie, definendola "classico marketing 21 Agency" [30:48]. Un conduttore dice anche che Gucci aveva un'attività precedente che ha chiuso [31:52].
+- Una recensione letta in onda, di un sedicente ex dipendente di una precedente attività di Gucci (ha lavorato dal 21 nov 2023 al 2 mar 2024), denuncia stipendi e fornitori non pagati [38:07]–[39:10]. I conduttori dicono di non averla verificata.
+- Un conduttore dice che anche il precedente locale di Gucci aveva una valutazione di 3,5 [36:04].
+- Un conduttore dice che Gucci ha dato a Puok di Napoli 6,5 nella sua serie Food King, e che due settimane dopo Puok è stato nominato "miglior panino d'Italia" [43:21]–[44:25].
+- Delly dice che incontrerà Gucci "venerdì" all'inaugurazione del ristorante di [[People/Riccardo Dose\|Riccardo Dose]] e [[People/Dadda\|Dadda]] [51:54]. Si tratta dell'apertura di [[Venues/Space Patty\|Space Patty]].
 
-## People & entities
-- [[People/Senza Luci\|Senza Luci]]: podcast; previously hosted Gucci and Habibi.
-- [[People/Vittorio Gucci\|Vittorio Gucci]]: accused of lying about having eaten at Franchino's and of non-disclosure of his agency ties.
-- [[People/Habibi\|Habibi]]: went with Gucci to Turin; insulted Franchino.
-- [[People/NAS\|NAS]]: Habibi's social media manager; name used for the booking.
-- [[People/Franchino Er Criminale\|Franchino Er Criminale]], [[Venues/Franchino's trattoria\|Franchino's trattoria]]: refused the pair service; did not comment publicly.
-- [[People/Giulia Crossbow\|Giulia Crossbow]]: cited in Shade's comment as someone Habibi insulted.
-- [[Companies/21 Agency\|21 Agency]], [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]]: alleged shared agency of Habibi, Gucci and the UFO Burger launch.
-- [[People/Riccardo Dose\|Riccardo Dose]], [[People/Dadda\|Dadda]], [[Venues/UFO Burger\|UFO Burger]], [[Venues/Space Patty\|Space Patty]]: restaurant opening and launch referenced.
-- [[Venues/Il Panino Perfetto\|Il Panino Perfetto]]: Gucci's Milan shop (capacity and service criticised).
-- [[People/Flame\|Flame]]: told by Habibi he would not be seated.
+## Persone ed entità
+- [[People/Senza Luci\|Senza Luci]]: podcast; in precedenza ha ospitato Gucci e Habibi.
+- [[People/Vittorio Gucci\|Vittorio Gucci]]: accusato di aver mentito sul fatto di aver mangiato da Franchino e di non aver dichiarato i suoi legami con l'agenzia.
+- [[People/Habibi\|Habibi]]: è andato a Torino con Gucci; ha insultato Franchino.
+- [[People/NAS\|NAS]]: social media manager di Habibi; nome usato per la prenotazione.
+- [[People/Franchino Er Criminale\|Franchino Er Criminale]], [[Venues/Franchino's trattoria\|Franchino's trattoria]]: hanno rifiutato il servizio ai due; non hanno commentato pubblicamente.
+- [[People/Giulia Crossbow\|Giulia Crossbow]]: citata nel commento di Shade come persona insultata da Habibi.
+- [[Companies/21 Agency\|21 Agency]], [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]]: presunta agenzia in comune di Habibi, Gucci e del lancio dell'UFO Burger.
+- [[People/Riccardo Dose\|Riccardo Dose]], [[People/Dadda\|Dadda]], [[Venues/UFO Burger\|UFO Burger]], [[Venues/Space Patty\|Space Patty]]: inaugurazione del ristorante e lancio citati.
+- [[Venues/Il Panino Perfetto\|Il Panino Perfetto]]: locale milanese di Gucci (capacità e servizio criticati).
+- [[People/Flame\|Flame]]: a cui Habibi disse che non lo avrebbe fatto sedere.
 - [[Topics/Habibi controversy\|Habibi controversy]], [[Topics/Fake reviews\|Fake reviews]].
-- Plain-text: Shade (rapper; critical comment), Puok (Naples sandwich shop), "RT5" (creator, as captioned).
+- Testo semplice: Shade (rapper; commento critico), Puok (paninoteca di Napoli), "RT5" (creator, come riportato nei sottotitoli).
 
-## Notable quotes
-- "Ci hanno preso in giro. Vittorio Gucci ci ha preso in giro" (Senza Luci host, [00:00])
-- "Ha lasciato i ragazzi. È scappato via." (Gucci/Habibi video, reacted on air, [04:16])
-- "sono sotto la stessa agenzia di marketing, la 21 Agency" (Senza Luci host, [19:04])
+## Citazioni rilevanti
+- "Ci hanno preso in giro. Vittorio Gucci ci ha preso in giro" (conduttore di Senza Luci, [00:00])
+- "Ha lasciato i ragazzi. È scappato via." (video di Gucci/Habibi, commentato in onda, [04:16])
+- "sono sotto la stessa agenzia di marketing, la 21 Agency" (conduttore di Senza Luci, [19:04])

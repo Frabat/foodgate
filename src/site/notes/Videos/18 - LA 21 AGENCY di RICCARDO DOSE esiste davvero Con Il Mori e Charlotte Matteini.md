@@ -1,72 +1,72 @@
 ---
-{"dg-publish":true,"permalink":"/videos/18-la-21-agency-di-riccardo-dose-esiste-davvero-con-il-mori-e-charlotte-matteini/","title":"LA 21 AGENCY di RICCARDO DOSE esiste davvero???🔥Con Il Mori e Charlotte Matteini","tags":["video","live","investigation","21-agency","space-patty"],"dg-note-properties":{"type":"video","index":18,"title":"LA 21 AGENCY di RICCARDO DOSE esiste davvero???🔥Con Il Mori e Charlotte Matteini","uploader":"Senza Luci","url":"https://www.youtube.com/watch?v=vC7WU11x5yE","duration":"1:29:31","tags":["video","live","investigation","21-agency","space-patty"]}}
+{"dg-publish":true,"permalink":"/videos/18-la-21-agency-di-riccardo-dose-esiste-davvero-con-il-mori-e-charlotte-matteini/","title":"LA 21 AGENCY di RICCARDO DOSE esiste davvero???🔥Con Il Mori e Charlotte Matteini","tags":["video","live","investigation","21-agency","space-patty"],"noteIcon":"","dg-note-properties":{"type":"video","index":18,"title":"LA 21 AGENCY di RICCARDO DOSE esiste davvero???🔥Con Il Mori e Charlotte Matteini","uploader":"Senza Luci","url":"https://www.youtube.com/watch?v=vC7WU11x5yE","duration":"1:29:31","tags":["video","live","investigation","21-agency","space-patty"]}}
 ---
 
 # LA 21 AGENCY di RICCARDO DOSE esiste davvero???🔥Con Il Mori e Charlotte Matteini
 
-- **Channel:** [[People/Senza Luci\|Senza Luci]]
+- **Canale:** [[People/Senza Luci\|Senza Luci]]
 - **URL:** https://www.youtube.com/watch?v=vC7WU11x5yE
-- **Duration:** 1:29:31
-- **Playlist position:** 18 / 34
-- **Transcript:** [[Sources/Transcripts/18 Transcript - LA 21 AGENCY di RICCARDO DOSE esiste davvero Con Il Mori e Charlotte Matteini\|18 Transcript - LA 21 AGENCY di RICCARDO DOSE esiste davvero Con Il Mori e Charlotte Matteini]]
+- **Durata:** 1:29:31
+- **Posizione nella playlist:** 18 / 34
+- **Trascrizione:** [[Sources/Transcripts/18 Transcript - LA 21 AGENCY di RICCARDO DOSE esiste davvero Con Il Mori e Charlotte Matteini\|18 Transcript - LA 21 AGENCY di RICCARDO DOSE esiste davvero Con Il Mori e Charlotte Matteini]]
 
-## Summary
-Live episode of [[People/Senza Luci\|Senza Luci]] (Twitch/YouTube, recorded around 5 February 2026), presented by the hosts as the "final solution" of their investigation into [[Companies/21 Agency\|21 Agency]]. The hosts (Delly Mello and Pantano, with director "Cannella") bring in journalist [[People/Charlotte Matteini\|Charlotte Matteini]], who helped with the research, and chef/creator [[People/Il Mori\|Guido Mori]] to react live. They open with a recap. [[People/Habibi\|Habibi]] was their first "food" guest, followed by [[People/Vittorio Gucci\|Vittorio Gucci]]. Gucci told them he had already eaten at [[People/Franchino Er Criminale\|Franchino Er Criminale]], but Franchino's later video showed he had not managed to eat there. Digging further, the hosts found that Habibi, Gucci and many other food and TikTok personalities are clients of the same vertical-video agency, run by [[People/Nicolas Zappella\|Nicolas Zappella]] (formerly [[People/Steven Basalari\|Steven Basalari]]'s social media manager). After the hosts teased a reveal, [[People/Riccardo Dose\|Riccardo Dose]] released a video presenting [[Venues/Space Patty\|Space Patty]] and saying he had bought 40% of "21 Marketing". In a later Senza Luci interview he admitted that Zappella is also a partner in Space Patty.
+## Sintesi
+Puntata live di [[People/Senza Luci\|Senza Luci]] (Twitch/YouTube, registrata intorno al 5 febbraio 2026), presentata dai conduttori come la "soluzione finale" della loro indagine su [[Companies/21 Agency\|21 Agency]]. I conduttori (Delly Mello e Pantano, con il regista "Cannella") coinvolgono la giornalista [[People/Charlotte Matteini\|Charlotte Matteini]], che ha collaborato alla ricerca, e lo chef/creator [[People/Il Mori\|Guido Mori]] per reagire in diretta. Aprono con un riepilogo. [[People/Habibi\|Habibi]] è stato il loro primo ospite "food", seguito da [[People/Vittorio Gucci\|Vittorio Gucci]]. Gucci aveva detto loro di aver già mangiato da [[People/Franchino Er Criminale\|Franchino Er Criminale]], ma il video successivo di Franchino ha mostrato che non era riuscito a mangiarci. Approfondendo, i conduttori hanno scoperto che Habibi, Gucci e molti altri personaggi del food e di TikTok sono clienti della stessa agenzia di video verticali, gestita da [[People/Nicolas Zappella\|Nicolas Zappella]] (ex social media manager di [[People/Steven Basalari\|Steven Basalari]]). Dopo che i conduttori avevano anticipato una rivelazione, [[People/Riccardo Dose\|Riccardo Dose]] ha pubblicato un video che presenta [[Venues/Space Patty\|Space Patty]] e in cui dice di aver acquistato il 40% di "21 Marketing". In una successiva intervista a Senza Luci ha ammesso che anche Zappella è socio di Space Patty.
 
-Matteini then presents her company-registry research (visure camerali). Space Patty's company, [[Companies/DND S.r.l.\|DND S.r.l.]], has had three partners since May 2025: Dose (through [[Companies/Dose S.r.l.\|Dose S.r.l.]]), [[People/Dadda\|Dadda]] and Zappella. Zappella also holds a small stake in [[Companies/10 S.r.l.\|10 S.r.l.]] ([[Venues/Il Tubo\|Il Tubo]]). She could find no Italian company called 21 Agency. The VAT number in the agency website's footer belongs to Zappella's sole-trader registration, which leaves open what Dose actually bought. She frames the problem as a possible case of [[Topics/Undisclosed advertising\|undisclosed advertising]] / misleading advertising and possible unfair competition, not a criminal matter. Il Mori plays a blunt critic: he dismisses Dose's products and storytelling and calls agency-guided fake-spontaneous reviews immoral. Pantano repeatedly plays devil's advocate and defends Dose.
+Matteini presenta poi la sua ricerca sul registro delle imprese (visure camerali). La società di Space Patty, [[Companies/DND S.r.l.\|DND S.r.l.]], ha tre soci da maggio 2025: Dose (tramite [[Companies/Dose S.r.l.\|Dose S.r.l.]]), [[People/Dadda\|Dadda]] e Zappella. Zappella detiene inoltre una piccola quota di [[Companies/10 S.r.l.\|10 S.r.l.]] ([[Venues/Il Tubo\|Il Tubo]]). Non ha trovato alcuna società italiana chiamata 21 Agency. La partita IVA nel piè di pagina del sito dell'agenzia appartiene all'iscrizione di Zappella come lavoratore autonomo, il che lascia aperta la questione di cosa abbia effettivamente acquistato Dose. Inquadra il problema come un possibile caso di [[Topics/Undisclosed advertising\|pubblicità occulta]] / pubblicità ingannevole e di possibile concorrenza sleale, non come una questione penale. Il Mori fa il critico schietto: liquida i prodotti e lo storytelling di Dose e definisce immorali le recensioni finto-spontanee guidate dall'agenzia. Pantano fa più volte l'avvocato del diavolo e difende Dose.
 
-The second half covers Il Mori's claim that he received thousands of fake Chinese comments under his videos about the agency, a breakdown of the shared "21 Agency style" in five Space Patty launch videos (none labelled as advertising), and doubts about the reviews shown on Space Patty's website and on Google ([[Topics/Fake reviews\|Fake reviews]]). The hosts tease an unnamed "brand builder" figure they believe may be behind Zappella, saved for a future episode with Basalari. They close with an open invitation to Zappella and Dose to reply. Matteini and the hosts both say they believe Dose and Dadda were badly advised rather than acting in bad faith.
+La seconda metà tratta l'affermazione di Il Mori di aver ricevuto migliaia di commenti falsi in cinese sotto i suoi video sull'agenzia, un'analisi dello "stile 21 Agency" condiviso in cinque video di lancio di Space Patty (nessuno dichiarato come pubblicità) e i dubbi sulle recensioni mostrate sul sito di Space Patty e su Google ([[Topics/Fake reviews\|Recensioni false]]). I conduttori accennano a una figura non nominata, un "brand builder", che ritengono possa essere dietro Zappella, riservandola a una futura puntata con Basalari. Chiudono con un invito aperto a Zappella e Dose a rispondere. Matteini e i conduttori dicono entrambi di ritenere che Dose e Dadda siano stati mal consigliati e non abbiano agito in malafede.
 
-## Key claims
-- Hosts claim [[People/Vittorio Gucci\|Vittorio Gucci]] said live on Senza Luci that he had eaten at [[Venues/Franchino's trattoria\|Franchino's]], but Franchino's video showed he never managed to eat there `[07:31]`–`[08:35]`.
-- Hosts claim Habibi, Gucci, Ruzza (watches), Gabriele Migliaccio (Compro Oro), [[People/Stefano Corti\|Stefano Corti]], [[People/Donato De Caprio\|Donato]] of [[Venues/Con Mollica o Senza\|Con Mollica o Senza]] and others are clients of the same agency `[09:40]`. Later they list at least seven businesses whose marketing Zappella handles, including [[Venues/Gelateria Olimpo\|Gelateria Olimpo]] and a real-estate agency `[24:37]`.
-- Hosts say Zappella started at 17 as [[People/Steven Basalari\|Steven Basalari]]'s social media manager (in Dubai, during the pandemic) and founded 21 Agency about 1.5 years earlier. They add that, according to Basalari on a podcast, the idea of creating Con Mollica o Senza was Zappella's `[10:47]`–`[12:55]`.
-- In a clip filmed Wednesday 21 January (2026), [[People/Riccardo Dose\|Riccardo Dose]] says Space Patty's first fast food opens two days later. He also says he bought a 40% stake in "21 Marketing", founded about 1.5 years earlier by Zappella, which produces vertical content for brands `[14:59]`–`[17:05]`.
-- Hosts claim Dose first revealed that Zappella is the third partner of Space Patty only during his later interview on Senza Luci. In a clip Dose says: "io, Dadda e Nicolas" `[22:28]`.
-- Hosts say Dose told them Space Patty's communication is handled internally, while 21 Agency's materials list Space Patty among its client successes `[23:31]`.
-- **Registry fact (per Matteini's visure):** [[Companies/DND S.r.l.\|DND S.r.l.]] (Space Patty) has three partners since May 2025: Dose 34% (held through [[Companies/Dose S.r.l.\|Dose S.r.l.]]), with Dadda and Zappella at 33% each `[31:02]`–`[32:05]`.
-- **Registry fact (per Matteini):** Zappella holds 8% of [[Companies/10 S.r.l.\|10 S.r.l.]] ([[Venues/Il Tubo\|Il Tubo]]). The hosts say this venue is next to Vittorio Gucci's. Matteini says both co-founders of 10 S.r.l. made videos about Space Patty at launch `[34:10]`–`[36:19]`.
-- Matteini says searches on Dose's and Zappella's tax codes found no Italian company called 21 Agency. Per the Agenzia delle Entrate VAT check, the VAT number on the 21 Marketing Agency website is a sole-trader VAT number registered to Zappella. She says an unseen foreign company would not be illegal, and that her accountant agreed "something doesn't add up" `[32:05]`–`[39:28]`.
-- Matteini argues that undisclosed economic ties between a Space Patty partner and creators who post "spontaneous" reviews could be misleading advertising (Consumer Code, IAP Digital Chart, AGCOM influencer rules in force from February). She adds a possible unfair-competition profile, but explicitly says this is not a criminal matter `[39:28]`, `[47:58]`, `[51:07]`.
-- Hosts and Matteini note that a VAT number is personal and cannot be sold in shares. The question of what Dose's 40% actually bought remains unanswered `[52:10]`–`[53:13]`, `[1:17:32]`.
-- Hosts claim Stefano Corti (a 21 Agency client) made a promotional video for Gelateria Olimpo, which he co-owned with Basalari. They also claim he later pranked Habibi on Le Iene (Italia 1), which they call an ~8-minute "editorial" worth an estimated €70–80k `[43:43]`–`[45:54]`.
-- [[People/Il Mori\|Il Mori]] claims a creator was told at Habibi's "if you speak badly of me I'll smash your face". The hosts identify that creator as [[People/Secondo Luca\|Secondo Luca]] `[54:17]`–`[55:19]`.
-- One of the hosts claims Habibi is not the restaurant's administrator but a member of the cooperative that owns it `[56:24]`.
-- Matteini claims Space Patty's website shows Deliveroo/Just Eat/Glovo-style review graphics although delivery was not yet active. She also says the website's Google-style reviews could not be matched on Google `[58:29]`, `[1:17:32]`.
-- Matteini says Basalari stated in a comment that he no longer works with Zappella `[1:00:36]`.
-- Il Mori claims thousands of fake Chinese-language comments appeared only under his videos about Gucci, Habibi and Space Patty, shifting his engagement toward Asia. He asks whether the agency is behind them (unverified) `[1:04:48]`–`[1:07:59]`.
-- Hosts claim five Space Patty launch videos share the same 21 Agency template (camera moves, subtitle font, hooks, jump cuts, lo-fi music), and that none carries an ADV/gifted/invited label `[1:12:15]`–`[1:14:21]`.
-- Hosts read a website bio of an unnamed "brand builder" whose agency turns viral talent into physical venues and products ("drive to store"). They suggest this person may be behind Zappella; the name is withheld `[1:15:25]`–`[1:16:30]`.
-- Matteini says Space Patty opened on 23 January, yet on the day of the live (5 February) its Google reviews were about four weeks old (predating the opening), only 12 were visible, and reviews appeared blocked. Pantano compares this with review-bombing at [[Venues/I Burger di CiccioGamer89\|CiccioGamer89's]] `[1:17:32]`–`[1:19:41]`.
-- Il Mori says [[Venues/UFO Burger\|UFO Burger]] is a 2009 Korean product, with about 40 Italian venues already serving it before Space Patty `[1:20:44]`.
-- Il Mori says the recipe-copying behind [[Venues/Il Panino Perfetto\|Il Panino Perfetto]]'s menu is legal because recipes cannot be registered, though he calls it cheeky `[1:27:05]`.
+## Affermazioni principali
+- I conduttori affermano che [[People/Vittorio Gucci\|Vittorio Gucci]] ha detto in diretta a Senza Luci di aver mangiato da [[Venues/Franchino's trattoria\|Franchino]], ma il video di Franchino ha mostrato che non era mai riuscito a mangiarci `[07:31]`–`[08:35]`.
+- I conduttori affermano che Habibi, Gucci, Ruzza (orologi), Gabriele Migliaccio (Compro Oro), [[People/Stefano Corti\|Stefano Corti]], [[People/Donato De Caprio\|Donato]] di [[Venues/Con Mollica o Senza\|Con Mollica o Senza]] e altri sono clienti della stessa agenzia `[09:40]`. Più avanti elencano almeno sette attività di cui Zappella cura il marketing, tra cui [[Venues/Gelateria Olimpo\|Gelateria Olimpo]] e un'agenzia immobiliare `[24:37]`.
+- I conduttori dicono che Zappella ha iniziato a 17 anni come social media manager di [[People/Steven Basalari\|Steven Basalari]] (a Dubai, durante la pandemia) e ha fondato 21 Agency circa un anno e mezzo prima. Aggiungono che, secondo Basalari in un podcast, l'idea di creare Con Mollica o Senza era di Zappella `[10:47]`–`[12:55]`.
+- In una clip girata mercoledì 21 gennaio (2026), [[People/Riccardo Dose\|Riccardo Dose]] dice che il primo fast food di Space Patty apre due giorni dopo. Dice anche di aver acquistato una quota del 40% di "21 Marketing", fondata circa un anno e mezzo prima da Zappella, che produce contenuti verticali per i brand `[14:59]`–`[17:05]`.
+- I conduttori affermano che Dose ha rivelato che Zappella è il terzo socio di Space Patty solo nella successiva intervista a Senza Luci. In una clip Dose dice: "io, Dadda e Nicolas" `[22:28]`.
+- I conduttori dicono che Dose ha detto loro che la comunicazione di Space Patty è gestita internamente, mentre i materiali di 21 Agency elencano Space Patty tra i successi dei clienti `[23:31]`.
+- **Dato di registro (secondo le visure di Matteini):** [[Companies/DND S.r.l.\|DND S.r.l.]] (Space Patty) ha tre soci da maggio 2025: Dose 34% (detenuto tramite [[Companies/Dose S.r.l.\|Dose S.r.l.]]), con Dadda e Zappella al 33% ciascuno `[31:02]`–`[32:05]`.
+- **Dato di registro (secondo Matteini):** Zappella detiene l'8% di [[Companies/10 S.r.l.\|10 S.r.l.]] ([[Venues/Il Tubo\|Il Tubo]]). I conduttori dicono che questo locale è accanto a quello di Vittorio Gucci. Matteini dice che entrambi i cofondatori di 10 S.r.l. hanno realizzato video su Space Patty al lancio `[34:10]`–`[36:19]`.
+- Matteini dice che le ricerche sui codici fiscali di Dose e Zappella non hanno trovato alcuna società italiana chiamata 21 Agency. Secondo la verifica della partita IVA dell'Agenzia delle Entrate, la partita IVA sul sito di 21 Marketing Agency è una partita IVA individuale intestata a Zappella. Dice che una società estera non visibile non sarebbe illegale, e che la sua commercialista ha convenuto che "qualcosa non torna" `[32:05]`–`[39:28]`.
+- Matteini sostiene che legami economici non dichiarati tra un socio di Space Patty e creator che pubblicano recensioni "spontanee" potrebbero configurare pubblicità ingannevole (Codice del Consumo, Digital Chart IAP, regole AGCOM sugli influencer in vigore da febbraio). Aggiunge un possibile profilo di concorrenza sleale, ma dice esplicitamente che non si tratta di una questione penale `[39:28]`, `[47:58]`, `[51:07]`.
+- I conduttori e Matteini osservano che una partita IVA è personale e non può essere venduta in quote. La questione di cosa abbia effettivamente acquistato il 40% di Dose resta senza risposta `[52:10]`–`[53:13]`, `[1:17:32]`.
+- I conduttori affermano che Stefano Corti (cliente di 21 Agency) ha realizzato un video promozionale per Gelateria Olimpo, di cui era co-proprietario con Basalari. Affermano inoltre che in seguito ha fatto uno scherzo a Habibi a Le Iene (Italia 1), che definiscono un "editoriale" di circa 8 minuti dal valore stimato di 70-80 mila euro `[43:43]`–`[45:54]`.
+- [[People/Il Mori\|Il Mori]] afferma che a un creator è stato detto da Habibi "se parli male di me ti spacco la faccia". I conduttori identificano quel creator in [[People/Secondo Luca\|Secondo Luca]] `[54:17]`–`[55:19]`.
+- Uno dei conduttori afferma che Habibi non è l'amministratore del ristorante ma un socio della cooperativa che lo possiede `[56:24]`.
+- Matteini afferma che il sito di Space Patty mostra grafiche di recensioni in stile Deliveroo/Just Eat/Glovo benché il delivery non fosse ancora attivo. Dice anche che le recensioni in stile Google sul sito non hanno trovato riscontro su Google `[58:29]`, `[1:17:32]`.
+- Matteini dice che Basalari ha dichiarato in un commento di non lavorare più con Zappella `[1:00:36]`.
+- Il Mori afferma che migliaia di commenti falsi in cinese sono comparsi solo sotto i suoi video su Gucci, Habibi e Space Patty, spostando il suo engagement verso l'Asia. Si chiede se dietro ci sia l'agenzia (non verificato) `[1:04:48]`–`[1:07:59]`.
+- I conduttori affermano che cinque video di lancio di Space Patty condividono lo stesso modello di 21 Agency (movimenti di camera, font dei sottotitoli, hook, jump cut, musica lo-fi) e che nessuno riporta un'etichetta ADV/omaggio/invito `[1:12:15]`–`[1:14:21]`.
+- I conduttori leggono la bio sul sito di un "brand builder" non nominato, la cui agenzia trasforma talenti virali in locali e prodotti fisici ("drive to store"). Suggeriscono che questa persona possa essere dietro Zappella; il nome non viene rivelato `[1:15:25]`–`[1:16:30]`.
+- Matteini dice che Space Patty ha aperto il 23 gennaio, ma il giorno della live (5 febbraio) le sue recensioni su Google risalivano a circa quattro settimane prima (antecedenti all'apertura), ne erano visibili solo 12 e le recensioni sembravano bloccate. Pantano lo paragona al review-bombing subito da [[Venues/I Burger di CiccioGamer89\|CiccioGamer89]] `[1:17:32]`–`[1:19:41]`.
+- Il Mori dice che [[Venues/UFO Burger\|UFO Burger]] è un prodotto coreano del 2009, già servito in circa 40 locali italiani prima di Space Patty `[1:20:44]`.
+- Il Mori dice che la copia delle ricette dietro il menu di [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] è legale perché le ricette non si possono registrare, anche se la definisce sfacciata `[1:27:05]`.
 
-## People & entities
-- [[People/Senza Luci\|Senza Luci]]: host channel; live investigative episode on 21 Agency.
-- [[People/Charlotte Matteini\|Charlotte Matteini]]: journalist; presents the company-registry research and the legal framing.
-- [[People/Il Mori\|Il Mori]]: Guido Mori, chef/creator; reacts critically and reports the fake Chinese comments.
-- [[People/Nicolas Zappella\|Nicolas Zappella]]: alleged head of 21 Agency; 33% of DND S.r.l. and 8% of 10 S.r.l.
-- [[Companies/21 Agency\|21 Agency]]: the vertical-video marketing "agency" under investigation; no Italian company found.
-- [[People/Riccardo Dose\|Riccardo Dose]]: Space Patty co-founder; claims a 40% stake in 21 Marketing.
-- [[People/Dadda\|Dadda]]: Space Patty co-founder (33%).
-- [[Venues/Space Patty\|Space Patty]]: burger chain launched 23 January 2026; subject of the undisclosed-review allegations.
-- [[Companies/DND S.r.l.\|DND S.r.l.]]: Space Patty's operating company.
-- [[Companies/Dose S.r.l.\|Dose S.r.l.]]: vehicle through which Dose holds his DND stake.
-- [[Companies/10 S.r.l.\|10 S.r.l.]] / [[Venues/Il Tubo\|Il Tubo]]: venue partly owned by Zappella whose founders promoted Space Patty.
-- [[People/Vittorio Gucci\|Vittorio Gucci]]: 21 Agency client; accused of a fake Franchino review.
-- [[People/Habibi\|Habibi]]: 21 Agency client; the hosts' first food guest; aggressive marketing style.
-- [[People/Franchino Er Criminale\|Franchino Er Criminale]]: target of Gucci's alleged fake review.
-- [[People/Steven Basalari\|Steven Basalari]]: Zappella's former employer; co-owner of Gelateria Olimpo.
-- [[People/Stefano Corti\|Stefano Corti]]: 21 Agency client; Olimpo promo and Le Iene prank on Habibi.
-- [[People/Donato De Caprio\|Donato De Caprio]] / [[Venues/Con Mollica o Senza\|Con Mollica o Senza]]: 21 Agency client, concept reportedly Zappella's idea.
-- [[Venues/Gelateria Olimpo\|Gelateria Olimpo]]: Basalari/Corti venue cited among agency clients.
-- [[People/Secondo Luca\|Secondo Luca]]: creator allegedly threatened at Habibi's.
-- [[People/Giulia Crossbow\|Giulia Crossbow]]: Matteini first entered the story by defending her from harassment.
-- [[Venues/UFO Burger\|UFO Burger]]: format Space Patty imported; not original.
-- [[Venues/Il Panino Perfetto\|Il Panino Perfetto]]: discussed regarding recipe copying.
-- [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]] · [[Topics/Undisclosed advertising\|Undisclosed advertising]] · [[Topics/Fake reviews\|Fake reviews]]: topics.
+## Persone ed entità
+- [[People/Senza Luci\|Senza Luci]]: canale ospitante; puntata live investigativa su 21 Agency.
+- [[People/Charlotte Matteini\|Charlotte Matteini]]: giornalista; presenta la ricerca sul registro delle imprese e l'inquadramento giuridico.
+- [[People/Il Mori\|Il Mori]]: Guido Mori, chef/creator; reagisce in modo critico e riferisce dei commenti falsi in cinese.
+- [[People/Nicolas Zappella\|Nicolas Zappella]]: presunto responsabile di 21 Agency; 33% di DND S.r.l. e 8% di 10 S.r.l.
+- [[Companies/21 Agency\|21 Agency]]: la "agenzia" di video verticali oggetto dell'indagine; nessuna società italiana trovata.
+- [[People/Riccardo Dose\|Riccardo Dose]]: cofondatore di Space Patty; afferma di avere una quota del 40% di 21 Marketing.
+- [[People/Dadda\|Dadda]]: cofondatore di Space Patty (33%).
+- [[Venues/Space Patty\|Space Patty]]: catena di hamburger lanciata il 23 gennaio 2026; oggetto delle accuse di recensioni non dichiarate.
+- [[Companies/DND S.r.l.\|DND S.r.l.]]: la società operativa di Space Patty.
+- [[Companies/Dose S.r.l.\|Dose S.r.l.]]: veicolo tramite cui Dose detiene la sua quota in DND.
+- [[Companies/10 S.r.l.\|10 S.r.l.]] / [[Venues/Il Tubo\|Il Tubo]]: locale in parte di proprietà di Zappella, i cui fondatori hanno promosso Space Patty.
+- [[People/Vittorio Gucci\|Vittorio Gucci]]: cliente di 21 Agency; accusato di una falsa recensione su Franchino.
+- [[People/Habibi\|Habibi]]: cliente di 21 Agency; primo ospite food dei conduttori; stile di marketing aggressivo.
+- [[People/Franchino Er Criminale\|Franchino Er Criminale]]: bersaglio della presunta falsa recensione di Gucci.
+- [[People/Steven Basalari\|Steven Basalari]]: ex datore di lavoro di Zappella; co-proprietario di Gelateria Olimpo.
+- [[People/Stefano Corti\|Stefano Corti]]: cliente di 21 Agency; promo per Olimpo e scherzo a Habibi a Le Iene.
+- [[People/Donato De Caprio\|Donato De Caprio]] / [[Venues/Con Mollica o Senza\|Con Mollica o Senza]]: cliente di 21 Agency; il concept sarebbe stato un'idea di Zappella.
+- [[Venues/Gelateria Olimpo\|Gelateria Olimpo]]: locale di Basalari/Corti citato tra i clienti dell'agenzia.
+- [[People/Secondo Luca\|Secondo Luca]]: creator presunta vittima di minacce da parte di Habibi.
+- [[People/Giulia Crossbow\|Giulia Crossbow]]: Matteini è entrata nella vicenda difendendola da molestie.
+- [[Venues/UFO Burger\|UFO Burger]]: formato importato da Space Patty; non originale.
+- [[Venues/Il Panino Perfetto\|Il Panino Perfetto]]: citato a proposito della copia delle ricette.
+- [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]] · [[Topics/Undisclosed advertising\|Undisclosed advertising]] · [[Topics/Fake reviews\|Fake reviews]]: temi.
 
-## Notable quotes
-- "Questa 21 agency come agenzia non esiste." (Charlotte Matteini, quoting her accountant) `[33:07]`
+## Citazioni rilevanti
+- "Questa 21 agency come agenzia non esiste." (Charlotte Matteini, citando la sua commercialista) `[33:07]`
 - "è una partita IVA da libero professionista autonomo legata a Nicolas Zappella" (Charlotte Matteini) `[38:24]`
 - "mi ritrovo sotto i video 2000 3000 commenti fake di cinesi" (Il Mori) `[1:04:48]`

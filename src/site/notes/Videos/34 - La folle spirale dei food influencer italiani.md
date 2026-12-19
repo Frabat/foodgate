@@ -1,74 +1,74 @@
 ---
-{"dg-publish":true,"permalink":"/videos/34-la-folle-spirale-dei-food-influencer-italiani/","title":"La folle spirale dei food influencer italiani","tags":["video","investigation","legal","undisclosed-ads","corporate-structure"],"dg-note-properties":{"type":"video","index":34,"title":"La folle spirale dei food influencer italiani","uploader":"Robugin","url":"https://www.youtube.com/watch?v=re918E056hI","duration":"36:21","tags":["video","investigation","legal","undisclosed-ads","corporate-structure"]}}
+{"dg-publish":true,"permalink":"/videos/34-la-folle-spirale-dei-food-influencer-italiani/","title":"La folle spirale dei food influencer italiani","tags":["video","investigation","legal","undisclosed-ads","corporate-structure"],"noteIcon":"","dg-note-properties":{"type":"video","index":34,"title":"La folle spirale dei food influencer italiani","uploader":"Robugin","url":"https://www.youtube.com/watch?v=re918E056hI","duration":"36:21","tags":["video","investigation","legal","undisclosed-ads","corporate-structure"]}}
 ---
 
 # La folle spirale dei food influencer italiani
 
-- **Channel:** [[People/Robugin\|Robugin]]
+- **Canale:** [[People/Robugin\|Robugin]]
 - **URL:** https://www.youtube.com/watch?v=re918E056hI
-- **Duration:** 36:21
-- **Playlist position:** 34 / 34
-- **Transcript:** [[Sources/Transcripts/34 Transcript - La folle spirale dei food influencer italiani\|34 Transcript - La folle spirale dei food influencer italiani]]
+- **Durata:** 36:21
+- **Posizione nella playlist:** 34 / 34
+- **Trascrizione:** [[Sources/Transcripts/34 Transcript - La folle spirale dei food influencer italiani\|34 Transcript - La folle spirale dei food influencer italiani]]
 
-## Summary
-A scripted, narrated video essay by [[People/Robugin\|Robugin]], published after 15 May 2026. It retells the [[Topics/Food Gate\|Food Gate]] as a corporate and regulatory story, not an influencer feud, and was sponsored by Instant Gaming (disclosed). It opens with a clip of [[People/CiccioGamer89\|CiccioGamer89]], on the [[People/Senza Luci\|Senza Luci]] podcast (9 May 2026), admitting that at the start his burgers "facevano cagare". He blames a Milan food agency that he says he later threw out. Robugin builds the story around the "309 days" between the 10 July 2025 legal threat against [[People/Franchino Er Criminale\|Franchino Er Criminale]] and that admission.
+## Sintesi
+Un video-saggio narrato e sceneggiato di [[People/Robugin\|Robugin]], pubblicato dopo il 15 maggio 2026. Racconta di nuovo il [[Topics/Food Gate\|Food Gate]] come una vicenda societaria e regolatoria, non come una faida tra influencer, ed è stato sponsorizzato da Instant Gaming (dichiarato). Si apre con una clip di [[People/CiccioGamer89\|CiccioGamer89]], nel podcast [[People/Senza Luci\|Senza Luci]] (9 maggio 2026), che ammette che all'inizio i suoi panini "facevano cagare". Dà la colpa a un'agenzia food milanese che, dice, in seguito avrebbe cacciato. Robugin costruisce il racconto attorno ai "309 giorni" tra la minaccia legale del 10 luglio 2025 contro [[People/Franchino Er Criminale\|Franchino Er Criminale]] e quell'ammissione.
 
-The first part reconstructs the opening of [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] in Rome on 15 June 2025, the critical reviews by [[People/Giulia Crossbow\|Giulia Crossbow]] (with [[People/Kodomo\|Kodomo]]) and Franchino (7 July 2025), and Ciccio's aggressive replies. It then covers the 10 July 2025 statement by the operating companies threatening legal action, reported by Il Fatto Quotidiano. Robugin then lays out a four-level ownership "pyramid". [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]] is owned mostly by [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]], a joint venture of [[Companies/In-Sane S.r.l.\|In-Sane S.r.l.]] (a creator talent agency that manages Ciccio) and [[Companies/Kuiri S.r.l.\|Kuiri S.r.l.]] (captioned "qui srl"). In-Sane is in turn controlled by [[Companies/IDNTT SA\|IDNTT SA]], a Swiss company in Chiasso listed on Euronext Growth Milan and controlled by founder/CEO [[People/Cristian Traviglia\|Cristian Traviglia]]. Robugin says IDNTT cited MrBeast Burger as a model.
+La prima parte ricostruisce l'apertura di [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] a Roma il 15 giugno 2025, le recensioni critiche di [[People/Giulia Crossbow\|Giulia Crossbow]] (con [[People/Kodomo\|Kodomo]]) e di Franchino (7 luglio 2025), e le risposte aggressive di Ciccio. Passa poi al comunicato del 10 luglio 2025 delle società operative che minacciava azioni legali, riportato da Il Fatto Quotidiano. Robugin illustra quindi una "piramide" societaria a quattro livelli. [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]] è detenuta in maggioranza da [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]], una joint venture di [[Companies/In-Sane S.r.l.\|In-Sane S.r.l.]] (un'agenzia di talent per creator che gestisce Ciccio) e [[Companies/Kuiri S.r.l.\|Kuiri S.r.l.]] (nei sottotitoli "qui srl"). In-Sane è a sua volta controllata da [[Companies/IDNTT SA\|IDNTT SA]], una società svizzera di Chiasso quotata su Euronext Growth Milan e controllata dal fondatore/CEO [[People/Cristian Traviglia\|Cristian Traviglia]]. Robugin dice che IDNTT ha citato MrBeast Burger come modello.
 
-The central argument concerns IDNTT's market disclosures. Robugin says IDNTT's 30 Sep 2025 half-year report called the restaurant an "important success" and did not mention the dispute. He says nothing was disclosed to the market during the 309 days, while the 2025 consolidated accounts were approved on 14 May 2026 and filed on 19 May. He leaves to regulators the question of whether disclosure was required. He also raises an undisclosed promo by [[People/Joker\|Joker]], Ciccio's brother, under AGCOM's influencer rules. He traces earlier creator-restaurant ventures and a recurring restaurant-launch consultant. He revisits [[People/Vittorio Gucci\|Vittorio Gucci]]'s positive review of [[Venues/Space Patty\|Space Patty]] despite Gucci's link, via [[People/Nicolas Zappella\|Nicolas Zappella]]'s [[Companies/21 Agency\|21 Agency]], to a Space Patty partner. His conclusion: the feuds are the product, and the viewer pays for the show.
+L'argomento centrale riguarda le comunicazioni al mercato di IDNTT. Robugin dice che la relazione semestrale di IDNTT al 30 settembre 2025 definiva il ristorante un "successo importante" e non menzionava la controversia. Dice che nulla è stato comunicato al mercato durante i 309 giorni, mentre il bilancio consolidato 2025 è stato approvato il 14 maggio 2026 e depositato il 19 maggio. Lascia alle autorità di regolazione la questione se la comunicazione fosse dovuta. Solleva inoltre una promo non dichiarata di [[People/Joker\|Joker]], fratello di Ciccio, ai sensi delle regole AGCOM sugli influencer. Ripercorre precedenti iniziative di ristoranti di creator e un consulente ricorrente per le aperture di ristoranti. Rivisita la recensione positiva di [[People/Vittorio Gucci\|Vittorio Gucci]] su [[Venues/Space Patty\|Space Patty]] nonostante il legame di Gucci, tramite [[Companies/21 Agency\|21 Agency]] di [[People/Nicolas Zappella\|Nicolas Zappella]], con un socio di Space Patty. La sua conclusione: le faide sono il prodotto, e lo spettatore paga per lo spettacolo.
 
-## Key claims
-- Robugin says Ciccio said on [[People/Senza Luci\|Senza Luci]] (live, 9 May 2026) that the early burgers were bad because a paid Milan "agenzia di food" ran them, and that he later kicked it out and took control. The clip went public on 15 May 2026, edited by another creator (captioned "di BG Lelex", possibly [[People/DBG\|DBG]]) [00:00], [23:25]–[24:36].
-- [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] opened Sunday 15 June 2025 on via Massaciuccoli, Trieste district, Rome [01:14]. Robugin says a delivery/dark-kitchen test had already brought in nearly €500k "according to figures presented to the market" [05:56].
-- Robugin says Ciccio replied to Giulia's review in a live, saying among other things "il bacon croccante ve lo andate a mangiare in un'altra hamburgeria" and the "spezzo le gambine" joke [15:16].
-- Franchino's review was published 7 July 2025, reporting a charred patty, bacon that was not crispy and hairs in the burgers [16:22]. Robugin says Franchino also runs a trattoria in Turin (unverified, see [[Venues/Franchino's trattoria\|Franchino's trattoria]]).
-- **Legal threat:** Robugin says Ciccio Gamer Food and [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]] issued a statement calling Franchino's claims unfounded and damaging. He says it implied the burgers may have been tampered with because they were eaten in a park, and reserved legal action. Il Fatto Quotidiano reported it on 10 July 2025 as a threatened lawsuit [17:31]. See [[Topics/Legal threat against Franchino\|Legal threat against Franchino]].
-- Robugin says Ciccio Gamer Food S.r.l. has its registered office in Milan, not Rome. He claims it was originally "Ciccio Gamer 89 Food S.r.l.s." in Rome, converted to a full S.r.l. and moved to Milan in 2025 [05:56].
-  - ⚠ Registry check: contradicted. [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]] was incorporated on 8 Oct 2024 directly in Milan as an S.r.l., not converted from an S.r.l.s. See [[Registry/Registry analysis\|Registry analysis]].
-- Robugin says Ciccio is a minority partner (33% or 34%, figures that he says the company's accounts give inconsistently) and that Star Kitchen holds 66% [07:04].
-  - ⚠ Registry check: Ciccio's 33% is held through [[Companies/Cicciogamer89 S.r.l.s.\|Cicciogamer89 S.r.l.s.]], not personally, and [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]] holds 67%, not 66%. See [[Registry/Registry analysis\|Registry analysis]].
-- Robugin says Star Kitchen was incorporated on 8 Oct 2024, eight months before the opening, as a joint venture [08:18].
-  - ⚠ Registry check: 8 Oct 2024 is the incorporation date of [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]]. The video appears to attach it to Star Kitchen. See [[Registry/Registry analysis\|Registry analysis]].
-- Robugin says Star Kitchen is owned by In-Sane S.r.l. (51%) and "qui srl" (49%) [08:18].
-  - ⚠ Registry check: the partners are [[Companies/In-Sane S.r.l.\|In-Sane S.r.l.]] with 60% and [[Companies/Kuiri S.r.l.\|Kuiri S.r.l.]] with 40% (since Apr 2026, before this video). "Qui srl" is Kuiri. See [[Registry/Registry analysis\|Registry analysis]].
-- Robugin says [[Companies/In-Sane S.r.l.\|In-Sane S.r.l.]] is a talent agency with more than 170 creators, including CiccioGamer89. He stresses that this structure is not illegal [09:30].
-- Robugin says In-Sane is controlled by [[Companies/IDNTT SA\|IDNTT SA]] (Chiasso, Switzerland), listed on Euronext Growth Milan since 2021. He says founder/CEO [[People/Cristian Traviglia\|Cristian Traviglia]] is its controlling shareholder [09:30]–[11:53].
-- Robugin says IDNTT's 8 Oct 2024 press release named MrBeast Burger as an inspiration [11:53]–[13:02].
-- Robugin says no market disclosure about the restaurant's problems was made between 10 Jul 2025 and 15 May 2026 (309 days) [14:05], [18:43].
-- Robugin says IDNTT's half-year report of 30 Sep 2025 described the restaurant as an "important success in terms of sales volumes… in line with expectations" and did not mention the dispute [18:43]–[19:52]. He notes the figures only cover the period to 30 June and says whether disclosure was required is for regulators to decide [21:01].
-- During autumn 2025 to spring 2026, Robugin says [[People/Riccardo Dose\|Riccardo Dose]] & [[People/Dadda\|Dadda]] posted critical content on Ciccio's venue and were seen as direct competitors because they own Space Patty [21:01].
-- Robugin says Vittorio Gucci posted a public apology to Ciccio on TikTok on 30 April 2026 [22:10].
-- Robugin says IDNTT's board approved the 2025 consolidated accounts on 14 May 2026, and they were filed with Borsa Italiana on 19 May 2026, too late to reflect the 9 May admission [23:25], [25:50].
-- Robugin presents MrBeast Burger as a precedent: Beast Investments LLC sued Virtual Dining Concepts in New York on 31 July 2023 over quality control [27:02]–[28:09].
-- Robugin lists earlier Italian creator-restaurant ventures: Egidio Cerrone's burger shop in Naples (2016), Meat Crew in Milan, and [[People/Donato De Caprio\|Donato De Caprio]]'s sandwich shop with [[People/Steven Basalari\|Steven Basalari]] (2023), later in Milan ([[Venues/Con Mollica o Senza\|Con Mollica o Senza]]) [28:09]–[29:24].
-- **Undisclosed ad claim:** Robugin says [[People/Joker\|Joker]] (Ciccio's brother) posted "Siamo tornati in hamburgheria da mio fratello" on 24 March 2026 with no #ADV label. He cites AGCOM resolutions 7/24/CONS (Jan 2024) and 197/25/CONS (2025, influencer code of conduct). No AGCOM action is reported [29:24]–[31:52]. See [[Topics/Undisclosed advertising\|Undisclosed advertising]].
-- Robugin says a restaurant-positioning consultant (name garbled, "Seveso Manager" brand) claims more than 100 openings and €300M+ turnover, including [[Venues/Con Mollica o Senza\|Con Mollica o Senza]], [[Venues/Kebhouze\|Kebhouze]] and Joe's American Factory with Joe Bastianich [31:52].
-- Citing trade press using company-registry extracts, Robugin says [[People/Nicolas Zappella\|Nicolas Zappella]], founder of [[Companies/21 Agency\|21 Agency]] (which handles Vittorio Gucci's communication), is a partner in the company running [[Venues/Space Patty\|Space Patty]]. He calls Gucci's enthusiastic, undisclosed review a conflict of interest [32:03]–[33:03]. See [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]].
+## Affermazioni principali
+- Robugin dice che Ciccio ha detto su [[People/Senza Luci\|Senza Luci]] (in diretta, 9 maggio 2026) che i primi panini erano scadenti perché li gestiva un'"agenzia di food" milanese pagata, e che in seguito l'ha cacciata e ha preso il controllo. La clip è diventata pubblica il 15 maggio 2026, montata da un altro creator (sottotitolato "di BG Lelex", forse [[People/DBG\|DBG]]) [00:00], [23:25]–[24:36].
+- [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] ha aperto domenica 15 giugno 2025 in via Massaciuccoli, quartiere Trieste, Roma [01:14]. Robugin dice che un test di delivery/dark kitchen aveva già portato quasi €500k "secondo le cifre presentate al mercato" [05:56].
+- Robugin dice che Ciccio ha risposto alla recensione di Giulia in una diretta, dicendo tra le altre cose "il bacon croccante ve lo andate a mangiare in un'altra hamburgeria" e la battuta "spezzo le gambine" [15:16].
+- La recensione di Franchino è stata pubblicata il 7 luglio 2025, e riporta una polpetta bruciata, bacon non croccante e peli nei panini [16:22]. Robugin dice che Franchino gestisce anche una trattoria a Torino (non verificato, vedi [[Venues/Franchino's trattoria\|Franchino's trattoria]]).
+- **Minaccia legale:** Robugin dice che Ciccio Gamer Food e [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]] hanno emesso un comunicato in cui definivano infondate e dannose le affermazioni di Franchino. Dice che lasciava intendere che i panini potessero essere stati manomessi perché mangiati in un parco, e si riservava azioni legali. Il Fatto Quotidiano lo ha riportato il 10 luglio 2025 come una causa minacciata [17:31]. Vedi [[Topics/Legal threat against Franchino\|Legal threat against Franchino]].
+- Robugin dice che Ciccio Gamer Food S.r.l. ha sede legale a Milano, non a Roma. Sostiene che in origine fosse "Ciccio Gamer 89 Food S.r.l.s." a Roma, trasformata in S.r.l. ordinaria e trasferita a Milano nel 2025 [05:56].
+  - ⚠ Verifica del registro: smentito. [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]] è stata costituita l'8 ott 2024 direttamente a Milano come S.r.l., non trasformata da S.r.l.s. Vedi [[Registry/Registry analysis\|Registry analysis]].
+- Robugin dice che Ciccio è socio di minoranza (33% o 34%, cifre che a suo dire i bilanci della società riportano in modo incoerente) e che Star Kitchen detiene il 66% [07:04].
+  - ⚠ Verifica del registro: il 33% di Ciccio è detenuto tramite [[Companies/Cicciogamer89 S.r.l.s.\|Cicciogamer89 S.r.l.s.]], non personalmente, e [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]] detiene il 67%, non il 66%. Vedi [[Registry/Registry analysis\|Registry analysis]].
+- Robugin dice che Star Kitchen è stata costituita l'8 ott 2024, otto mesi prima dell'apertura, come joint venture [08:18].
+  - ⚠ Verifica del registro: l'8 ott 2024 è la data di costituzione di [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]]. Il video sembra attribuirla a Star Kitchen. Vedi [[Registry/Registry analysis\|Registry analysis]].
+- Robugin dice che Star Kitchen è posseduta da In-Sane S.r.l. (51%) e "qui srl" (49%) [08:18].
+  - ⚠ Verifica del registro: i soci sono [[Companies/In-Sane S.r.l.\|In-Sane S.r.l.]] con il 60% e [[Companies/Kuiri S.r.l.\|Kuiri S.r.l.]] con il 40% (da apr 2026, prima di questo video). "Qui srl" è Kuiri. Vedi [[Registry/Registry analysis\|Registry analysis]].
+- Robugin dice che [[Companies/In-Sane S.r.l.\|In-Sane S.r.l.]] è un'agenzia di talent con più di 170 creator, tra cui CiccioGamer89. Sottolinea che questa struttura non è illegale [09:30].
+- Robugin dice che In-Sane è controllata da [[Companies/IDNTT SA\|IDNTT SA]] (Chiasso, Svizzera), quotata su Euronext Growth Milan dal 2021. Dice che il fondatore/CEO [[People/Cristian Traviglia\|Cristian Traviglia]] ne è l'azionista di controllo [09:30]–[11:53].
+- Robugin dice che il comunicato stampa di IDNTT dell'8 ott 2024 citava MrBeast Burger come fonte di ispirazione [11:53]–[13:02].
+- Robugin dice che non è stata fatta alcuna comunicazione al mercato sui problemi del ristorante tra il 10 lug 2025 e il 15 mag 2026 (309 giorni) [14:05], [18:43].
+- Robugin dice che la relazione semestrale di IDNTT al 30 sett 2025 descriveva il ristorante come un "successo importante in termini di volumi di vendita… in linea con le attese" e non menzionava la controversia [18:43]–[19:52]. Osserva che le cifre coprono solo il periodo fino al 30 giugno e dice che spetta alle autorità di regolazione decidere se la comunicazione fosse dovuta [21:01].
+- Da autunno 2025 a primavera 2026, Robugin dice che [[People/Riccardo Dose\|Riccardo Dose]] e [[People/Dadda\|Dadda]] hanno pubblicato contenuti critici sul locale di Ciccio e sono stati visti come concorrenti diretti perché possiedono Space Patty [21:01].
+- Robugin dice che Vittorio Gucci ha pubblicato su TikTok delle scuse pubbliche a Ciccio il 30 aprile 2026 [22:10].
+- Robugin dice che il consiglio di amministrazione di IDNTT ha approvato il bilancio consolidato 2025 il 14 maggio 2026, e che è stato depositato presso Borsa Italiana il 19 maggio 2026, troppo tardi per riflettere l'ammissione del 9 maggio [23:25], [25:50].
+- Robugin presenta MrBeast Burger come precedente: Beast Investments LLC ha fatto causa a Virtual Dining Concepts a New York il 31 luglio 2023 per il controllo qualità [27:02]–[28:09].
+- Robugin elenca precedenti iniziative italiane di ristoranti di creator: l'hamburgeria di Egidio Cerrone a Napoli (2016), Meat Crew a Milano, e il locale di panini di [[People/Donato De Caprio\|Donato De Caprio]] con [[People/Steven Basalari\|Steven Basalari]] (2023), poi a Milano ([[Venues/Con Mollica o Senza\|Con Mollica o Senza]]) [28:09]–[29:24].
+- **Affermazione su pubblicità non dichiarata:** Robugin dice che [[People/Joker\|Joker]] (fratello di Ciccio) ha pubblicato "Siamo tornati in hamburgheria da mio fratello" il 24 marzo 2026 senza etichetta #ADV. Cita le delibere AGCOM 7/24/CONS (gen 2024) e 197/25/CONS (2025, codice di condotta per gli influencer). Non risulta alcun intervento di AGCOM [29:24]–[31:52]. Vedi [[Topics/Undisclosed advertising\|Undisclosed advertising]].
+- Robugin dice che un consulente di posizionamento di ristoranti (nome incomprensibile, marchio "Seveso Manager") sostiene più di 100 aperture e oltre €300M di fatturato, tra cui [[Venues/Con Mollica o Senza\|Con Mollica o Senza]], [[Venues/Kebhouze\|Kebhouze]] e Joe's American Factory con Joe Bastianich [31:52].
+- Citando la stampa di settore che usa estratti del registro delle imprese, Robugin dice che [[People/Nicolas Zappella\|Nicolas Zappella]], fondatore di [[Companies/21 Agency\|21 Agency]] (che gestisce la comunicazione di Vittorio Gucci), è socio della società che gestisce [[Venues/Space Patty\|Space Patty]]. Definisce la recensione entusiastica e non dichiarata di Gucci un conflitto di interessi [32:03]–[33:03]. Vedi [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]].
 
-## People & entities
-- [[People/Robugin\|Robugin]]: author and narrator
-- [[People/CiccioGamer89\|CiccioGamer89]]: face and 33% indirect partner of the Rome restaurant
-- [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]]: the Rome restaurant
-- [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]]: operating company
-- [[Companies/Cicciogamer89 S.r.l.s.\|Cicciogamer89 S.r.l.s.]]: Ciccio's holding (named in the registry check)
-- [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]]: majority shareholder; co-signed the July 2025 statement
-- [[Companies/In-Sane S.r.l.\|In-Sane S.r.l.]]: talent agency managing Ciccio; Star Kitchen partner
-- [[Companies/Kuiri S.r.l.\|Kuiri S.r.l.]]: Star Kitchen partner ("qui srl" in captions)
-- [[Companies/IDNTT SA\|IDNTT SA]]: Swiss listed parent of In-Sane
-- [[People/Cristian Traviglia\|Cristian Traviglia]]: IDNTT founder/CEO and controlling shareholder
-- [[People/Giulia Crossbow\|Giulia Crossbow]] and [[People/Kodomo\|Kodomo]]: first critical review
-- [[People/Franchino Er Criminale\|Franchino Er Criminale]]: critical review of 7 July 2025, target of the legal threat
-- [[People/Joker\|Joker]]: Ciccio's brother; undisclosed promo video
-- [[People/Vittorio Gucci\|Vittorio Gucci]]: critic of Ciccio, later apologised; reviewed Space Patty
-- [[People/Riccardo Dose\|Riccardo Dose]], [[People/Dadda\|Dadda]] and [[Venues/Space Patty\|Space Patty]]: competitor venue
-- [[People/Nicolas Zappella\|Nicolas Zappella]] and [[Companies/21 Agency\|21 Agency]]: agency link behind Gucci's review
-- [[People/Senza Luci\|Senza Luci]]: podcast where Ciccio made the 9 May 2026 admission
-- [[People/DBG\|DBG]]: possibly the creator who edited the viral clip (captions unclear)
-- [[People/Donato De Caprio\|Donato De Caprio]], [[People/Steven Basalari\|Steven Basalari]], [[Venues/Con Mollica o Senza\|Con Mollica o Senza]], [[Venues/Kebhouze\|Kebhouze]]: earlier creator-restaurant precedents
-- [[Topics/Legal threat against Franchino\|Legal threat against Franchino]], [[Topics/Undisclosed advertising\|Undisclosed advertising]], [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]], [[Topics/Food Gate\|Food Gate]]: related topics
-- Il Fatto Quotidiano, AGCOM, MrBeast Burger / Virtual Dining Concepts, Egidio Cerrone, Meat Crew, Joe Bastianich, Instant Gaming (sponsor): other references
+## Persone ed entità
+- [[People/Robugin\|Robugin]]: autore e narratore
+- [[People/CiccioGamer89\|CiccioGamer89]]: volto e socio indiretto al 33% del ristorante romano
+- [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]]: il ristorante romano
+- [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]]: società operativa
+- [[Companies/Cicciogamer89 S.r.l.s.\|Cicciogamer89 S.r.l.s.]]: holding di Ciccio (citata nella verifica del registro)
+- [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]]: azionista di maggioranza; ha co-firmato il comunicato di luglio 2025
+- [[Companies/In-Sane S.r.l.\|In-Sane S.r.l.]]: agenzia di talent che gestisce Ciccio; socio di Star Kitchen
+- [[Companies/Kuiri S.r.l.\|Kuiri S.r.l.]]: socio di Star Kitchen ("qui srl" nei sottotitoli)
+- [[Companies/IDNTT SA\|IDNTT SA]]: capogruppo svizzera quotata di In-Sane
+- [[People/Cristian Traviglia\|Cristian Traviglia]]: fondatore/CEO di IDNTT e azionista di controllo
+- [[People/Giulia Crossbow\|Giulia Crossbow]] e [[People/Kodomo\|Kodomo]]: prima recensione critica
+- [[People/Franchino Er Criminale\|Franchino Er Criminale]]: recensione critica del 7 luglio 2025, bersaglio della minaccia legale
+- [[People/Joker\|Joker]]: fratello di Ciccio; video promozionale non dichiarato
+- [[People/Vittorio Gucci\|Vittorio Gucci]]: critico di Ciccio, poi si è scusato; ha recensito Space Patty
+- [[People/Riccardo Dose\|Riccardo Dose]], [[People/Dadda\|Dadda]] e [[Venues/Space Patty\|Space Patty]]: locale concorrente
+- [[People/Nicolas Zappella\|Nicolas Zappella]] e [[Companies/21 Agency\|21 Agency]]: il legame di agenzia dietro la recensione di Gucci
+- [[People/Senza Luci\|Senza Luci]]: podcast in cui Ciccio ha fatto l'ammissione del 9 maggio 2026
+- [[People/DBG\|DBG]]: forse il creator che ha montato la clip virale (sottotitoli poco chiari)
+- [[People/Donato De Caprio\|Donato De Caprio]], [[People/Steven Basalari\|Steven Basalari]], [[Venues/Con Mollica o Senza\|Con Mollica o Senza]], [[Venues/Kebhouze\|Kebhouze]]: precedenti di ristoranti di creator
+- [[Topics/Legal threat against Franchino\|Legal threat against Franchino]], [[Topics/Undisclosed advertising\|Undisclosed advertising]], [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]], [[Topics/Food Gate\|Food Gate]]: argomenti correlati
+- Il Fatto Quotidiano, AGCOM, MrBeast Burger / Virtual Dining Concepts, Egidio Cerrone, Meat Crew, Joe Bastianich, Instant Gaming (sponsor): altri riferimenti
 
-## Notable quotes
-- "l'inizio i panini facevano cagare al cazzo" (CiccioGamer89, clip from Senza Luci) [00:00]
+## Citazioni rilevanti
+- "l'inizio i panini facevano cagare al cazzo" (CiccioGamer89, clip da Senza Luci) [00:00]
 - "Noi abbiamo pagato un'agenzia di food di Milano" (CiccioGamer89, clip) [00:00]
 - "La rissa non è il contorno dell'affare, è l'affare stesso." (Robugin) [35:26]

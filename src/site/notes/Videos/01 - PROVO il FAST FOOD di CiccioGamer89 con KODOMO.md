@@ -1,42 +1,42 @@
 ---
-{"dg-publish":true,"permalink":"/videos/01-provo-il-fast-food-di-ciccio-gamer89-con-kodomo/","title":"PROVO il FAST FOOD di CiccioGamer89 con KODOMO","tags":["video","review","hamburgeria","giulia-crossbow"],"dg-note-properties":{"type":"video","index":1,"title":"PROVO il FAST FOOD di CiccioGamer89 con KODOMO","uploader":"Giuliacrossbow","url":"https://www.youtube.com/watch?v=g7p9DsJOu6g","duration":"25:49","tags":["video","review","hamburgeria","giulia-crossbow"]}}
+{"dg-publish":true,"permalink":"/videos/01-provo-il-fast-food-di-ciccio-gamer89-con-kodomo/","title":"PROVO il FAST FOOD di CiccioGamer89 con KODOMO","tags":["video","review","hamburgeria","giulia-crossbow"],"noteIcon":"","dg-note-properties":{"type":"video","index":1,"title":"PROVO il FAST FOOD di CiccioGamer89 con KODOMO","uploader":"Giuliacrossbow","url":"https://www.youtube.com/watch?v=g7p9DsJOu6g","duration":"25:49","tags":["video","review","hamburgeria","giulia-crossbow"]}}
 ---
 
 # PROVO il FAST FOOD di CiccioGamer89 con KODOMO
 
-- **Channel:** Giuliacrossbow → [[People/Giulia Crossbow\|Giulia Crossbow]]
+- **Canale:** Giuliacrossbow → [[People/Giulia Crossbow\|Giulia Crossbow]]
 - **URL:** https://www.youtube.com/watch?v=g7p9DsJOu6g
-- **Duration:** 25:49
-- **Playlist position:** 1 / 34
-- **Transcript:** [[Sources/Transcripts/01 Transcript - PROVO il FAST FOOD di CiccioGamer89 con KODOMO\|01 Transcript - PROVO il FAST FOOD di CiccioGamer89 con KODOMO]]
+- **Durata:** 25:49
+- **Posizione nella playlist:** 1 / 34
+- **Trascrizione:** [[Sources/Transcripts/01 Transcript - PROVO il FAST FOOD di CiccioGamer89 con KODOMO\|01 Transcript - PROVO il FAST FOOD di CiccioGamer89 con KODOMO]]
 
-## Summary
-The video that set off the "Food Gate". Roman food reviewer [[People/Giulia Crossbow\|Giulia Crossbow]] brings along her friend Chiara ([[People/Kodomo\|Kodomo]], a Twitch streamer) to try the newly opened [[Venues/I Burger di CiccioGamer89\|hamburgeria of CiccioGamer89]] in Rome. She says she followed Ciccio's gaming channel about 12 years earlier but no longer does. She also says she pays for her meals herself and never makes agreements with venues. The two order at the counter and eat on the pavement a few metres from the shop, on what Giulia calls the first truly hot day of summer.
+## Sintesi
+Il video che ha dato il via al "Food Gate". La recensora romana di cibo [[People/Giulia Crossbow\|Giulia Crossbow]] porta con sé l'amica Chiara ([[People/Kodomo\|Kodomo]], streamer su Twitch) per provare l'hamburgeria appena aperta a Roma, [[Venues/I Burger di CiccioGamer89\|l'hamburgeria di CiccioGamer89]]. Dice di aver seguito il canale gaming di Ciccio circa 12 anni prima, ma di non farlo più. Dice anche di pagare i pasti di tasca propria e di non prendere mai accordi con i locali. Le due ordinano al banco e mangiano sul marciapiede a pochi metri dal negozio, in quello che Giulia definisce il primo giorno davvero caldo dell'estate.
 
-They taste frozen fries ("anemic" but not oily), a vegan beetroot burger, the "Bacon Bacon", the "Carbonaro" and the "Matriciccio", plus chicken-fillet nuggets with house sauces. The vegan burger tastes balanced, but its patty was still partly frozen in the centre. The Bacon Bacon is "salsoso" and well cooked, but its bacon is not crispy. On the Carbonaro, the bacon looks better but the pecorino is overpowering; the slice she calls "bacon" here is what Ciccio later insists is guanciale (see video 02). The Matriciccio gets the worst verdict: she finds tomato sauce on a beef patty pointless. The nuggets they forgot to serve are brought out afterwards with an extra piece, and both women like them and the dill sauce.
+Assaggiano le patatine surgelate ("anemiche" ma non unte), un burger vegano alla barbabietola, il "Bacon Bacon", il "Carbonaro" e il "Matriciccio", più dei nuggets di filetto di pollo con salse della casa. Il burger vegano ha un sapore equilibrato, ma il suo hamburger era ancora in parte surgelato al centro. Il Bacon Bacon è "salsoso" e ben cotto, ma il bacon non è croccante. Nel Carbonaro il bacon ha un aspetto migliore, ma il pecorino è troppo invadente; la fetta che qui lei chiama "bacon" è quella che Ciccio sostiene poi essere guanciale (vedi video 02). Il Matriciccio riceve il giudizio peggiore: trova inutile il sugo di pomodoro su un hamburger di manzo. I nuggets dimenticati al momento del servizio vengono portati dopo con un pezzo in più, e a entrambe piacciono, così come la salsa all'aneto.
 
-In her closing verdict, Giulia says the menu doesn't match her taste and she misses a classic burger with onion. The staff are kind and the place is clean, and overall it was better than she expected. Still, she "personally wouldn't come here on purpose". She also mentions Ciccio's earlier home-delivery burger-kit project. The tone is light and moderately critical, a standard review rather than an attack.
+Nel verdetto finale Giulia dice che il menu non è di suo gusto e che le manca un classico burger con la cipolla. Il personale è gentile e il locale è pulito, e nel complesso è andata meglio del previsto. Tuttavia "personalmente non ci verrei apposta". Cita anche il precedente progetto di Ciccio, i kit per burger con consegna a domicilio. Il tono è leggero e moderatamente critico: una recensione ordinaria, non un attacco.
 
-## Key claims
-- Giulia states she pays for everything herself and "never makes agreements" with anyone, i.e. this is not a sponsored review [02:05] (self-declaration).
-- Giulia says the restaurant had opened "less than a week" earlier and that the video was recorded on 20 June, to be published about a week later [23:15] (year not stated in the video).
-- Burger prices are €10.90–13.90 for the burger alone, and a menu is about €18–18.90 [06:22], [22:12]. Total spend for four burgers, fries, nuggets and sauces was €66 [22:12].
-- Giulia observes that the fries are frozen/industrial [05:18].
-- Giulia and Chiara report that the vegan (beetroot) patty was still frozen in the centre, which they attribute to a thawing/cooking-time error [07:27]–[08:34], [22:12].
-- Giulia says the Bacon Bacon's bacon is not crispy and slightly burnt at the edges [09:38]–[11:42].
-- Giulia says some items were sold out and the order initially missed the nuggets, which were then delivered with one extra [19:06], [23:15].
-- Giulia recalls Ciccio previously ran a delivery project where burgers were shipped for customers to cook at home, and does not know how it ended [24:19].
-- Verdict: staff "carinissimo", place clean, but "I personally wouldn't come here on purpose" [23:15]–[24:19].
+## Affermazioni principali
+- Giulia dichiara di pagare tutto di tasca propria e di "non prendere mai accordi" con nessuno, cioè che non si tratta di una recensione sponsorizzata [02:05] (autodichiarazione).
+- Giulia dice che il locale aveva aperto "meno di una settimana" prima e che il video è stato registrato il 20 giugno, per essere pubblicato circa una settimana dopo [23:15] (l'anno non è indicato nel video).
+- I prezzi dei burger vanno da €10.90 a €13.90 per il solo panino, e un menu costa circa €18–18.90 [06:22], [22:12]. La spesa totale per quattro burger, patatine, nuggets e salse è stata di €66 [22:12].
+- Giulia osserva che le patatine sono surgelate/industriali [05:18].
+- Giulia e Chiara riferiscono che l'hamburger vegano (alla barbabietola) era ancora surgelato al centro, cosa che attribuiscono a un errore nei tempi di scongelamento/cottura [07:27]–[08:34], [22:12].
+- Giulia dice che il bacon del Bacon Bacon non è croccante e un po' bruciato ai bordi [09:38]–[11:42].
+- Giulia dice che alcuni prodotti erano esauriti e che nell'ordine inizialmente mancavano i nuggets, poi consegnati con un pezzo in più [19:06], [23:15].
+- Giulia ricorda che Ciccio aveva avviato in precedenza un progetto di consegne in cui i burger venivano spediti ai clienti perché li cuocessero a casa, e dice di non sapere come sia finito [24:19].
+- Verdetto: personale "carinissimo", locale pulito, ma "è un posto che io personalmente non ci verrei apposta" [23:15]–[24:19].
 
-## People & entities
-- [[People/Giulia Crossbow\|Giulia Crossbow]]: host and reviewer; her review is the origin of the dispute.
-- [[People/Kodomo\|Kodomo]]: Chiara, Twitch streamer friend who co-tastes the burgers.
-- [[People/CiccioGamer89\|CiccioGamer89]]: owner of the reviewed restaurant (not present).
-- [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]]: the newly opened Rome hamburgeria under review.
-- [[Topics/Food Gate\|Food Gate]]: this video is the starting point of the controversy.
-- Flower Burger, Galloway: chains mentioned only for comparison (plain text).
+## Persone ed entità
+- [[People/Giulia Crossbow\|Giulia Crossbow]]: conduttrice e recensora; la sua recensione è all'origine della disputa.
+- [[People/Kodomo\|Kodomo]]: Chiara, amica streamer su Twitch che assaggia i burger insieme a lei.
+- [[People/CiccioGamer89\|CiccioGamer89]]: proprietario del locale recensito (non presente).
+- [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]]: l'hamburgeria romana appena aperta oggetto della recensione.
+- [[Topics/Food Gate\|Food Gate]]: questo video è il punto di partenza della polemica.
+- Flower Burger, Galloway: catene citate solo per confronto (testo semplice).
 
-## Notable quotes
+## Citazioni rilevanti
 - "Non prendo mai accordi con niente nessuno." (Giulia, [02:05])
 - "La matriciccio non lo riprenderei proprio." (Giulia, [22:12])
 - "È un posto che io personalmente non ci verrei apposta." (Giulia, [23:15])

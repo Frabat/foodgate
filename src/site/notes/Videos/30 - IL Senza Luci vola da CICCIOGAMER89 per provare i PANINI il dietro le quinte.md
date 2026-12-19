@@ -1,44 +1,44 @@
 ---
-{"dg-publish":true,"permalink":"/videos/30-il-senza-luci-vola-da-cicciogamer-89-per-provare-i-panini-il-dietro-le-quinte/","title":"IL Senza Luci vola da CICCIOGAMER89 per provare i PANINI🍔 | *il dietro le quinte*","tags":["video","review","senza-luci","cicciogamer89"],"dg-note-properties":{"type":"video","index":30,"title":"IL Senza Luci vola da CICCIOGAMER89 per provare i PANINI🍔 | *il dietro le quinte*","uploader":"Senza Luci","url":"https://www.youtube.com/watch?v=6C9-c4lXdWo","duration":"26:54","tags":["video","review","senza-luci","cicciogamer89"]}}
+{"dg-publish":true,"permalink":"/videos/30-il-senza-luci-vola-da-cicciogamer-89-per-provare-i-panini-il-dietro-le-quinte/","title":"IL Senza Luci vola da CICCIOGAMER89 per provare i PANINI🍔 | *il dietro le quinte*","tags":["video","review","senza-luci","cicciogamer89"],"noteIcon":"","dg-note-properties":{"type":"video","index":30,"title":"IL Senza Luci vola da CICCIOGAMER89 per provare i PANINI🍔 | *il dietro le quinte*","uploader":"Senza Luci","url":"https://www.youtube.com/watch?v=6C9-c4lXdWo","duration":"26:54","tags":["video","review","senza-luci","cicciogamer89"]}}
 ---
 
 # IL Senza Luci vola da CICCIOGAMER89 per provare i PANINI🍔 | *il dietro le quinte*
 
-- **Channel:** [[People/Senza Luci\|Senza Luci]]
+- **Canale:** [[People/Senza Luci\|Senza Luci]]
 - **URL:** https://www.youtube.com/watch?v=6C9-c4lXdWo
-- **Duration:** 26:54
-- **Playlist position:** 30 / 34
-- **Transcript:** [[Sources/Transcripts/30 Transcript - IL Senza Luci vola da CICCIOGAMER89 per provare i PANINI il dietro le quinte\|30 Transcript - IL Senza Luci vola da CICCIOGAMER89 per provare i PANINI il dietro le quinte]]
+- **Durata:** 26:54
+- **Posizione nella playlist:** 30 / 34
+- **Trascrizione:** [[Sources/Transcripts/30 Transcript - IL Senza Luci vola da CICCIOGAMER89 per provare i PANINI il dietro le quinte\|30 Transcript - IL Senza Luci vola da CICCIOGAMER89 per provare i PANINI il dietro le quinte]]
 
-## Summary
-A ~27-minute **behind-the-scenes podcast segment** from [[People/Senza Luci\|Senza Luci]], released ahead of their full review (video 31). Canella and Delli (Delli Mello), who flew to Rome, and the Roman guide Vic Lay recount their visit to [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] in Rome, showing shaky phone clips shot by Delli. Pantano, Spadone (a Tuscan restaurateur) and Ema/Manu, the "direttore", comment in studio.
+## Sintesi
+Un **segmento podcast dietro le quinte** di circa 27 minuti di [[People/Senza Luci\|Senza Luci]], uscito prima della recensione completa (video 31). Canella e Delli (Delli Mello), volati a Roma, e la guida romana Vic Lay raccontano la loro visita a [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] a Roma, mostrando clip traballanti girate con il telefono da Delli. Pantano, Spadone (ristoratore toscano) ed Ema/Manu, il "direttore", commentano in studio.
 
-They say they paid for everything themselves, showing the card payment on camera. They ordered the Carbonaro, Amatriciccio, Gamer Pollo and Bacon Bacon burgers plus fries and a supplì, and skipped the new kids' "Ciccio Lavico". The supplì sparks the main discussion: Ciccio had presented it as a top-quality non-artisanal product, but his business partner ("socio"), who came to talk to them, said it arrives fresh every morning from an artisanal lab. Compared with supplì from a well-known Roman fryer, the hosts find it clearly inferior. Spadone explains that a "lab" product can be worse than the best industrial one.
+Dicono di aver pagato tutto di tasca propria, mostrando in video il pagamento con la carta. Hanno ordinato i burger Carbonaro, Amatriciccio, Gamer Pollo e Bacon Bacon più patatine e un supplì, e hanno saltato il nuovo menu bimbi "Ciccio Lavico". Il supplì accende la discussione principale: Ciccio lo aveva presentato come un prodotto non artigianale di altissima qualità, ma il suo socio, che è venuto a parlare con loro, ha detto che arriva fresco ogni mattina da un laboratorio artigianale. Confrontato con i supplì di un noto friggitore romano, gli host lo trovano nettamente inferiore. Spadone spiega che un prodotto "da laboratorio" può essere peggiore del miglior prodotto industriale.
 
-The group is split. Canella is very negative ("mid", anonymous Carbonaro whose egg cream tastes only of pecorino; Gamer Pollo messy) and appears to be the host who says he is fed up with influencer-owned restaurants after [[Venues/Space Patty\|Space Patty]] and Ciccio's. Delli and Vic Lay are more positive, especially about the Amatriciccio. All agree that prices of €13.90–15 per burger are too high and lowered their scores. They also joke about past "hair in the sauce" claims, which Ciccio had said were spices, and note that a nearby barbershop linked to the brand ("Paguro Barber Shop") was closed; the partner said it was being renovated.
+Il gruppo è diviso. Canella è molto negativo ("mid", Carbonaro anonimo la cui crema all'uovo sa solo di pecorino; Gamer Pollo disordinato) e sembra essere l'host che dice di essere stufo dei ristoranti di proprietà degli influencer dopo [[Venues/Space Patty\|Space Patty]] e quello di Ciccio. Delli e Vic Lay sono più positivi, soprattutto sull'Amatriciccio. Tutti concordano che i prezzi di €13,90–15 a burger siano troppo alti e hanno abbassato i voti. Scherzano anche sulle passate accuse di "peli nella salsa", che Ciccio aveva detto essere spezie, e notano che un barbiere vicino collegato al marchio ("Paguro Barber Shop") era chiuso; il socio ha detto che era in ristrutturazione.
 
-## Key claims
-- Senza Luci say they paid for everything and filmed the card payment to prove it [03:12]–[04:19].
-- Vic Lay places Ciccio's burger shop in Via Massaciuccoli, in north-east Rome near a metro stop and a cinema [02:09]–[03:12].
-- According to the hosts, Ciccio described his supplì as the best non-artisanal (industrial) product available; Ciccio's partner told them it is delivered almost every morning by an artisanal lab [06:26]–[07:29].
-- Vic Lay says that, compared side by side with supplì from a major Roman frying producer (one of Franchino's favourites), Ciccio's was "abissale" worse; the supplì costs €2.50 [09:37]–[11:43].
-- Burgers cost between €13.90 and €15 (Gamer Pollo about €13–15, burger only), which the hosts call too high; scores were lowered for price [15:52]–[16:54].
-- Hosts recall early complaints of "peli" (hairs) found in the Amatriciana sauce, which Ciccio had explained as spices (pepper/dill); they did not find any [12:45]–[13:48].
-- Canella says the Carbonaro's "egg cream" tastes mainly of pecorino, not egg; the hosts' scores were mostly below a pass mark [18:59], [22:07].
-- They report that the "Paguro Barber Shop" was closed; Ciccio's partner said it was under renovation, which Canella doubts [00:00], [25:20].
-- Ciccio's partner is described as having 15–20+ years of experience in the restaurant sector [25:20].
-- [[People/Joker\|Joker]] had reportedly said the supplì were all excellent [06:26].
+## Affermazioni principali
+- Senza Luci dice di aver pagato tutto e di aver filmato il pagamento con la carta per dimostrarlo [03:12]–[04:19].
+- Vic Lay colloca l'hamburgeria di Ciccio in via Massaciuccoli, nel nord-est di Roma, vicino a una fermata della metro e a un cinema [02:09]–[03:12].
+- Secondo gli host, Ciccio ha descritto il suo supplì come il miglior prodotto non artigianale (industriale) disponibile; il socio di Ciccio ha detto loro che viene consegnato quasi ogni mattina da un laboratorio artigianale [06:26]–[07:29].
+- Vic Lay dice che, confrontato fianco a fianco con i supplì di un importante produttore romano di fritti (uno dei preferiti di Franchino), quello di Ciccio era "abissale" nel senso di molto peggiore; il supplì costa €2,50 [09:37]–[11:43].
+- I burger costano tra €13,90 e €15 (Gamer Pollo circa €13–15, solo il burger), prezzi che gli host definiscono troppo alti; i voti sono stati abbassati per il prezzo [15:52]–[16:54].
+- Gli host ricordano le prime lamentele su "peli" trovati nella salsa all'amatriciana, che Ciccio aveva spiegato come spezie (pepe/aneto); loro non ne hanno trovati [12:45]–[13:48].
+- Canella dice che la "crema all'uovo" del Carbonaro sa soprattutto di pecorino, non di uovo; i voti degli host erano per lo più sotto la sufficienza [18:59], [22:07].
+- Riferiscono che il "Paguro Barber Shop" era chiuso; il socio di Ciccio ha detto che era in ristrutturazione, cosa di cui Canella dubita [00:00], [25:20].
+- Il socio di Ciccio è descritto come avente 15–20+ anni di esperienza nel settore della ristorazione [25:20].
+- [[People/Joker\|Joker]] avrebbe detto che i supplì erano tutti eccellenti [06:26].
 
-## People & entities
+## Persone ed entità
 - [[People/Senza Luci\|Senza Luci]] – podcast; Canella, Delli, Pantano, Spadone, Ema/Manu.
-- [[People/CiccioGamer89\|CiccioGamer89]] – owner of the burger shop; not present.
-- [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] – the Rome burger shop reviewed.
-- [[People/Joker\|Joker]] – earlier praised the supplì.
-- [[People/Franchino Er Criminale\|Franchino]] – cited for his Roman supplì rankings.
-- [[Venues/Space Patty\|Space Patty]] – another influencer venue Canella is tired of.
-- Plain mentions: Vic Lay (Roman guide), Ciccio's business partner ("socio"), Paguro Barber Shop, Supplì Roma.
+- [[People/CiccioGamer89\|CiccioGamer89]] – proprietario dell'hamburgeria; non presente.
+- [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] – l'hamburgeria romana recensita.
+- [[People/Joker\|Joker]] – aveva elogiato in precedenza i supplì.
+- [[People/Franchino Er Criminale\|Franchino]] – citato per le sue classifiche dei supplì romani.
+- [[Venues/Space Patty\|Space Patty]] – un altro locale di influencer di cui Canella è stanco.
+- Semplici menzioni: Vic Lay (guida romana), il socio in affari di Ciccio ("socio"), Paguro Barber Shop, Supplì Roma.
 
-## Notable quotes
-- "Dopo Space Party, dopo CiccioGamer non voglio mai più visitare un posto di un influencer" — Senza Luci host (likely Canella) [11:43]
+## Citazioni rilevanti
+- "Dopo Space Party, dopo CiccioGamer non voglio mai più visitare un posto di un influencer" — host di Senza Luci (probabilmente Canella) [11:43]
 - "È un panino mid, un panino per me anonimo" — Canella [20:01]
-- "€14 un panino è alto, punto" — Senza Luci host [16:54]
+- "€14 un panino è alto, punto" — host di Senza Luci [16:54]

@@ -1,54 +1,54 @@
 ---
-{"dg-publish":true,"permalink":"/videos/17-intervista-esclusiva-a-riccardo-dose-su-space-patty-e-21-agency/","title":"🎙️ INTERVISTA ESCLUSIVA a RICCARDO DOSE su SPACE PATTY e 21 Agency","tags":["video","podcast","interview","space-patty","21-agency"],"dg-note-properties":{"type":"video","index":17,"title":"🎙️ INTERVISTA ESCLUSIVA a RICCARDO DOSE su SPACE PATTY e 21 Agency","uploader":"Senza Luci","url":"https://www.youtube.com/watch?v=YG_HXDbN6bw","duration":"40:25","tags":["video","podcast","interview","space-patty","21-agency"]}}
+{"dg-publish":true,"permalink":"/videos/17-intervista-esclusiva-a-riccardo-dose-su-space-patty-e-21-agency/","title":"🎙️ INTERVISTA ESCLUSIVA a RICCARDO DOSE su SPACE PATTY e 21 Agency","tags":["video","podcast","interview","space-patty","21-agency"],"noteIcon":"","dg-note-properties":{"type":"video","index":17,"title":"🎙️ INTERVISTA ESCLUSIVA a RICCARDO DOSE su SPACE PATTY e 21 Agency","uploader":"Senza Luci","url":"https://www.youtube.com/watch?v=YG_HXDbN6bw","duration":"40:25","tags":["video","podcast","interview","space-patty","21-agency"]}}
 ---
 
 # 🎙️ INTERVISTA ESCLUSIVA a RICCARDO DOSE su SPACE PATTY e 21 Agency
 
-- **Channel:** [[People/Senza Luci\|Senza Luci]]
+- **Canale:** [[People/Senza Luci\|Senza Luci]]
 - **URL:** https://www.youtube.com/watch?v=YG_HXDbN6bw
-- **Duration:** 40:25
-- **Playlist position:** 17 / 34
-- **Transcript:** [[Sources/Transcripts/17 Transcript - INTERVISTA ESCLUSIVA a RICCARDO DOSE su SPACE PATTY e 21 Agency\|17 Transcript - INTERVISTA ESCLUSIVA a RICCARDO DOSE su SPACE PATTY e 21 Agency]]
+- **Durata:** 40:25
+- **Posizione nella playlist:** 17 / 34
+- **Trascrizione:** [[Sources/Transcripts/17 Transcript - INTERVISTA ESCLUSIVA a RICCARDO DOSE su SPACE PATTY e 21 Agency\|17 Transcript - INTERVISTA ESCLUSIVA a RICCARDO DOSE su SPACE PATTY e 21 Agency]]
 
-## Summary
-An interview with [[People/Riccardo Dose\|Riccardo Dose]] on the [[People/Senza Luci\|Senza Luci]] podcast, recorded less than a week after [[Venues/Space Patty\|Space Patty]] opened in Milan (opening "venerdì scorso", i.e. 23 Jan 2026). The hosts say up front that they do "no cross-examination": the guest can say what he likes, and they may dig deeper later. They mention "le indagini" about [[Companies/21 Agency\|21 Agency]] as the reason for the invitation.
+## Sintesi
+Un'intervista a [[People/Riccardo Dose\|Riccardo Dose]] nel podcast [[People/Senza Luci\|Senza Luci]], registrata a meno di una settimana dall'apertura di [[Venues/Space Patty\|Space Patty]] a Milano (inaugurazione "venerdì scorso", cioè il 23 gen 2026). I conduttori dicono fin dall'inizio di non fare "alcun controinterrogatorio": l'ospite può dire ciò che vuole, e loro potranno approfondire in seguito. Citano "le indagini" su [[Companies/21 Agency\|21 Agency]] come motivo dell'invito.
 
-The first half covers the launch. Dose explains that the idea started in January 2025 and the team worked 11 months in silence before going public in December 2025. He addresses the host's earlier claim of an "artificial queue" at the opening. Dose says it was not a strategy: they expected 2,000–2,500 people and about 5,000 came, a glass pane broke, and police made them suspend food production, so they spent hours only taking photos with fans. He discusses [[People/Giulia Crossbow\|Giulia Crossbow]]'s early negative review and his and [[People/Dadda\|Dadda]]'s reply. He says a review after only a few days was premature because the kitchen was producing about 1,000 burgers a day. The host answers that customers pay full price from day one, and that the hype-heavy marketing ("l'esercito della perfezione") raised expectations.
+La prima metà riguarda il lancio. Dose spiega che l'idea è nata a gennaio 2025 e che il team ha lavorato 11 mesi in silenzio prima di rendere pubblico il progetto a dicembre 2025. Risponde all'affermazione precedente del conduttore su una "coda artificiale" all'inaugurazione. Dose dice che non era una strategia: si aspettavano 2.000–2.500 persone e ne sono arrivate circa 5.000, un vetro si è rotto e la polizia ha fatto sospendere loro la produzione di cibo, quindi hanno passato ore solo a fare foto con i fan. Parla della prima recensione negativa di [[People/Giulia Crossbow\|Giulia Crossbow]] e della risposta sua e di [[People/Dadda\|Dadda]]. Dice che una recensione dopo pochi giorni era prematura perché la cucina produceva circa 1.000 burger al giorno. Il conduttore risponde che i clienti pagano il prezzo pieno fin dal primo giorno e che il marketing carico di hype ("l'esercito della perfezione") ha alzato le aspettative.
 
-The second half turns to [[Companies/21 Agency\|21 Agency]]. Dose says Space Patty has three partners: himself, Dadda and [[People/Nicolas Zappella\|Nicolas Zappella]]. Zappella offered him a stake in 21 Agency in December 2025, and he bought it in January 2026. The host points out that [[People/Vittorio Gucci\|Vittorio Gucci]] reviewed Space Patty claiming not to know the owners, while Dose now heads the agency that runs Gucci's communication. The host also notes that Dose was hurt by hostile comments under Giulia's video, yet 21 Agency clients like Gucci and [[People/Habibi\|Habibi]] are aggressive toward other restaurateurs. Dose replies that he met Gucci in person for the first time that day, and that 21 Agency writes clients' scripts but each creator decides their own tone. He says 21 Agency did not produce Space Patty's launch content. The interview ends with lighter topics: the "Infinity Room", prices, and why the UFO burger is served cut in half.
+La seconda metà passa a [[Companies/21 Agency\|21 Agency]]. Dose dice che Space Patty ha tre soci: lui, Dadda e [[People/Nicolas Zappella\|Nicolas Zappella]]. Zappella gli ha offerto una quota di 21 Agency a dicembre 2025, e lui l'ha acquistata a gennaio 2026. Il conduttore fa notare che [[People/Vittorio Gucci\|Vittorio Gucci]] ha recensito Space Patty dicendo di non conoscere i proprietari, mentre Dose ora dirige l'agenzia che gestisce la comunicazione di Gucci. Il conduttore osserva anche che Dose era rimasto ferito dai commenti ostili sotto il video di Giulia, eppure i clienti di 21 Agency come Gucci e [[People/Habibi\|Habibi]] sono aggressivi verso altri ristoratori. Dose risponde di aver conosciuto Gucci di persona per la prima volta quel giorno e che 21 Agency scrive i copioni dei clienti ma ogni creator decide il proprio tono. Dice che 21 Agency non ha prodotto i contenuti di lancio di Space Patty. L'intervista si chiude con argomenti più leggeri: la "Infinity Room", i prezzi e il motivo per cui l'UFO burger viene servito tagliato a metà.
 
-## Key claims
-- Dose says Space Patty opened the previous Friday (23 Jan 2026). Work began in January 2025, and public communication started in December 2025 after 11 silent months [03:07].
-- Senza Luci host had alleged an "artificial queue" at the opening. Dose denies any strategy [04:09]. He claims they had 7 security guards and had alerted the police, but did not rent barriers, and the crowd broke a glass pane [05:12].
-- Dose claims police ordered them to suspend food production on opening day. For about 3–3.5 hours they only did photos, and burgers had not "run out" as rumoured on TikTok [06:15].
-- Dose says they forecast 2,000–2,500 attendees and about 5,000 came (figure suggested by the host and accepted) [08:22].
-- On [[People/Giulia Crossbow\|Giulia Crossbow]]'s review: Dose says Dadda's line "we knew for sure you'd come with prejudice" was only an assumption based on her earlier content about influencer-owned venues [11:32]–[12:35]. He claims the kitchen was making about 1,000 burgers/day on days 2–3 [13:38].
-- The host criticises the launch marketing as over-promising perfection and says it resembles the 21 Agency style [14:42]–[15:47]. Dose says the launch trailers were made by his team, not 21 Agency [15:47].
-- Dose says catering for brand events is being considered ("ci sono anche delle cose in corso") [17:58]. He says a business plan was drawn up with the store's project manager, and a dark kitchen is expected within 2–3 weeks because delivery is on hold [19:02]–[20:05].
-- Dose says Simo (ex-trio member) is not involved because he has no interest in food. Investors approached them but were turned down for now [21:09]–[22:12].
-- **Ownership:** Dose states Space Patty has three partners: himself, [[People/Dadda\|Dadda]] and [[People/Nicolas Zappella\|Nicolas Zappella]] ("siamo in tre nell'attività") [22:12].
-- Dose claims Zappella proposed bringing him into 21 Agency in December 2025, and he decided to buy a stake in January 2026. He says the agency was about 1.5–2 years old [23:15]–[24:16].
-- The host notes that [[People/Vittorio Gucci\|Vittorio Gucci]] reviewed Space Patty saying he didn't know the owners, though Dose heads the agency handling his communication [24:16]. Dose claims he first met Gucci in person that day and only exchanged phone numbers then [25:21]. See [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]].
-- Dose says 21 Agency staff write clients' video scripts, but tone and aggressiveness are up to each creator. He cites a client whose name is garbled ("Aass", possibly [[People/Habibi\|Habibi]]) [28:30]–[29:33].
-- Dose says Space Patty's vertical launch content was edited by a Dose S.r.l. employee, not by 21 Agency. He adds that he, Dadda and Zappella (as 21 Agency founder) shaped it creatively [26:23].
-- Dose says the "VI CHIEDO SCUSA" in his video 16 title was just his sensationalist titling style [31:41].
-- Dose says menu prices are €14.90, €15.90 and €17.90 (top) [33:49]. He says a weight-comparison video against a McDonald's burger is planned [34:52].
+## Affermazioni principali
+- Dose dice che Space Patty ha aperto il venerdì precedente (23 gen 2026). I lavori sono iniziati a gennaio 2025, e la comunicazione pubblica è iniziata a dicembre 2025 dopo 11 mesi di silenzio [03:07].
+- Il conduttore di Senza Luci aveva sostenuto che ci fosse una "coda artificiale" all'inaugurazione. Dose nega qualsiasi strategia [04:09]. Afferma di aver avuto 7 addetti alla sicurezza e di aver avvisato la polizia, ma di non aver noleggiato transenne, e che la folla ha rotto un vetro [05:12].
+- Dose afferma che la polizia ha ordinato loro di sospendere la produzione di cibo il giorno dell'apertura. Per circa 3–3,5 ore hanno fatto solo foto, e i burger non erano "finiti" come si diceva su TikTok [06:15].
+- Dose dice che prevedevano 2.000–2.500 presenze e ne sono arrivate circa 5.000 (cifra suggerita dal conduttore e accettata) [08:22].
+- Sulla recensione di [[People/Giulia Crossbow\|Giulia Crossbow]]: Dose dice che la frase di Dadda "sapevamo per certo che saresti venuta con pregiudizio" era solo un'ipotesi basata sui suoi contenuti precedenti sui locali di proprietà di influencer [11:32]–[12:35]. Afferma che nei giorni 2–3 la cucina faceva circa 1.000 burger al giorno [13:38].
+- Il conduttore critica il marketing del lancio perché prometteva troppo la perfezione, e dice che ricorda lo stile di 21 Agency [14:42]–[15:47]. Dose dice che i trailer del lancio sono stati realizzati dal suo team, non da 21 Agency [15:47].
+- Dose dice che si sta valutando il catering per eventi di marchi ("ci sono anche delle cose in corso") [17:58]. Dice che è stato redatto un business plan con il project manager del locale, e che una dark kitchen è prevista entro 2–3 settimane perché il delivery è sospeso [19:02]–[20:05].
+- Dose dice che Simo (ex membro del trio) non è coinvolto perché non ha interesse per il cibo. Alcuni investitori li hanno contattati ma sono stati rifiutati per ora [21:09]–[22:12].
+- **Proprietà:** Dose dichiara che Space Patty ha tre soci: lui, [[People/Dadda\|Dadda]] e [[People/Nicolas Zappella\|Nicolas Zappella]] ("siamo in tre nell'attività") [22:12].
+- Dose afferma che Zappella gli ha proposto di entrare in 21 Agency a dicembre 2025, e che ha deciso di acquistare una quota a gennaio 2026. Dice che l'agenzia aveva circa 1,5–2 anni [23:15]–[24:16].
+- Il conduttore osserva che [[People/Vittorio Gucci\|Vittorio Gucci]] ha recensito Space Patty dicendo di non conoscere i proprietari, anche se Dose dirige l'agenzia che gestisce la sua comunicazione [24:16]. Dose afferma di aver conosciuto Gucci di persona per la prima volta quel giorno e di essersi scambiato i numeri di telefono solo allora [25:21]. Vedi [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]].
+- Dose dice che il personale di 21 Agency scrive i copioni dei video dei clienti, ma tono e aggressività dipendono da ogni creator. Cita un cliente il cui nome è storpiato ("Aass", forse [[People/Habibi\|Habibi]]) [28:30]–[29:33].
+- Dose dice che i contenuti verticali di lancio di Space Patty sono stati montati da un dipendente di Dose S.r.l., non da 21 Agency. Aggiunge che lui, Dadda e Zappella (come fondatore di 21 Agency) li hanno plasmati creativamente [26:23].
+- Dose dice che il "VI CHIEDO SCUSA" nel titolo del suo video 16 era solo il suo stile di titolazione sensazionalistico [31:41].
+- Dose dice che i prezzi del menu sono €14,90, €15,90 e €17,90 (il massimo) [33:49]. Dice che è in programma un video di confronto del peso con un burger di McDonald's [34:52].
 
-## People & entities
-- [[People/Riccardo Dose\|Riccardo Dose]]: interviewee; Space Patty co-founder and 21 Agency co-owner
-- [[People/Senza Luci\|Senza Luci]]: podcast hosting the interview (hosts not named in captions; one called "direttore")
-- [[Venues/Space Patty\|Space Patty]]: Dose & Dadda's Milan burger fast food
-- [[Companies/21 Agency\|21 Agency]]: social-media agency Dose bought into
-- [[People/Nicolas Zappella\|Nicolas Zappella]]: 21 Agency founder; named by Dose as third Space Patty partner
-- [[People/Dadda\|Dadda]]: Space Patty co-founder
-- [[People/Giulia Crossbow\|Giulia Crossbow]]: made an early critical review of Space Patty
-- [[People/Vittorio Gucci\|Vittorio Gucci]]: 21 Agency client who reviewed Space Patty
-- [[People/Habibi\|Habibi]]: cited as an aggressive 21 Agency client
-- [[People/CiccioGamer89\|CiccioGamer89]]: used as a comparison ("avete imparato da Ciccio Gamer come non rispondere")
-- [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]]: topic raised
-- Amedeo Preziosi, Simo: former trio members with Dose, not involved in Space Patty
+## Persone ed entità
+- [[People/Riccardo Dose\|Riccardo Dose]]: intervistato; cofondatore di Space Patty e co-proprietario di 21 Agency
+- [[People/Senza Luci\|Senza Luci]]: podcast che ospita l'intervista (conduttori non nominati nei sottotitoli; uno chiamato "direttore")
+- [[Venues/Space Patty\|Space Patty]]: fast food di burger milanese di Dose e Dadda
+- [[Companies/21 Agency\|21 Agency]]: agenzia di social media in cui Dose è entrato come socio
+- [[People/Nicolas Zappella\|Nicolas Zappella]]: fondatore di 21 Agency; indicato da Dose come terzo socio di Space Patty
+- [[People/Dadda\|Dadda]]: cofondatore di Space Patty
+- [[People/Giulia Crossbow\|Giulia Crossbow]]: autrice di una prima recensione critica di Space Patty
+- [[People/Vittorio Gucci\|Vittorio Gucci]]: cliente di 21 Agency che ha recensito Space Patty
+- [[People/Habibi\|Habibi]]: citato come cliente aggressivo di 21 Agency
+- [[People/CiccioGamer89\|CiccioGamer89]]: usato come termine di paragone ("avete imparato da Ciccio Gamer come non rispondere")
+- [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]]: argomento sollevato
+- Amedeo Preziosi, Simo: ex membri del trio con Dose, non coinvolti in Space Patty
 
-## Notable quotes
-- "non è stata una strategia" (Riccardo Dose, on the opening queue) [04:09]
+## Citazioni rilevanti
+- "non è stata una strategia" (Riccardo Dose, sulla coda all'inaugurazione) [04:09]
 - "siamo in tre nell'attività e io, Dadda e Nicolas" (Riccardo Dose) [22:12]
-- "Io l'ho realmente conosciuto dal vivo quel giorno lì" (Riccardo Dose, on Vittorio Gucci) [25:21]
+- "Io l'ho realmente conosciuto dal vivo quel giorno lì" (Riccardo Dose, su Vittorio Gucci) [25:21]

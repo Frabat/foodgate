@@ -1,55 +1,55 @@
 ---
-{"dg-publish":true,"permalink":"/videos/04-ciccio-gamer89-blasta-giulia-crossbow-mai-visto-cosi-arrabbiato-no-ne-il-cerbero-podcast-109/","title":"CiccioGamer89 BLASTA GiuliaCrossbow 🍔 MAI VISTO COSÌ ARRABBIATO 😱| NONè il Cerbero Podcast #109","tags":["video","live","podcast","reaction","giulia-crossbow"],"dg-note-properties":{"type":"video","index":4,"title":"CiccioGamer89 BLASTA GiuliaCrossbow 🍔 MAI VISTO COSÌ ARRABBIATO 😱| NONè il Cerbero Podcast #109","uploader":"NONè il Cerbero Podcast","url":"https://www.youtube.com/watch?v=TKzggXkf1cw","duration":"2:54:49","tags":["video","live","podcast","reaction","giulia-crossbow"]}}
+{"dg-publish":true,"permalink":"/videos/04-ciccio-gamer89-blasta-giulia-crossbow-mai-visto-cosi-arrabbiato-no-ne-il-cerbero-podcast-109/","title":"CiccioGamer89 BLASTA GiuliaCrossbow 🍔 MAI VISTO COSÌ ARRABBIATO 😱| NONè il Cerbero Podcast #109","tags":["video","live","podcast","reaction","giulia-crossbow"],"noteIcon":"","dg-note-properties":{"type":"video","index":4,"title":"CiccioGamer89 BLASTA GiuliaCrossbow 🍔 MAI VISTO COSÌ ARRABBIATO 😱| NONè il Cerbero Podcast #109","uploader":"NONè il Cerbero Podcast","url":"https://www.youtube.com/watch?v=TKzggXkf1cw","duration":"2:54:49","tags":["video","live","podcast","reaction","giulia-crossbow"]}}
 ---
 
 # CiccioGamer89 BLASTA GiuliaCrossbow 🍔 MAI VISTO COSÌ ARRABBIATO 😱| NONè il Cerbero Podcast #109
 
-- **Channel:** [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]]
+- **Canale:** [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]]
 - **URL:** https://www.youtube.com/watch?v=TKzggXkf1cw
-- **Duration:** 2:54:49
-- **Playlist position:** 4 / 34
-- **Transcript:** [[Sources/Transcripts/04 Transcript - CiccioGamer89 BLASTA GiuliaCrossbow MAI VISTO COSÌ ARRABBIATO NONè il Cerbero Podcast 109\|04 Transcript - CiccioGamer89 BLASTA GiuliaCrossbow MAI VISTO COSÌ ARRABBIATO NONè il Cerbero Podcast 109]]
+- **Durata:** 2:54:49
+- **Posizione nella playlist:** 4 / 34
+- **Trascrizione:** [[Sources/Transcripts/04 Transcript - CiccioGamer89 BLASTA GiuliaCrossbow MAI VISTO COSÌ ARRABBIATO NONè il Cerbero Podcast 109\|04 Transcript - CiccioGamer89 BLASTA GiuliaCrossbow MAI VISTO COSÌ ARRABBIATO NONè il Cerbero Podcast 109]]
 
-## Summary
-Episode #109 of [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]], a roughly three-hour Twitch live re-uploaded to YouTube, hosted by [[People/Flame\|Flame]] ("Gianluca", "Mister Flame"), with a director ("regista") and co-host "Voce" off-mic. It airs on a Monday. Flame says he was at the beach the day before when clips of "CiccioGamer89 blasting Giulia" reached him. He then reacts to [[People/CiccioGamer89\|CiccioGamer89]]'s Fortnite-and-reaction live from two evenings earlier, in which Ciccio reacted to [[People/Giulia Crossbow\|Giulia Crossbow]]'s review; it is the same material as video 02 but uncut, including an extra closing segment. Flame plays it largely for comedy ("Ciccio in evil mode"). He also runs sub-goals so the "Assage" food-tasting crew (Pumata, Ivan Grieco) can go and taste the whole menu live. Ciccio joins the chat as a VIP and sends Flame photos and videos showing the guanciale preparation.
+## Sintesi
+Puntata #109 di [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]], una diretta Twitch di circa tre ore ricaricata su YouTube, condotta da [[People/Flame\|Flame]] ("Gianluca", "Mister Flame"), con un regista ("regista") e la co-conduttrice "Voce" fuori microfono. Va in onda di lunedì. Flame dice che il giorno prima era al mare quando gli sono arrivate le clip di "CiccioGamer89 che blasta Giulia". Poi reagisce alla live di [[People/CiccioGamer89\|CiccioGamer89]] su Fortnite e reaction di due sere prima, in cui Ciccio reagiva alla recensione di [[People/Giulia Crossbow\|Giulia Crossbow]]; è lo stesso materiale del video 02 ma integrale, con un segmento finale in più. Flame lo prende in gran parte sul comico ("Ciccio in modalità cattiva"). Attiva anche dei sub-goal per permettere alla squadra di assaggi "Assage" (Pumata, Ivan Grieco) di andare ad assaggiare tutto il menu in diretta. Ciccio entra in chat come VIP e manda a Flame foto e video che mostrano la preparazione del guanciale.
 
-Flame's position is mixed, and he calls himself "Switzerland". On the merits he sides with Ciccio: guanciale is not bacon, and a professional food blogger should know the difference. He also praises Ciccio for listening to criticism and changing products. He disagrees with Ciccio's key reading, though. After checking a calendar, he argues that Giulia's "non ci verrei apposta" means "I wouldn't make a special trip back", not "I wouldn't come regardless". He says Ciccio misheard it as "a prescindere" and his outrage there is unjustified. He frames Giulia as a "costola" (offshoot) of [[People/Franchino Er Criminale\|Franchino Er Criminale]], a "female version" of his channel, and agrees with a chat comment attributing the comment-deleting habit to the "Franchino/Cicalone school". In the uncut final part, Ciccio compares bacon and guanciale side by side on camera, insists a food blogger who confuses them "shouldn't do this job", and says Giulia has deleted "tons" of negative comments. A chat message also tells Flame that Giulia was defended in Atrix's live alongside Zano, "who hates Ciccio".
+La posizione di Flame è sfumata, e lui si definisce "Svizzera". Nel merito dà ragione a Ciccio: il guanciale non è bacon, e un food blogger professionista dovrebbe conoscere la differenza. Elogia anche Ciccio perché ascolta le critiche e cambia i prodotti. Non è però d'accordo sulla lettura chiave di Ciccio. Dopo aver controllato un calendario, sostiene che il "non ci verrei apposta" di Giulia significhi "non farei un viaggio apposta per tornarci", non "non ci verrei a prescindere". Dice che Ciccio ha capito "a prescindere" e che la sua indignazione su questo punto non è giustificata. Inquadra Giulia come una "costola" di [[People/Franchino Er Criminale\|Franchino Er Criminale]], una "versione femminile" del suo canale, e concorda con un commento in chat che attribuisce l'abitudine di cancellare i commenti alla "scuola Franchino/Cicalone". Nella parte finale integrale, Ciccio confronta bacon e guanciale fianco a fianco davanti alla telecamera, insiste che una food blogger che li confonde "non dovrebbe fare questo lavoro", e dice che Giulia ha cancellato "un sacco" di commenti negativi. Un messaggio in chat dice inoltre a Flame che Giulia è stata difesa nella live di Atrix insieme a Zano, "che odia Ciccio".
 
-Flame closes by warning Ciccio that turning Giulia into a meme is exactly what Ciccio complained about for years. He also criticises the internet's "teams" and "bandierine" around these feuds. He mentions a pending dispute with Matteo HS and wanting to "pull the ears" of Rubino, his friend who was at the restaurant's inauguration. These are side topics.
+Flame chiude avvertendo Ciccio che trasformare Giulia in un meme è esattamente ciò di cui Ciccio si è lamentato per anni. Critica anche le "squadre" e le "bandierine" di internet attorno a queste faide. Accenna a una disputa in sospeso con Matteo HS e al voler "tirare le orecchie" a Rubino, suo amico che era all'inaugurazione del locale. Sono argomenti secondari.
 
-## Key claims
-- Flame says the hamburgeria had opened "at most two weeks" before the live [04:22]. Using a calendar, he establishes that it opened on Sunday 15 June and that Giulia visited on 20 June [1:46:36]–[1:47:41], [1:54:01]–[1:55:06] (year not stated; Flame's reconstruction).
-- Flame says Rubino and others attended the inauguration [05:26].
-- Flame describes Giulia as an offshoot ("costola") of [[People/Franchino Er Criminale\|Franchino Er Criminale]] who collaborates with him, and calls theirs two of the most followed Italian food channels [10:51]–[11:55] (characterisation).
-- The regista claims he once ate Ciccio's older burgers at Romics (a kiosk), and the meat was raw [42:59]–[44:03] (anecdotal claim).
-- Flame notes that [[People/Joker\|Joker]] (Ciccio's brother) also called the guanciale "bacon" in his video at the restaurant and claimed the fries were breaded [31:25], [1:01:37]–[1:02:41].
-- A chat dispute over whether ingredients are listed on the menu is settled when Ciccio, in chat, says ingredients are shown on the menu screen [1:05:56]–[1:07:01].
-- Ciccio, in chat, says he also shaved pecorino himself "to help my guys", and sends Flame prep videos showing guanciale [1:12:26]–[1:13:31], [1:23:09].
-- Flame reads the prices: Menu Ciccio €18.90, chicken menu €15.90, veggie menu €14.90, the three main burgers €13.90 [1:54:01].
-- Flame argues that Ciccio misread Giulia's "non ci verrei apposta" as "a prescindere" (prejudice) [2:00:30]–[2:04:45] (Flame's interpretation).
-- Ciccio repeats his claim that the delivery project "would have generated €1 million in a year" [2:13:19]; the regista compares the "market research" framing to "Dubèr's social experiment" [2:14:21].
-- In the uncut ending, Ciccio repeats that Giulia deleted "tons" of negative comments, and regrets that he and his partner didn't screenshot them [2:17:32]–[2:18:36] (claim). Flame observes live that some comments are being answered and hidden [2:41:52]–[2:45:03].
-- Ciccio says the burnt bacon tips were from opening days, that he went into the kitchen personally to fix it, and that the problems "are no longer there" [2:24:58].
-- Chat reports that Giulia was defended in Atrix's live, alongside "Zano, who hates Ciccio" [2:26:01]–[2:27:03] (hearsay).
-- Flame says Franchino has opened an osteria (caption spelling: "Senza pretese") and that he has seen many people criticise it, though he hasn't tried it himself [2:06:53]. See [[Venues/Franchino's trattoria\|Franchino's trattoria]].
-- Flame says he has a closer relationship with Franchino than with the others involved, but would still criticise him [2:27:03].
-- Flame warns that Ciccio is now meme-ing Giulia the way he himself was meme'd for years [2:39:48]–[2:40:50].
+## Affermazioni principali
+- Flame dice che l'hamburgeria aveva aperto "al massimo due settimane" prima della live [04:22]. Usando un calendario, stabilisce che ha aperto domenica 15 giugno e che Giulia l'ha visitata il 20 giugno [1:46:36]–[1:47:41], [1:54:01]–[1:55:06] (l'anno non è indicato; ricostruzione di Flame).
+- Flame dice che Rubino e altri erano presenti all'inaugurazione [05:26].
+- Flame descrive Giulia come una costola ("costola") di [[People/Franchino Er Criminale\|Franchino Er Criminale]] che collabora con lui, e definisce i loro due dei canali di cibo italiani più seguiti [10:51]–[11:55] (caratterizzazione).
+- Il regista sostiene di aver mangiato una volta i vecchi burger di Ciccio al Romics (un chiosco), e che la carne era cruda [42:59]–[44:03] (affermazione aneddotica).
+- Flame nota che anche [[People/Joker\|Joker]] (il fratello di Ciccio) ha chiamato "bacon" il guanciale nel suo video al locale e ha sostenuto che le patatine fossero impanate [31:25], [1:01:37]–[1:02:41].
+- Una disputa in chat sul fatto che gli ingredienti siano indicati o meno nel menu si chiude quando Ciccio, in chat, dice che gli ingredienti sono mostrati sullo schermo del menu [1:05:56]–[1:07:01].
+- Ciccio, in chat, dice di aver grattugiato lui stesso del pecorino "per aiutare i miei ragazzi", e manda a Flame video di preparazione che mostrano il guanciale [1:12:26]–[1:13:31], [1:23:09].
+- Flame legge i prezzi: Menu Ciccio €18.90, menu pollo €15.90, menu veggie €14.90, i tre burger principali €13.90 [1:54:01].
+- Flame sostiene che Ciccio abbia frainteso il "non ci verrei apposta" di Giulia come "a prescindere" (pregiudizio) [2:00:30]–[2:04:45] (interpretazione di Flame).
+- Ciccio ripete la sua affermazione secondo cui il progetto di consegne "avrebbe generato 1 milione di euro in un anno" [2:13:19]; il regista paragona l'impostazione da "ricerca di mercato" all'"esperimento sociale di Dubèr" [2:14:21].
+- Nel finale integrale, Ciccio ripete che Giulia ha cancellato "un sacco" di commenti negativi, e si rammarica che lui e la sua socia non abbiano fatto gli screenshot [2:17:32]–[2:18:36] (affermazione). Flame osserva in diretta che ad alcuni commenti si risponde e poi vengono nascosti [2:41:52]–[2:45:03].
+- Ciccio dice che le punte di bacon bruciate risalivano ai giorni di apertura, che è andato personalmente in cucina a sistemare la cosa, e che i problemi "non ci sono più" [2:24:58].
+- La chat riferisce che Giulia è stata difesa nella live di Atrix, insieme a "Zano, che odia Ciccio" [2:26:01]–[2:27:03] (sentito dire).
+- Flame dice che Franchino ha aperto un'osteria (grafia della didascalia: "Senza pretese") e che ha visto molte persone criticarla, anche se lui non l'ha provata [2:06:53]. Vedi [[Venues/Franchino's trattoria\|Franchino's trattoria]].
+- Flame dice di avere un rapporto più stretto con Franchino che con gli altri coinvolti, ma che lo criticherebbe comunque [2:27:03].
+- Flame avverte che Ciccio sta ora trasformando Giulia in un meme come lui stesso è stato trasformato in meme per anni [2:39:48]–[2:40:50].
 
-## People & entities
-- [[People/Flame\|Flame]]: host ("Gianluca", Mister Flame); reacts, comments and moderates.
-- [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]]: the show/channel.
-- [[People/CiccioGamer89\|CiccioGamer89]]: subject of the reaction; also present as VIP in chat.
-- [[People/Giulia Crossbow\|Giulia Crossbow]]: target of Ciccio's reaction; Flame partly defends her reading.
-- [[People/Kodomo\|Kodomo]]: Chiara, Giulia's companion; spared by Ciccio.
-- [[People/Franchino Er Criminale\|Franchino Er Criminale]]: framed as Giulia's mentor/"school".
-- [[People/Joker\|Joker]]: Ciccio's brother; also confused guanciale with bacon in his own video.
-- [[People/Robugin\|Robugin]]: present in chat ("Rob").
-- [[Venues/Franchino's trattoria\|Franchino's trattoria]]: Franchino's osteria, mentioned by Flame.
-- [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]]: the restaurant.
+## Persone ed entità
+- [[People/Flame\|Flame]]: conduttore ("Gianluca", Mister Flame); reagisce, commenta e modera.
+- [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]]: il programma/canale.
+- [[People/CiccioGamer89\|CiccioGamer89]]: oggetto della reaction; presente anche come VIP in chat.
+- [[People/Giulia Crossbow\|Giulia Crossbow]]: bersaglio della reaction di Ciccio; Flame difende in parte la sua lettura.
+- [[People/Kodomo\|Kodomo]]: Chiara, accompagnatrice di Giulia; risparmiata da Ciccio.
+- [[People/Franchino Er Criminale\|Franchino Er Criminale]]: inquadrato come mentore/"scuola" di Giulia.
+- [[People/Joker\|Joker]]: fratello di Ciccio; anche lui ha confuso guanciale e bacon nel suo video.
+- [[People/Robugin\|Robugin]]: presente in chat ("Rob").
+- [[Venues/Franchino's trattoria\|Franchino's trattoria]]: l'osteria di Franchino, citata da Flame.
+- [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]]: il locale.
 - [[Topics/Food Gate\|Food Gate]]
-- Others (plain text): Rubino (friend of Flame, at the inauguration); Pumata and Ivan Grieco ("Assage" crew); Matteo HS and Cicalone (separate disputes); Atrix and Zano (streamers allegedly on Giulia's side); Surmacchio (caption spelling; another reviewer whose criticism Ciccio accepted).
+- Altri (testo semplice): Rubino (amico di Flame, presente all'inaugurazione); Pumata e Ivan Grieco (squadra "Assage"); Matteo HS e Cicalone (dispute separate); Atrix e Zano (streamer presunti schierati con Giulia); Surmacchio (grafia della didascalia; un altro recensore le cui critiche Ciccio ha accettato).
 
-## Notable quotes
+## Citazioni rilevanti
 - "Io sto con tutti e sto contro tutti." (Flame, [2:28:08])
-- "Ciccio l'ha male interpretata piena." (Flame, on "non ci verrei apposta", [2:02:40])
-- "Secondo me tu sta roba non la dovresti fare." (Ciccio, on Giulia's job, [2:38:45])
+- "Ciccio l'ha male interpretata piena." (Flame, su "non ci verrei apposta", [2:02:40])
+- "Secondo me tu sta roba non la dovresti fare." (Ciccio, sul lavoro di Giulia, [2:38:45])

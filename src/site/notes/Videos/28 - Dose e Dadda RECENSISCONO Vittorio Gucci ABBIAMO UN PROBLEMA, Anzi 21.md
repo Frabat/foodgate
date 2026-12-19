@@ -1,51 +1,51 @@
 ---
-{"dg-publish":true,"permalink":"/videos/28-dose-e-dadda-recensiscono-vittorio-gucci-abbiamo-un-problema-anzi-21/","title":"Dose e Dadda RECENSISCONO Vittorio Gucci ABBIAMO UN PROBLEMA, Anzi 21...","tags":["video","reaction","21-agency","space-patty","undisclosed-advertising"],"dg-note-properties":{"type":"video","index":28,"title":"Dose e Dadda RECENSISCONO Vittorio Gucci ABBIAMO UN PROBLEMA, Anzi 21...","uploader":"DBG Archives","url":"https://www.youtube.com/watch?v=gsV1H6PEqEY","duration":"1:05:37","tags":["video","reaction","21-agency","space-patty","undisclosed-advertising"]}}
+{"dg-publish":true,"permalink":"/videos/28-dose-e-dadda-recensiscono-vittorio-gucci-abbiamo-un-problema-anzi-21/","title":"Dose e Dadda RECENSISCONO Vittorio Gucci ABBIAMO UN PROBLEMA, Anzi 21...","tags":["video","reaction","21-agency","space-patty","undisclosed-advertising"],"noteIcon":"","dg-note-properties":{"type":"video","index":28,"title":"Dose e Dadda RECENSISCONO Vittorio Gucci ABBIAMO UN PROBLEMA, Anzi 21...","uploader":"DBG Archives","url":"https://www.youtube.com/watch?v=gsV1H6PEqEY","duration":"1:05:37","tags":["video","reaction","21-agency","space-patty","undisclosed-advertising"]}}
 ---
 
 # Dose e Dadda RECENSISCONO Vittorio Gucci ABBIAMO UN PROBLEMA, Anzi 21...
 
-- **Channel:** DBG Archives → [[People/DBG\|DBG]]
+- **Canale:** DBG Archives → [[People/DBG\|DBG]]
 - **URL:** https://www.youtube.com/watch?v=gsV1H6PEqEY
-- **Duration:** 1:05:37
-- **Playlist position:** 28 / 34
-- **Transcript:** [[Sources/Transcripts/28 Transcript - Dose e Dadda RECENSISCONO Vittorio Gucci ABBIAMO UN PROBLEMA, Anzi 21\|28 Transcript - Dose e Dadda RECENSISCONO Vittorio Gucci ABBIAMO UN PROBLEMA, Anzi 21]]
+- **Durata:** 1:05:37
+- **Posizione nella playlist:** 28 / 34
+- **Trascrizione:** [[Sources/Transcripts/28 Transcript - Dose e Dadda RECENSISCONO Vittorio Gucci ABBIAMO UN PROBLEMA, Anzi 21\|28 Transcript - Dose e Dadda RECENSISCONO Vittorio Gucci ABBIAMO UN PROBLEMA, Anzi 21]]
 
-## Summary
-A ~1h06m **live reaction** archived on DBG Archives. [[People/DBG\|DBG]] ("Lele") watches, blind, a ~29-minute YouTube video in which [[People/Riccardo Dose\|Riccardo Dose]] and [[People/Dadda\|Dadda]] (Daniel) review [[Venues/Il Panino Perfetto\|Il Panino Perfetto]], [[People/Vittorio Gucci\|Vittorio Gucci]]'s smash-burger shop in Viale Bligny, Milan, about 500–600 m from their own [[Venues/Space Patty\|Space Patty]]. DBG frames the review as a structural conflict of interest: he states that Dose owns 40% of [[Companies/21 Agency\|21 Agency]] (21 Marketing Agency), which manages Gucci, so the reviewers are effectively reviewing their own agency's client.
+## Sintesi
+Una **reaction in diretta** di circa 1h06m archiviata su DBG Archives. [[People/DBG\|DBG]] ("Lele") guarda, senza averlo visto prima, un video YouTube di circa 29 minuti in cui [[People/Riccardo Dose\|Riccardo Dose]] e [[People/Dadda\|Dadda]] (Daniel) recensiscono [[Venues/Il Panino Perfetto\|Il Panino Perfetto]], il locale di smash burger di [[People/Vittorio Gucci\|Vittorio Gucci]] in viale Bligny, a Milano, a circa 500–600 m dal loro [[Venues/Space Patty\|Space Patty]]. DBG inquadra la recensione come un conflitto di interessi strutturale: afferma che Dose possiede il 40% di [[Companies/21 Agency\|21 Agency]] (21 Marketing Agency), che gestisce Gucci, quindi i recensori stanno di fatto recensendo il cliente della propria agenzia.
 
-The video is uniformly positive. The pair praise the smash burgers ("USA", "USA Five" with three onions, "U Calabrese"), the "SPQR" carbonara-style burger, a pulled-pork burger, tenders, fries and focacce, with the only criticisms being fries needing more salt and no dessert on the menu. They rank pulled pork first and U Calabrese second, give an overall "8", and only at the very end say the lunch "c'è stato offerto" (was offered to them), while still listing prices (focacce €10.90–13.90, sides €3.80–4.90; DBG notes a €20 burger). DBG mocks the limited vocabulary ("incredibile", "scrocchietta") and compares the generous SPQR they received with a much poorer one food reviewer Bruce had received by delivery, suggesting camera-facing preferential treatment.
+Il video è uniformemente positivo. I due elogiano gli smash burger ("USA", "USA Five" con tre cipolle, "U Calabrese"), il burger "SPQR" in stile carbonara, un burger di pulled pork, tenders, patatine e focacce; le uniche critiche sono che le patatine avrebbero bisogno di più sale e che non c'è un dessert nel menu. Mettono al primo posto il pulled pork e al secondo U Calabrese, danno un "8" complessivo, e solo alla fine dicono che il pranzo "c'è stato offerto", pur elencando i prezzi (focacce €10,90–13,90, contorni €3,80–4,90; DBG nota un burger da €20). DBG prende in giro il vocabolario limitato ("incredibile", "scrocchietta") e confronta l'SPQR generoso che hanno ricevuto con uno molto più scarso ricevuto in consegna dal recensore Bruce, suggerendo un trattamento di favore davanti alla telecamera.
 
-DBG argues that a gifted meal should always carry a clear "gifted"/ADV disclosure, and that the agency-ownership relationship is not yet covered by disclosure rules but should be weighed by viewers. He closes by reading comments under Dose and Dadda's video that criticise the "boss reviewing his employee" setup and missing disclosure. He notes the video got ~136k views in a day.
+DBG sostiene che un pasto offerto debba sempre riportare una chiara indicazione "gifted"/ADV, e che il rapporto di proprietà dell'agenzia non sia ancora coperto dalle regole di trasparenza ma debba essere valutato dagli spettatori. Chiude leggendo i commenti sotto il video di Dose e Dadda che criticano la situazione del "capo che recensisce il suo dipendente" e l'assenza di indicazioni di trasparenza. Osserva che il video ha ottenuto circa 136k visualizzazioni in un giorno.
 
-## Key claims
-- DBG states that Dose owns 40% of 21 Marketing Agency ([[Companies/21 Agency\|21 Agency]]), which represents Vittorio Gucci, a link he says the review does not disclose [00:00]–[01:02].
-- DBG says Dose acquired the 40% stake only recently, and that earlier Dose had discussed the agency's talents with [[People/Nicolas Zappella\|Nicolas Zappella]] [03:06].
-- The video states Il Panino Perfetto opened its physical store in September 2025, in Viale Bligny, about 500–600 m from Space Patty; DBG adds that Gucci had previous venues that closed [04:09]–[05:13].
-- DBG says that, under current rules, owning the reviewed creator's agency does not by itself require an ADV hashtag, but a gifted meal does require a "gifted" disclosure [02:03], [1:01:34].
-- Dose and Dadda disclose verbally at the end that the lunch was offered ("c'è stato offerto il pranzo"), with no on-screen tag [59:29].
-- DBG points out a €20 smash burger on the menu [12:42].
-- DBG compares their SPQR burger with the one reviewer Bruce received by delivery and says they are "not comparable", implying better treatment for creators on camera; Bruce reported no guanciale in his [30:47]–[46:48].
-- DBG cites [[People/Ciccios\|Ciccios]] as having confirmed "una certa fantasia" in Gucci's ingredient lists, e.g. "guanciale di Gubbio" [33:02].
-- DBG says Dose and Dadda's video got about 136,000 views in a day [20:09].
-- Comments under the video, read by DBG, accuse a "boss reviewing his employee" setup and missing ADV/gifted labels; DBG says Senza Luci's Delly had mentioned comments being deleted [1:01:34]–[1:03:42].
-- DBG jokes that Gucci and [[People/Habibi\|Habibi]] are "i due cavalli di battaglia di 21 Agency", referring to a Gucci–Habibi collaboration sandwich [1:00:31].
+## Affermazioni principali
+- DBG afferma che Dose possiede il 40% di 21 Marketing Agency ([[Companies/21 Agency\|21 Agency]]), che rappresenta Vittorio Gucci, un legame che secondo lui la recensione non dichiara [00:00]–[01:02].
+- DBG dice che Dose ha acquisito la quota del 40% solo di recente, e che in precedenza Dose aveva parlato dei talent dell'agenzia con [[People/Nicolas Zappella\|Nicolas Zappella]] [03:06].
+- Il video afferma che Il Panino Perfetto ha aperto il suo negozio fisico a settembre 2025, in viale Bligny, a circa 500–600 m da Space Patty; DBG aggiunge che Gucci aveva avuto locali precedenti che hanno chiuso [04:09]–[05:13].
+- DBG dice che, secondo le regole attuali, possedere l'agenzia del creator recensito non richiede di per sé un hashtag ADV, ma un pasto offerto richiede un'indicazione "gifted" [02:03], [1:01:34].
+- Dose e Dadda dichiarano a voce alla fine che il pranzo è stato offerto ("c'è stato offerto il pranzo"), senza alcun tag a schermo [59:29].
+- DBG fa notare uno smash burger da €20 nel menu [12:42].
+- DBG confronta il loro burger SPQR con quello ricevuto in consegna dal recensore Bruce e dice che sono "non paragonabili", lasciando intendere un trattamento migliore per i creator davanti alla telecamera; Bruce ha riferito che nel suo non c'era guanciale [30:47]–[46:48].
+- DBG cita [[People/Ciccios\|Ciccios]] come colui che ha confermato "una certa fantasia" nelle liste degli ingredienti di Gucci, ad es. "guanciale di Gubbio" [33:02].
+- DBG dice che il video di Dose e Dadda ha ottenuto circa 136.000 visualizzazioni in un giorno [20:09].
+- I commenti sotto il video, letti da DBG, accusano una situazione di "capo che recensisce il suo dipendente" e l'assenza di etichette ADV/gifted; DBG dice che Delly di Senza Luci aveva menzionato la cancellazione di commenti [1:01:34]–[1:03:42].
+- DBG scherza dicendo che Gucci e [[People/Habibi\|Habibi]] sono "i due cavalli di battaglia di 21 Agency", riferendosi a un panino in collaborazione Gucci–Habibi [1:00:31].
 
-## People & entities
-- [[People/DBG\|DBG]] – reacting streamer.
-- [[People/Riccardo Dose\|Riccardo Dose]] – co-reviewer; said to own 40% of 21 Agency.
-- [[People/Dadda\|Dadda]] – co-reviewer (Daniel); Space Patty co-owner.
-- [[People/Vittorio Gucci\|Vittorio Gucci]] – owner of the reviewed shop; 21 Agency talent.
-- [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] – Gucci's smash-burger shop, Viale Bligny, Milan.
-- [[Venues/Space Patty\|Space Patty]] – Dose & Dadda's burger venue nearby.
-- [[Companies/21 Agency\|21 Agency]] – agency linking reviewers and reviewed.
-- [[People/Nicolas Zappella\|Nicolas Zappella]] – mentioned as having discussed 21 Agency's talents with Dose.
-- [[People/Ciccios\|Ciccios]] – cited on Gucci's ingredient claims.
-- [[People/Habibi\|Habibi]] – mentioned for a collaboration sandwich with Gucci.
-- [[People/Il Mori\|Il Mori]] – Guido Mori, joked about as a critic DBG fears.
-- [[People/Franchino Er Criminale\|Franchino]] – referenced (parchetto/griglie jokes).
-- Plain mentions: Bruce (food reviewer, earlier SPQR review), Giovanni Fois, U Calabrisi (TikToker the burger is named after), Chef Rubio.
+## Persone ed entità
+- [[People/DBG\|DBG]] – streamer che commenta.
+- [[People/Riccardo Dose\|Riccardo Dose]] – co-recensore; detto proprietario del 40% di 21 Agency.
+- [[People/Dadda\|Dadda]] – co-recensore (Daniel); co-proprietario di Space Patty.
+- [[People/Vittorio Gucci\|Vittorio Gucci]] – proprietario del locale recensito; talent di 21 Agency.
+- [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] – locale di smash burger di Gucci, viale Bligny, Milano.
+- [[Venues/Space Patty\|Space Patty]] – locale di burger di Dose e Dadda nelle vicinanze.
+- [[Companies/21 Agency\|21 Agency]] – agenzia che collega recensori e recensito.
+- [[People/Nicolas Zappella\|Nicolas Zappella]] – citato per aver parlato dei talent di 21 Agency con Dose.
+- [[People/Ciccios\|Ciccios]] – citato sulle dichiarazioni di Gucci riguardo agli ingredienti.
+- [[People/Habibi\|Habibi]] – citato per un panino in collaborazione con Gucci.
+- [[People/Il Mori\|Il Mori]] – Guido Mori, scherzosamente indicato come critico che DBG teme.
+- [[People/Franchino Er Criminale\|Franchino]] – menzionato (battute su parchetto/griglie).
+- Semplici menzioni: Bruce (recensore gastronomico, precedente recensione dell'SPQR), Giovanni Fois, U Calabrisi (TikToker da cui prende il nome il burger), Chef Rubio.
 
-## Notable quotes
-- "Il capo che va a provare del suo dipendente" — viewer comment read by DBG [1:01:34]
-- "C'è stato offerto il pranzo" — Dose & Dadda [59:29]
+## Citazioni rilevanti
+- "Il capo che va a provare del suo dipendente" — commento di uno spettatore letto da DBG [1:01:34]
+- "C'è stato offerto il pranzo" — Dose e Dadda [59:29]
 - "Gifted andava messo a prescindere" — DBG [1:01:34]

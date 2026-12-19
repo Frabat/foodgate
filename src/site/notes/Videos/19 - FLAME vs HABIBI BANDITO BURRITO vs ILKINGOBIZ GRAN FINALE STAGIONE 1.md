@@ -1,63 +1,63 @@
 ---
-{"dg-publish":true,"permalink":"/videos/19-flame-vs-habibi-bandito-burrito-vs-ilkingobiz-gran-finale-stagione-1/","title":"🔥 FLAME vs HABIBI 👿BANDITO BURRITO vs ILKINGOBIZ 📍GRAN FINALE STAGIONE 1","tags":["video","live","habibi","legal","21-agency"],"dg-note-properties":{"type":"video","index":19,"title":"🔥 FLAME vs HABIBI 👿BANDITO BURRITO vs ILKINGOBIZ 📍GRAN FINALE STAGIONE 1","uploader":"Senza Luci","url":"https://www.youtube.com/watch?v=gs3FTVrl4mY","duration":"1:28:06","tags":["video","live","habibi","legal","21-agency"]}}
+{"dg-publish":true,"permalink":"/videos/19-flame-vs-habibi-bandito-burrito-vs-ilkingobiz-gran-finale-stagione-1/","title":"🔥 FLAME vs HABIBI 👿BANDITO BURRITO vs ILKINGOBIZ 📍GRAN FINALE STAGIONE 1","tags":["video","live","habibi","legal","21-agency"],"noteIcon":"","dg-note-properties":{"type":"video","index":19,"title":"🔥 FLAME vs HABIBI 👿BANDITO BURRITO vs ILKINGOBIZ 📍GRAN FINALE STAGIONE 1","uploader":"Senza Luci","url":"https://www.youtube.com/watch?v=gs3FTVrl4mY","duration":"1:28:06","tags":["video","live","habibi","legal","21-agency"]}}
 ---
 
 # 🔥 FLAME vs HABIBI 👿BANDITO BURRITO vs ILKINGOBIZ 📍GRAN FINALE STAGIONE 1
 
-- **Channel:** [[People/Senza Luci\|Senza Luci]]
+- **Canale:** [[People/Senza Luci\|Senza Luci]]
 - **URL:** https://www.youtube.com/watch?v=gs3FTVrl4mY
-- **Duration:** 1:28:06
-- **Playlist position:** 19 / 34
-- **Transcript:** [[Sources/Transcripts/19 Transcript - FLAME vs HABIBI BANDITO BURRITO vs ILKINGOBIZ GRAN FINALE STAGIONE 1\|19 Transcript - FLAME vs HABIBI BANDITO BURRITO vs ILKINGOBIZ GRAN FINALE STAGIONE 1]]
+- **Durata:** 1:28:06
+- **Posizione nella playlist:** 19 / 34
+- **Trascrizione:** [[Sources/Transcripts/19 Transcript - FLAME vs HABIBI BANDITO BURRITO vs ILKINGOBIZ GRAN FINALE STAGIONE 1\|19 Transcript - FLAME vs HABIBI BANDITO BURRITO vs ILKINGOBIZ GRAN FINALE STAGIONE 1]]
 
-## Summary
-Live episode of [[People/Senza Luci\|Senza Luci]] (Twitch/YouTube), billed as the "grand finale" of season 1 of their food-gate coverage, a few weeks after the 21 Agency episode (video 18). Guests are [[People/Flame\|Flame]] (Gianluca), [[People/Charlotte Matteini\|Charlotte Matteini]] and, partway through, [[People/Dorel\|Dorel]] of [[Venues/Bandito Burrito\|Bandito Burrito]], who calls in from his pub in Reggio Emilia. Flame first shows footage from a June/July threat message from [[People/Habibi\|Habibi]]. He then shows his own incognito visit to a Habibi event in a Rome shopping centre, where Habibi's side says Flame "prende solo schiaffi" if he comes in. In the same clip Habibi denies being run by [[Companies/21 Agency\|21 Agency]], claims he gives the orders himself, and says he has [[People/NAS\|NAS]]. Flame points out that Habibi appeared in reels on 21 Agency's own Instagram.
+## Sintesi
+Puntata live di [[People/Senza Luci\|Senza Luci]] (Twitch/YouTube), presentata come il "gran finale" della prima stagione della loro copertura del food-gate, a poche settimane dalla puntata su 21 Agency (video 18). Gli ospiti sono [[People/Flame\|Flame]] (Gianluca), [[People/Charlotte Matteini\|Charlotte Matteini]] e, a metà puntata, [[People/Dorel\|Dorel]] di [[Venues/Bandito Burrito\|Bandito Burrito]], che si collega dal suo pub a Reggio Emilia. Flame mostra prima le immagini di un messaggio di minaccia di [[People/Habibi\|Habibi]] di giugno/luglio. Poi mostra la propria visita in incognito a un evento di Habibi in un centro commerciale di Roma, dove la parte di Habibi dice che Flame "prende solo schiaffi" se entra. Nella stessa clip Habibi nega di essere gestito da [[Companies/21 Agency\|21 Agency]], afferma di dare lui stesso gli ordini e dice di avere i [[People/NAS\|NAS]]. Flame fa notare che Habibi compariva nei reel sull'Instagram della stessa 21 Agency.
 
-The second segment covers a fresh gate. Dorel's viral video accuses [[People/Marco Gentile\|Marco Gentile]] ("King of…", [[Venues/IlKingOBiz restaurants\|IlKingOBiz restaurants]]) of unpaid wages, bounced cheques, unpaid suppliers and rent, and unfiled accounts. Dorel joins live. He insists that his earlier dissing with Habibi over a smash burger was not staged, that his videos are made by a local freelancer rather than 21 Agency, and he recounts working for Gentile in Genoa, Lido di Camaiore and Viareggio, around 2022–23, without being fully paid. Flame reads a statement from Gentile, who claims Dorel was manipulated by "a system", that the video was edited by "the famous agency", and that Dorel exposed himself to criminal liability. A clip of Gentile's reply video is also played.
+Il secondo segmento riguarda un nuovo "gate". Il video virale di Dorel accusa [[People/Marco Gentile\|Marco Gentile]] ("King of…", [[Venues/IlKingOBiz restaurants\|IlKingOBiz restaurants]]) di stipendi non pagati, assegni scoperti, fornitori e affitti non pagati e bilanci non depositati. Dorel si collega in diretta. Insiste sul fatto che il suo precedente dissing con Habibi su uno smash burger non era costruito, che i suoi video sono realizzati da un freelance locale e non da 21 Agency, e racconta di aver lavorato per Gentile a Genova, Lido di Camaiore e Viareggio, intorno al 2022-23, senza essere pagato per intero. Flame legge una dichiarazione di Gentile, che afferma che Dorel sarebbe stato manipolato da "un sistema", che il video sarebbe stato montato da "la famosa agenzia" e che Dorel si sarebbe esposto a responsabilità penali. Viene riprodotta anche una clip del video di risposta di Gentile.
 
-Matteini, Flame and the hosts then debate public exposure versus legal channels. Matteini's view is that "form is substance": public denunciation is legitimate journalism but must stay within defamation law. Pantano argues that public shaming is the only fast tool given Italian bureaucracy, then later argues the opposite. Flame warns about a heavily sponsored coupon extension ("Rabatta"). The hosts wrap up the 21 Agency season: per Matteini's newsletter, Dose and Zappella replied and "admitted almost everything", while poorly justifying the claimed absence of a link between 21 Agency's influencers and [[Venues/Space Patty\|Space Patty]]. Cliffhangers for season 2 include an alleged Italy Food Porn–[[Venues/Kebhouze\|Kebhouze]] connection, a bakery's (Forno Ceralli) "diss" of [[People/Giulia Crossbow\|Giulia Crossbow]] that Flame says was reposted by [[People/Riccardo Dose\|Riccardo Dose]] and [[People/CiccioGamer89\|CiccioGamer89]], a small "N agency", and [[People/Ciccios\|Ciccios]]' visit to CiccioGamer89.
+Matteini, Flame e i conduttori discutono poi di esposizione pubblica contro vie legali. Secondo Matteini "la forma è sostanza": la denuncia pubblica è giornalismo legittimo ma deve restare entro i limiti della diffamazione. Pantano sostiene che la gogna pubblica sia l'unico strumento rapido data la burocrazia italiana, poi sostiene il contrario. Flame mette in guardia da un'estensione per coupon molto sponsorizzata ("Rabatta"). I conduttori chiudono la stagione su 21 Agency: secondo la newsletter di Matteini, Dose e Zappella hanno risposto e "hanno ammesso quasi tutto", giustificando però poco convincentemente l'affermata assenza di un legame tra gli influencer di 21 Agency e [[Venues/Space Patty\|Space Patty]]. I cliffhanger per la seconda stagione comprendono un presunto collegamento tra Italy Food Porn e [[Venues/Kebhouze\|Kebhouze]], un "diss" di un forno (Forno Ceralli) a [[People/Giulia Crossbow\|Giulia Crossbow]] che secondo Flame sarebbe stato ripostato da [[People/Riccardo Dose\|Riccardo Dose]] e [[People/CiccioGamer89\|CiccioGamer89]], una piccola "N agency" e la visita di [[People/Ciccios\|Ciccios]] a CiccioGamer89.
 
-## Key claims
-- [[People/Flame\|Flame]] says that after his story about "the crunch" (tagging Habibi and [[People/Franchino Er Criminale\|Franchino Er Criminale]]), Habibi sent him a threatening message ("ti sgonfio") around June/July and then blocked him `[03:10]`–`[06:18]`.
-- In Flame's clip from Habibi's event in Rome, Habibi's side threatens that Flame would "only get slaps" if he entered. Flame says the event was launching Habibi's second "box" collaboration `[05:14]`, `[07:23]`.
-- In the same clip, Habibi denies that 21 Agency exists for him and calls the claims "diffamazione". He says he saw [[People/Riccardo Dose\|Riccardo Dose]] only once, claims "sono io che comando", and says he has [[People/NAS\|NAS]]. The hosts note this contradicts his earlier claim on their live of having a Dubai agency `[11:33]`–`[14:46]`.
-- Flame claims Habibi made reels (e.g., boxing shirtless) that are hosted only on 21 Agency's Instagram, and that stories there showed him with other creators `[12:37]`–`[13:42]`.
-- In his video, [[People/Dorel\|Dorel]] accuses [[People/Marco Gentile\|Marco Gentile]] of owing him ~€5,000 and owing other staff, issuing bounced cheques, not paying suppliers or rent, driving a leased Jaguar, not filing accounts since 2021, and having €450k in debts at the time. These are accusations, not verified `[14:46]`–`[16:51]`.
-- Hosts say Gentile had contacted Senza Luci (and Flame) to show his video about Habibi's company structure, which they describe as a cooperative `[16:51]`.
-- Dorel claims his dissing with Habibi over the smash burger was genuine, not staged. He says they later met and made peace, including at Kebhouze in Milan. He also says he had about 8–9k followers at the time, disputing Habibi's claim that he gained 20k `[23:16]`–`[28:34]`.
-- Dorel says all his videos are made by a local freelance videomaker in Reggio Emilia and that he has no ties to the Milan agency `[24:20]`, `[33:50]`.
-- Gentile's statement, read by Flame, claims Dorel "si è fatto influenzare da un sistema" and is in a position that is "penalmente perseguibile". It also claims the video was likely edited by "the famous agency" and promises a formal reply `[32:45]`.
-- Dorel's account: he met Gentile in 2017 and later left a permanent job to work for him in Genoa, then at venues in Lido di Camaiore and Viareggio. He says he was owed about €7,000, received about €2,000, and had cheques bounce, over roughly 2022–2023. He took no legal action; other ex-staff went to unions `[36:59]`–`[47:41]`.
-- Dorel claims Gentile recently asked him for social-media visibility and then threatened him with a diss, which prompted his video `[35:59]`, `[40:10]`, `[47:41]`.
-- In his reply video, Gentile claims he has bank transfers proving the payments, that Dorel used partial data, and that there is a "criminal sphere" for Dorel and whoever supplied the documents `[52:56]`–`[53:58]`.
-- [[People/Charlotte Matteini\|Charlotte Matteini]] says she would need documentation before judging. She argues that public exposure must respect defamation rules, and that she always seeks a right of reply, as she did with Dose and Zappella `[41:15]`–`[42:19]`, `[55:01]`–`[58:12]`.
-- Flame warns that "Rabatta", a coupon-code browser extension heavily sponsored by creators, resembles an earlier scam built on the same model (his claim) `[1:09:52]`.
-- Hosts say Matteini's newsletter and YouTube video include the registry documents and replies from Dose and [[People/Nicolas Zappella\|Nicolas Zappella]]. According to the hosts, the pair "admit almost everything" but poorly justify the claimed lack of connection between 21 Marketing influencers and Space Patty `[1:12:02]`–`[1:14:09]`.
-- Flame hints at a 21-Agency-like link between Italy Food Porn and a new Space Patty-type opening in Catania. The hosts tease a connection between Italy Food Porn and [[Venues/Kebhouze\|Kebhouze]] for season 2 `[1:15:14]`–`[1:17:26]`.
-- Flame claims a bakery (Forno Ceralli) posted a "diss" of [[People/Giulia Crossbow\|Giulia Crossbow]]'s mostly positive review, and that it was reposted by Riccardo Dose and [[People/CiccioGamer89\|CiccioGamer89]]. The repost could not be found live. Flame says the bakery is followed by a small "N agency" `[1:18:32]`–`[1:23:55]`.
-- Flame says he was "the only one sued (denunciato) by Ciccio" `[1:26:02]`.
-- Hosts credit [[People/DBG\|DBG]] and [[People/Arkanight\|Arkanight]] for contributions, and mention [[People/Ciccios\|Ciccios]] visiting CiccioGamer89, to be shown in a later episode `[1:16:18]`, `[1:26:02]`.
+## Affermazioni principali
+- [[People/Flame\|Flame]] dice che, dopo la sua storia su "il crunch" (taggando Habibi e [[People/Franchino Er Criminale\|Franchino Er Criminale]]), Habibi gli ha mandato un messaggio minaccioso ("ti sgonfio") intorno a giugno/luglio e poi lo ha bloccato `[03:10]`–`[06:18]`.
+- Nella clip di Flame dall'evento di Habibi a Roma, la parte di Habibi minaccia che Flame "prende solo schiaffi" se entra. Flame dice che l'evento serviva a lanciare la seconda collaborazione "box" di Habibi `[05:14]`, `[07:23]`.
+- Nella stessa clip, Habibi nega che 21 Agency esista per lui e definisce le affermazioni "diffamazione". Dice di aver visto [[People/Riccardo Dose\|Riccardo Dose]] una sola volta, afferma "sono io che comando" e dice di avere i [[People/NAS\|NAS]]. I conduttori notano che questo contraddice la sua precedente affermazione, fatta nella loro live, di avere un'agenzia a Dubai `[11:33]`–`[14:46]`.
+- Flame afferma che Habibi ha realizzato reel (ad esempio mentre fa boxe a torso nudo) ospitati solo sull'Instagram di 21 Agency, e che le storie di quel profilo lo mostravano con altri creator `[12:37]`–`[13:42]`.
+- Nel suo video, [[People/Dorel\|Dorel]] accusa [[People/Marco Gentile\|Marco Gentile]] di dovergli circa 5.000 euro e di dovere soldi ad altro personale, di emettere assegni scoperti, di non pagare fornitori e affitti, di guidare una Jaguar in leasing, di non depositare i bilanci dal 2021 e di avere all'epoca 450 mila euro di debiti. Si tratta di accuse, non verificate `[14:46]`–`[16:51]`.
+- I conduttori dicono che Gentile aveva contattato Senza Luci (e Flame) per mostrare il suo video sulla struttura societaria di Habibi, che descrivono come una cooperativa `[16:51]`.
+- Dorel afferma che il suo dissing con Habibi sullo smash burger era autentico, non costruito. Dice che in seguito si sono incontrati e hanno fatto pace, anche al Kebhouze di Milano. Dice anche di avere allora circa 8-9 mila follower, contestando l'affermazione di Habibi secondo cui ne avrebbe guadagnati 20 mila `[23:16]`–`[28:34]`.
+- Dorel dice che tutti i suoi video sono realizzati da un videomaker freelance locale di Reggio Emilia e che non ha legami con l'agenzia di Milano `[24:20]`, `[33:50]`.
+- La dichiarazione di Gentile, letta da Flame, afferma che Dorel "si è fatto influenzare da un sistema" ed è in una posizione "penalmente perseguibile". Sostiene inoltre che il video sarebbe stato probabilmente montato da "la famosa agenzia" e promette una risposta formale `[32:45]`.
+- Racconto di Dorel: ha conosciuto Gentile nel 2017 e in seguito ha lasciato un lavoro a tempo indeterminato per lavorare per lui a Genova, poi in locali a Lido di Camaiore e Viareggio. Dice che gli erano dovuti circa 7.000 euro, ne ha ricevuti circa 2.000 e ha avuto assegni scoperti, nel periodo 2022-2023 circa. Non ha intrapreso azioni legali; altri ex dipendenti si sono rivolti ai sindacati `[36:59]`–`[47:41]`.
+- Dorel afferma che Gentile gli ha chiesto di recente visibilità sui social e poi lo ha minacciato con un diss, il che ha dato origine al suo video `[35:59]`, `[40:10]`, `[47:41]`.
+- Nel suo video di risposta, Gentile afferma di avere bonifici che provano i pagamenti, che Dorel ha usato dati parziali e che esiste una "sfera penale" per Dorel e per chi ha fornito i documenti `[52:56]`–`[53:58]`.
+- [[People/Charlotte Matteini\|Charlotte Matteini]] dice che avrebbe bisogno di documentazione prima di giudicare. Sostiene che l'esposizione pubblica debba rispettare le regole sulla diffamazione e che lei cerca sempre un diritto di replica, come ha fatto con Dose e Zappella `[41:15]`–`[42:19]`, `[55:01]`–`[58:12]`.
+- Flame avverte che "Rabatta", un'estensione del browser per codici sconto molto sponsorizzata dai creator, assomiglia a una precedente truffa costruita sullo stesso modello (sua affermazione) `[1:09:52]`.
+- I conduttori dicono che la newsletter e il video YouTube di Matteini includono i documenti del registro e le risposte di Dose e [[People/Nicolas Zappella\|Nicolas Zappella]]. Secondo i conduttori, i due "ammettono quasi tutto" ma giustificano poco convincentemente l'affermata mancanza di collegamento tra gli influencer di 21 Marketing e Space Patty `[1:12:02]`–`[1:14:09]`.
+- Flame accenna a un collegamento simile a 21 Agency tra Italy Food Porn e una nuova apertura di tipo Space Patty a Catania. I conduttori anticipano per la seconda stagione un collegamento tra Italy Food Porn e [[Venues/Kebhouze\|Kebhouze]] `[1:15:14]`–`[1:17:26]`.
+- Flame afferma che un forno (Forno Ceralli) ha pubblicato un "diss" della recensione per lo più positiva di [[People/Giulia Crossbow\|Giulia Crossbow]], e che è stato ripostato da Riccardo Dose e [[People/CiccioGamer89\|CiccioGamer89]]. Il repost non è stato trovato in diretta. Flame dice che il forno è seguito da una piccola "N agency" `[1:18:32]`–`[1:23:55]`.
+- Flame dice di essere stato "l'unico denunciato da Ciccio" `[1:26:02]`.
+- I conduttori riconoscono i contributi di [[People/DBG\|DBG]] e [[People/Arkanight\|Arkanight]] e menzionano la visita di [[People/Ciccios\|Ciccios]] a CiccioGamer89, che sarà mostrata in una puntata successiva `[1:16:18]`, `[1:26:02]`.
 
-## People & entities
-- [[People/Senza Luci\|Senza Luci]]: host channel; season 1 finale live.
-- [[People/Flame\|Flame]]: guest creator; visited Habibi's event incognito; reads Gentile's statement.
-- [[People/Habibi\|Habibi]]: shown in clips threatening Flame and denying 21 Agency ties.
-- [[Topics/Habibi controversy\|Habibi controversy]]: topic.
-- [[People/Dorel\|Dorel]]: [[Venues/Bandito Burrito\|Bandito Burrito]] owner; accuses Marco Gentile; denies a staged diss with Habibi.
-- [[People/Marco Gentile\|Marco Gentile]]: "King of…" restaurateur ([[Venues/IlKingOBiz restaurants\|IlKingOBiz restaurants]]); accused of unpaid wages; denies it.
-- [[People/Charlotte Matteini\|Charlotte Matteini]]: journalist; on the form of public denunciation; her 21 Agency report closes the season.
-- [[Companies/21 Agency\|21 Agency]]: denied by Habibi; blamed by Gentile for Dorel's video.
-- [[People/Nicolas Zappella\|Nicolas Zappella]] / [[People/Riccardo Dose\|Riccardo Dose]]: replied to Matteini's report; Dose allegedly reposted the Forno Ceralli diss.
-- [[Venues/Space Patty\|Space Patty]]: focus of the 21 Agency link discussion.
-- [[People/NAS\|NAS]]: named by Habibi as his collaborator.
-- [[Venues/Kebhouze\|Kebhouze]]: place where Dorel met Habibi; teased link to Italy Food Porn.
-- [[People/Giulia Crossbow\|Giulia Crossbow]]: target of the bakery "diss".
-- [[People/CiccioGamer89\|CiccioGamer89]]: alleged repost of the diss; reportedly sued Flame.
-- [[People/Ciccios\|Ciccios]]: visited CiccioGamer89 (teased).
-- [[People/DBG\|DBG]] / [[People/Arkanight\|Arkanight]]: credited as contributors to season 1.
-- [[People/Il Masseo\|Il Masseo]]: referenced via a quoted catchphrase `[06:18]`.
+## Persone ed entità
+- [[People/Senza Luci\|Senza Luci]]: canale ospitante; live finale della stagione 1.
+- [[People/Flame\|Flame]]: creator ospite; ha visitato in incognito l'evento di Habibi; legge la dichiarazione di Gentile.
+- [[People/Habibi\|Habibi]]: mostrato in clip mentre minaccia Flame e nega legami con 21 Agency.
+- [[Topics/Habibi controversy\|Habibi controversy]]: tema.
+- [[People/Dorel\|Dorel]]: titolare di [[Venues/Bandito Burrito\|Bandito Burrito]]; accusa Marco Gentile; nega che il diss con Habibi fosse costruito.
+- [[People/Marco Gentile\|Marco Gentile]]: ristoratore "King of…" ([[Venues/IlKingOBiz restaurants\|IlKingOBiz restaurants]]); accusato di stipendi non pagati; lo nega.
+- [[People/Charlotte Matteini\|Charlotte Matteini]]: giornalista; sulla forma della denuncia pubblica; il suo servizio su 21 Agency chiude la stagione.
+- [[Companies/21 Agency\|21 Agency]]: negata da Habibi; ritenuta da Gentile responsabile del video di Dorel.
+- [[People/Nicolas Zappella\|Nicolas Zappella]] / [[People/Riccardo Dose\|Riccardo Dose]]: hanno risposto al servizio di Matteini; presunto repost di Dose del diss di Forno Ceralli.
+- [[Venues/Space Patty\|Space Patty]]: al centro della discussione sul legame con 21 Agency.
+- [[People/NAS\|NAS]]: indicati da Habibi come suo collaboratore.
+- [[Venues/Kebhouze\|Kebhouze]]: luogo in cui Dorel ha incontrato Habibi; collegamento con Italy Food Porn anticipato.
+- [[People/Giulia Crossbow\|Giulia Crossbow]]: bersaglio del "diss" del forno.
+- [[People/CiccioGamer89\|CiccioGamer89]]: presunto repost del diss; avrebbe denunciato Flame.
+- [[People/Ciccios\|Ciccios]]: ha visitato CiccioGamer89 (anticipato).
+- [[People/DBG\|DBG]] / [[People/Arkanight\|Arkanight]]: riconosciuti come collaboratori della stagione 1.
+- [[People/Il Masseo\|Il Masseo]]: richiamato tramite un tormentone citato `[06:18]`.
 
-## Notable quotes
-- "Se prova a entrare prende solo schiaffi." (Habibi's side, in Flame's clip) `[05:14]`
-- "Sono io che comando." (Habibi, in Flame's clip) `[11:33]`
+## Citazioni rilevanti
+- "Se prova a entrare prende solo schiaffi." (la parte di Habibi, nella clip di Flame) `[05:14]`
+- "Sono io che comando." (Habibi, nella clip di Flame) `[11:33]`
 - "la forma è sostanza tante volte" (Charlotte Matteini) `[55:01]`

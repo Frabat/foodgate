@@ -1,52 +1,52 @@
 ---
-{"dg-publish":true,"permalink":"/videos/33-andiamo-da-habibi-per-un-confronto-faccia-a-faccia-la-confessione/","title":"👊🏻 ANDIAMO da HABIBI per un CONFRONTO FACCIA a FACCIA! | la confessione","tags":["video","podcast","habibi","senza-luci","21-agency"],"dg-note-properties":{"type":"video","index":33,"title":"👊🏻 ANDIAMO da HABIBI per un CONFRONTO FACCIA a FACCIA! | la confessione","uploader":"Senza Luci","url":"https://www.youtube.com/watch?v=CQezIKb60fI","duration":"1:08:51","tags":["video","podcast","habibi","senza-luci","21-agency"]}}
+{"dg-publish":true,"permalink":"/videos/33-andiamo-da-habibi-per-un-confronto-faccia-a-faccia-la-confessione/","title":"👊🏻 ANDIAMO da HABIBI per un CONFRONTO FACCIA a FACCIA! | la confessione","tags":["video","podcast","habibi","senza-luci","21-agency"],"noteIcon":"","dg-note-properties":{"type":"video","index":33,"title":"👊🏻 ANDIAMO da HABIBI per un CONFRONTO FACCIA a FACCIA! | la confessione","uploader":"Senza Luci","url":"https://www.youtube.com/watch?v=CQezIKb60fI","duration":"1:08:51","tags":["video","podcast","habibi","senza-luci","21-agency"]}}
 ---
 
 # 👊🏻 ANDIAMO da HABIBI per un CONFRONTO FACCIA a FACCIA! | la confessione
 
-- **Channel:** [[People/Senza Luci\|Senza Luci]]
+- **Canale:** [[People/Senza Luci\|Senza Luci]]
 - **URL:** https://www.youtube.com/watch?v=CQezIKb60fI
-- **Duration:** 1:08:51
-- **Playlist position:** 33 / 34
-- **Transcript:** [[Sources/Transcripts/33 Transcript - ANDIAMO da HABIBI per un CONFRONTO FACCIA a FACCIA! la confessione\|33 Transcript - ANDIAMO da HABIBI per un CONFRONTO FACCIA a FACCIA! la confessione]]
+- **Durata:** 1:08:51
+- **Posizione nella playlist:** 33 / 34
+- **Trascrizione:** [[Sources/Transcripts/33 Transcript - ANDIAMO da HABIBI per un CONFRONTO FACCIA a FACCIA! la confessione\|33 Transcript - ANDIAMO da HABIBI per un CONFRONTO FACCIA a FACCIA! la confessione]]
 
-## Summary
-A ~69-minute **podcast episode** of [[People/Senza Luci\|Senza Luci]] (Canella, Pantano "il comandante", Delli Mello, Spadone, Vic Lay), framed as the start of a "Food War". After their blind tasting (video 32) panned [[People/Habibi\|Habibi]]'s shawarma piadina, Habibi posted a story mentioning [[People/NAS\|NAS]]: without naming them, he said "four guys" had tasted a sandwich that seemed eaten hours later and invited them to his restaurant. Canella went to the [[Venues/Habibi restaurant\|Habibi restaurant]] in San Donato that same evening, ate there and filmed a conversation with Habibi. The panel analyses that footage.
+## Sintesi
+Un **episodio podcast** di circa 69 minuti di [[People/Senza Luci\|Senza Luci]] (Canella, Pantano "il comandante", Delli Mello, Spadone, Vic Lay), inquadrato come l'inizio di una "Food War". Dopo che la loro degustazione alla cieca (video 32) ha stroncato la piadina shawarma di [[People/Habibi\|Habibi]], Habibi ha pubblicato una storia che menziona [[People/NAS\|NAS]]: senza nominarli, ha detto che "quattro ragazzi" avevano assaggiato un panino che sembrava mangiato ore dopo e li ha invitati nel suo ristorante. Canella è andato la sera stessa all'[[Venues/Habibi restaurant\|Habibi restaurant]] di San Donato, ha mangiato lì e ha filmato una conversazione con Habibi. Il panel analizza quel filmato.
 
-Habibi greets Canella by joking that he wanted to slap him, and defends himself: he never makes negative reviews of colleagues (then attacks the pizza at the Da Vittorio bistro), claims to have worked in "28 Michelin stars", says his restaurant is always full, and argues that delivery piadina must be eaten within about 30 minutes or assembled at home. Canella says the piadina he ate in-store was excellent but visibly different from the delivered one. He floats the unproven theory that delivery orders get a different, lower-grade lamb. Pantano and others counter that a product sold in branded delivery boxes at the same price should travel well, and they cite recent negative TripAdvisor reviews.
+Habibi saluta Canella scherzando sul fatto che voleva dargli uno schiaffo, e si difende: dice di non fare mai recensioni negative sui colleghi (poi attacca la pizza del bistrot Da Vittorio), sostiene di aver lavorato in "28 stelle Michelin", dice che il suo ristorante è sempre pieno e argomenta che la piadina in delivery va mangiata entro circa 30 minuti o assemblata a casa. Canella dice che la piadina mangiata nel locale era ottima ma visibilmente diversa da quella consegnata. Avanza la teoria non provata che gli ordini in delivery ricevano un agnello diverso, di qualità inferiore. Pantano e altri ribattono che un prodotto venduto in box delivery col marchio allo stesso prezzo dovrebbe reggere il trasporto, e citano recenti recensioni negative su TripAdvisor.
 
-The last part covers Habibi's new video against [[People/Franchino Er Criminale\|Franchino]]: Franchino had praised a Milan Arab restaurant (Darna) whose owner says he sources all his products from Habibi, and Habibi framed this as Franchino "annihilated". Most of the panel, especially Pantano, defend Franchino, recalling that the feud began with Franchino flagging a "fake crunch" and Habibi replying with insults. Canella argues Habibi "wins" this round, and accuses Delli of being in Franchino's camp, which Delli denies. They also say [[People/Vittorio Gucci\|Vittorio Gucci]] phoned them claiming they had swapped his sandwich in the tasting. Pantano hints at a "very serious" revelation about Habibi but the group decides not to air it.
+L'ultima parte riguarda il nuovo video di Habibi contro [[People/Franchino Er Criminale\|Franchino]]: Franchino aveva elogiato un ristorante arabo milanese (Darna) il cui titolare dice di rifornirsi di tutti i prodotti da Habibi, e Habibi l'ha presentata come Franchino "annientato". La maggior parte del panel, soprattutto Pantano, difende Franchino, ricordando che la faida è iniziata quando Franchino ha segnalato un "croccante finto" e Habibi ha risposto con insulti. Canella sostiene che Habibi "vince" questo round, e accusa Delli di stare dalla parte di Franchino, cosa che Delli nega. Dicono anche che [[People/Vittorio Gucci\|Vittorio Gucci]] ha telefonato loro sostenendo che avevano scambiato il suo panino nella degustazione. Pantano allude a una rivelazione "gravissima" su Habibi, ma il gruppo decide di non mandarla in onda.
 
-## Key claims
-- Habibi's story, read on air, says NAS stopped him from saying certain things and invites the "four guys" who reviewed his delivered piadina to taste it in-store [17:51]–[20:13].
-- Senza Luci say NAS is Habibi's social media manager and now works with [[Companies/21 Agency\|21 Agency]], citing a past exchange with [[People/Flame\|Flame]]; a chatter disputes the 21 Agency link [19:05]–[20:13].
-- Canella paid €57 (a shared Senza Luci expense) for two piadine and drinks; Habibi waived charges for appetizers Canella had not ordered [30:40]–[31:51].
-- Canella speculates, explicitly as unverified, that the delivery piadina uses a different, lower-quality lamb than the one served in-store [24:52]–[29:27].
-- Habibi (in Canella's footage) says he never criticises colleagues on video, then calls a pizza at the Da Vittorio bistro "stupidità pura" [30:40]–[36:35].
-- Habibi claims to have worked in "28 stelle Michelin"; the panel mocks this as implausible [33:03]–[35:21].
-- Canella says Habibi showed him a yacht he said was worth €7 million (unverified) [38:59].
-- Habibi says delivery piadina should be eaten within ~30 minutes, or customers should order the components separately and assemble at home [41:18]–[45:59].
-- A host says recent (April) TripAdvisor reviews of Habibi's restaurant are negative about the piadina and meat [16:39]–[17:51].
-- In his video against Franchino (≈600k views), Habibi shows the owner of a Milan restaurant Franchino praised (Darna) saying he buys all his products from Habibi; Ale della Giusta comments in support [49:33]–[53:01].
-- Pantano recalls that the feud started when Franchino pointed out a fake "crunch" sound in a Habibi video, and Habibi replied by calling him "cremanale" and "fallito" [1:04:41]–[1:05:54].
-- Hosts say Vittorio Gucci phoned them claiming they had "swapped" his sandwich in the blind tasting; Spadone says Gucci was in Pisa opening a smash-burger place and declined his dinner invitation [1:01:12]–[1:03:27].
-- Pantano threatens to reveal something "gravissima" showing Habibi "ti vendi per quello che non sei", but it is not aired [1:05:54]–[1:08:14].
+## Affermazioni principali
+- La storia di Habibi, letta in onda, dice che NAS gli ha impedito di dire certe cose e invita i "quattro ragazzi" che hanno recensito la sua piadina in delivery ad assaggiarla nel locale [17:51]–[20:13].
+- Senza Luci dice che NAS è il social media manager di Habibi e ora lavora con [[Companies/21 Agency\|21 Agency]], citando un precedente scambio con [[People/Flame\|Flame]]; un utente della chat contesta il legame con 21 Agency [19:05]–[20:13].
+- Canella ha pagato €57 (una spesa condivisa di Senza Luci) per due piadine e bevande; Habibi non ha fatto pagare gli antipasti che Canella non aveva ordinato [30:40]–[31:51].
+- Canella ipotizza, esplicitamente come non verificato, che la piadina in delivery usi un agnello diverso e di qualità inferiore rispetto a quello servito nel locale [24:52]–[29:27].
+- Habibi (nel filmato di Canella) dice di non criticare mai i colleghi nei video, poi definisce "stupidità pura" una pizza del bistrot Da Vittorio [30:40]–[36:35].
+- Habibi afferma di aver lavorato in "28 stelle Michelin"; il panel lo deride come poco plausibile [33:03]–[35:21].
+- Canella dice che Habibi gli ha mostrato uno yacht che, a suo dire, valeva €7 milioni (non verificato) [38:59].
+- Habibi dice che la piadina in delivery va mangiata entro circa 30 minuti, oppure i clienti dovrebbero ordinare i componenti separatamente e assemblarli a casa [41:18]–[45:59].
+- Un host dice che le recensioni recenti (di aprile) su TripAdvisor del ristorante di Habibi sono negative sulla piadina e sulla carne [16:39]–[17:51].
+- Nel suo video contro Franchino (≈600k visualizzazioni), Habibi mostra il titolare di un ristorante milanese elogiato da Franchino (Darna) che dice di comprare tutti i suoi prodotti da Habibi; Ale della Giusta commenta a sostegno [49:33]–[53:01].
+- Pantano ricorda che la faida è iniziata quando Franchino ha fatto notare un finto suono di "crunch" in un video di Habibi, e Habibi ha risposto dandogli del "cremanale" e del "fallito" [1:04:41]–[1:05:54].
+- Gli host dicono che Vittorio Gucci ha telefonato loro sostenendo che avevano "scambiato" il suo panino nella degustazione alla cieca; Spadone dice che Gucci era a Pisa ad aprire un locale di smash burger e ha declinato il loro invito a cena [1:01:12]–[1:03:27].
+- Pantano minaccia di rivelare qualcosa di "gravissima" che mostrerebbe che Habibi "ti vendi per quello che non sei", ma non viene mandata in onda [1:05:54]–[1:08:14].
 
-## People & entities
+## Persone ed entità
 - [[People/Senza Luci\|Senza Luci]] – podcast (Canella, Pantano, Delli Mello, Spadone, Vic Lay).
-- [[People/Habibi\|Habibi]] – shawarma restaurateur confronted by Canella.
-- [[Venues/Habibi restaurant\|Habibi restaurant]] – in San Donato (Milanese), visited by Canella.
-- [[People/NAS\|NAS]] – Habibi's social media manager; said to work with 21 Agency.
-- [[Companies/21 Agency\|21 Agency]] – agency linked to NAS, Habibi and Gucci in discussion.
-- [[People/Franchino Er Criminale\|Franchino Er Criminale]] – target of Habibi's new video; defended by most hosts.
-- [[People/Vittorio Gucci\|Vittorio Gucci]] – phoned the hosts about the tasting.
-- [[People/Il Masseo\|Il Masseo]] – Habibi mocks his "moscio" verdict.
-- [[People/Flame\|Flame]] – earlier exchange with Habibi about 21 Agency.
-- [[Venues/Kebhouze\|Kebhouze]] – Habibi's collaboration product compared.
-- [[Topics/Food Gate\|Food Gate]] – the wider controversy ("Food War").
-- Plain mentions: Darna (Milan Arab restaurant), Ale della Giusta, Da Vittorio / Cerea brothers, KFC, TripAdvisor, "Milanologo".
+- [[People/Habibi\|Habibi]] – ristoratore di shawarma affrontato da Canella.
+- [[Venues/Habibi restaurant\|Habibi restaurant]] – a San Donato (Milanese), visitato da Canella.
+- [[People/NAS\|NAS]] – social media manager di Habibi; detto lavorare con 21 Agency.
+- [[Companies/21 Agency\|21 Agency]] – agenzia collegata nella discussione a NAS, Habibi e Gucci.
+- [[People/Franchino Er Criminale\|Franchino Er Criminale]] – bersaglio del nuovo video di Habibi; difeso dalla maggior parte degli host.
+- [[People/Vittorio Gucci\|Vittorio Gucci]] – ha telefonato agli host a proposito della degustazione.
+- [[People/Il Masseo\|Il Masseo]] – Habibi ironizza sul suo verdetto "moscio".
+- [[People/Flame\|Flame]] – precedente scambio con Habibi su 21 Agency.
+- [[Venues/Kebhouze\|Kebhouze]] – prodotto in collaborazione di Habibi, citato per confronto.
+- [[Topics/Food Gate\|Food Gate]] – la più ampia controversia ("Food War").
+- Semplici menzioni: Darna (ristorante arabo milanese), Ale della Giusta, Da Vittorio / fratelli Cerea, KFC, TripAdvisor, "Milanologo".
 
-## Notable quotes
-- "No, ma io volevo darti uno schiaffo, ma non posso" — Habibi to Canella [21:28]
-- "Non fomentare Gucci contro di noi per vie traverse" — Senza Luci host [1:03:27]
-- "Habibi è qualità, Habibi è sicurezza alimentare" — Habibi (video clip) [53:01]
+## Citazioni rilevanti
+- "No, ma io volevo darti uno schiaffo, ma non posso" — Habibi a Canella [21:28]
+- "Non fomentare Gucci contro di noi per vie traverse" — host di Senza Luci [1:03:27]
+- "Habibi è qualità, Habibi è sicurezza alimentare" — Habibi (clip video) [53:01]

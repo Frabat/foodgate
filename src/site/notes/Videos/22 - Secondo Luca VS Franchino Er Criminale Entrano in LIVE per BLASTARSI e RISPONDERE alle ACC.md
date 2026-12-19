@@ -1,62 +1,62 @@
 ---
-{"dg-publish":true,"permalink":"/videos/22-secondo-luca-vs-franchino-er-criminale-entrano-in-live-per-blastarsi-e-rispondere-alle-acc/","title":"Secondo Luca VS Franchino Er Criminale: Entrano in LIVE per BLASTARSI e RISPONDERE alle ACCUSE 🔥","tags":["video","live","secondo-luca","vittorio-gucci","21-agency"],"dg-note-properties":{"type":"video","index":22,"title":"Secondo Luca VS Franchino Er Criminale: Entrano in LIVE per BLASTARSI e RISPONDERE alle ACCUSE 🔥","uploader":"NONè il Cerbero Podcast","url":"https://www.youtube.com/watch?v=JS66qDVDlxc","duration":"3:40:04","tags":["video","live","secondo-luca","vittorio-gucci","21-agency"]}}
+{"dg-publish":true,"permalink":"/videos/22-secondo-luca-vs-franchino-er-criminale-entrano-in-live-per-blastarsi-e-rispondere-alle-acc/","title":"Secondo Luca VS Franchino Er Criminale: Entrano in LIVE per BLASTARSI e RISPONDERE alle ACCUSE 🔥","tags":["video","live","secondo-luca","vittorio-gucci","21-agency"],"noteIcon":"","dg-note-properties":{"type":"video","index":22,"title":"Secondo Luca VS Franchino Er Criminale: Entrano in LIVE per BLASTARSI e RISPONDERE alle ACCUSE 🔥","uploader":"NONè il Cerbero Podcast","url":"https://www.youtube.com/watch?v=JS66qDVDlxc","duration":"3:40:04","tags":["video","live","secondo-luca","vittorio-gucci","21-agency"]}}
 ---
 
 # Secondo Luca VS Franchino Er Criminale: Entrano in LIVE per BLASTARSI e RISPONDERE alle ACCUSE 🔥
 
-- **Channel:** [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]]
+- **Canale:** [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]]
 - **URL:** https://www.youtube.com/watch?v=JS66qDVDlxc
-- **Duration:** 3:40:04
-- **Playlist position:** 22 / 34
-- **Transcript:** [[Sources/Transcripts/22 Transcript - Secondo Luca VS Franchino Er Criminale Entrano in LIVE per BLASTARSI e RISPONDERE alle ACC\|22 Transcript - Secondo Luca VS Franchino Er Criminale Entrano in LIVE per BLASTARSI e RISPONDERE alle ACC]]
+- **Durata:** 3:40:04
+- **Posizione nella playlist:** 22 / 34
+- **Trascrizione:** [[Sources/Transcripts/22 Transcript - Secondo Luca VS Franchino Er Criminale Entrano in LIVE per BLASTARSI e RISPONDERE alle ACC\|22 Transcript - Secondo Luca VS Franchino Er Criminale Entrano in LIVE per BLASTARSI e RISPONDERE alle ACC]]
 
-## Summary
-A ~3h40m Twitch/Discord **live** on [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]], hosted by [[People/Flame\|Flame]] ("Mister Flame"/Gianluca) with a female Discord co-host ("voce"). It opens with a reaction to a [[People/Vittorio Gucci\|Vittorio Gucci]] reel inviting a list of creators (il Pancio, Mister Flame, Danny Mello and others from [[People/Senza Luci\|Senza Luci]], Giovanni Fois, [[People/Riccardo Dose\|Dose]], [[People/Dadda\|Dadda]], [[People/Secondo Luca\|Secondo Luca]], Guido Mori/[[People/Il Mori\|Il Mori]]) to eat at [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] in Milan; Flame reveals Gucci privately offered to pay his travel and hotel.
+## Sintesi
+Una **live** Twitch/Discord di circa 3h40m su [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]], condotta da [[People/Flame\|Flame]] ("Mister Flame"/Gianluca) con una co-conduttrice su Discord ("voce"). Si apre con una reazione a un reel di [[People/Vittorio Gucci\|Vittorio Gucci]] che invita un elenco di creator (il Pancio, Mister Flame, Danny Mello e altri di [[People/Senza Luci\|Senza Luci]], Giovanni Fois, [[People/Riccardo Dose\|Dose]], [[People/Dadda\|Dadda]], [[People/Secondo Luca\|Secondo Luca]], Guido Mori/[[People/Il Mori\|Il Mori]]) a mangiare da [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] a Milano; Flame rivela che Gucci gli ha offerto in privato di pagargli viaggio e hotel.
 
-The first ~2h10m is a long interview with [[People/Secondo Luca\|Secondo Luca]], who had just published a dramatic video (stylistically compared to Fabrizio Corona) attacking [[People/DBG\|DBG]] ("Lele") for months of mocking him as "imboccato da Habibi" and for a DBG live with [[People/Franchino Er Criminale\|Franchino]] reacting to Luca's collaboration video with Gucci (a video that cost Luca 1,000+ subscribers). The hosts press him on his wording ("the big jump out of the window", which they read as a suicide reference; he denies meaning suicide), on criticising content he admits he only knows via DMs/screenshots, and on collaborating with Gucci despite saying he dislikes him, partly because Gucci floated a TV project. Luca defends himself as a professional cook/consultant, denies belonging to [[Companies/21 Agency\|21 Agency]], denies his Rio Mare/Metro video was paid, apologises to [[People/Giulia Crossbow\|Giulia Crossbow]] for saying she "spoke very badly" of [[Venues/Space Patty\|Space Patty]], and says he still plans further work with Gucci.
+Le prime 2h10m circa sono una lunga intervista a [[People/Secondo Luca\|Secondo Luca]], che aveva appena pubblicato un video drammatico (paragonato per stile a Fabrizio Corona) in cui attacca [[People/DBG\|DBG]] ("Lele") per mesi di prese in giro come "imboccato da Habibi" e per una live di DBG con [[People/Franchino Er Criminale\|Franchino]] che reagiva al video di collaborazione di Luca con Gucci (un video che è costato a Luca più di 1.000 iscritti). I conduttori lo incalzano sulla sua formulazione ("il grande salto dalla finestra", che leggono come un riferimento al suicidio; lui nega di intendere il suicidio), sul criticare contenuti che ammette di conoscere solo tramite DM/screenshot, e sulla collaborazione con Gucci pur dicendo di non gradirlo, in parte perché Gucci ha prospettato un progetto televisivo. Luca si difende come cuoco/consulente professionista, nega di appartenere a [[Companies/21 Agency\|21 Agency]], nega che il suo video Rio Mare/Metro fosse pagato, si scusa con [[People/Giulia Crossbow\|Giulia Crossbow]] per aver detto che avrebbe "parlato molto male" di [[Venues/Space Patty\|Space Patty]] e dice di avere ancora in programma ulteriori lavori con Gucci.
 
-After Luca leaves, [[People/Franchino Er Criminale\|Franchino]] joins (~2:16:00) and attacks Luca as a mystifier and "paraculo": he explains he blocked Luca for repeated jabs and for misrepresenting Giulia's Space Patty review, calls Luca's farm-stay (agriturismo) video with Gucci a "pilotato"/favour video, insists Luca is a "cuoco" not a "chef", and repeats that Gucci falsely claimed to have eaten badly at Franchino's trattoria. He recounts his feud with [[People/Habibi\|Habibi]] (fake "crunch" coating, "kebabaro", "sei sionista?"), says he refuses to reconcile with [[People/CiccioGamer89\|CiccioGamer89]] despite his apology, and drops claims about [[People/Lorenzo Tripi\|Lorenzo Tripi]]'s agency. Flame closes admitting he gave Luca a soft ("alla Rubino") interview.
+Dopo che Luca se ne va, [[People/Franchino Er Criminale\|Franchino]] si unisce (circa 2:16:00) e attacca Luca come mistificatore e "paraculo": spiega di aver bloccato Luca per le frecciatine ripetute e per aver travisato la recensione di Giulia su Space Patty, definisce il video di Luca sull'agriturismo con Gucci un video "pilotato"/di favore, insiste che Luca è un "cuoco" e non uno "chef", e ribadisce che Gucci ha falsamente affermato di aver mangiato male alla trattoria di Franchino. Racconta la sua faida con [[People/Habibi\|Habibi]] (finta panatura "crunch", "kebabaro", "sei sionista?"), dice di rifiutarsi di riconciliarsi con [[People/CiccioGamer89\|CiccioGamer89]] nonostante le sue scuse e lascia cadere affermazioni sull'agenzia di [[People/Lorenzo Tripi\|Lorenzo Tripi]]. Flame chiude ammettendo di aver fatto a Luca un'intervista morbida ("alla Rubino").
 
-## Key claims
-- [[People/Flame\|Flame]] claims [[People/Vittorio Gucci\|Vittorio Gucci]] privately offered to pay his round trip and hotel to come eat at [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] (viale Bligny, Milan) and that Gucci's contact later passed via a referent of "21 marketing" [00:01], [3:11:31].
-- [[People/Secondo Luca\|Secondo Luca]] claims that for ~6 months [[People/DBG\|DBG]] and his chat repeatedly mocked him as "fed by Habibi" and that DBG's thumbnail implied he vandalised [[Venues/Space Patty\|Space Patty]]; the hosts note DBG apologised and removed that thumbnail [14:56]–[16:00].
-- A tool-based check cited from chat claims DBG used the "imboccato" joke only in the Habibi live; Flame confirms it was also said in the latest DBG live with Franchino [46:50]–[47:57].
-- Luca, in the clip shown, warns that someone fragile could "take the big jump from the window" because of DBG's chat, calling him "irresponsabile"; he denies referring to suicide [59:38]–[1:03:50].
-- Luca says he collaborated with Gucci after Gucci contacted him and pitched a TV-style format; he admits the video was likely to be misunderstood and that he has more content with Gucci scheduled [19:10]–[21:18], [1:21:51].
-- Luca says the [[People/Senza Luci\|Senza Luci]] invited him to confront [[People/Il Mori\|Il Mori]] live, and that Danny Mello commented he was supposed to "fight them, not join them" [1:05:57].
-- Luca says Il Mori claimed he belonged to [[Companies/21 Agency\|21 Agency]]; he denies it, and Flame says his own checks found no link other than frequent work with Gucci [1:34:38]–[1:38:51].
-- Luca claims his Gucci/Rio Mare tuna workshop video at a Metro Cash & Carry (Sesto San Giovanni area) was not sponsored; he attended as a Metro customer after a promotional message, and Gucci had a contractual tie with Rio Mare [1:39:55]–[1:42:01].
-- Luca says multinationals (e.g. Jollibee, a taco chain) contacted him after reviews and that many TikTok food reviewers take money/favours from brands without disclosure [2:00:01]–[2:01:05].
-- [[People/Franchino Er Criminale\|Franchino]] posted an Instagram story on 1 February at 14:53 calling Luca and others "cialtroni... mistificatori ridicoli" after Luca's Space Patty video; Franchino confirms he blocked Luca's personal profile but not his "[[Venues/Pro Kitchen\|Pro Kitchen]]" profile [1:14:28], [2:32:03].
-- Franchino says Gucci claimed to have eaten badly at Franchino's trattoria and that a video "would come out", which never did; Franchino and the hosts call this a potential false review, with Flame noting they asked a lawyer privately about possible criminal consequences [2:19:15]–[2:21:23], [3:11:31].
-- Franchino claims Luca's agriturismo video with Gucci was a "marchetta" of friendship (promises of TV), praising mediocre food and making technical errors (out-of-season zucchini, "km0" berries) [2:27:47]–[2:29:56].
-- Franchino says he faces about five ongoing complaints/lawsuits ("denunce") and spends thousands of euros per year on lawyers; he adds he has won defamation cases over food criticism [3:13:35], [3:30:33].
-- Franchino recounts that his Habibi feud began when he publicly called a "fake crunch" coating presumably misleading advertising; he says Habibi insulted him for months, and that he asked "sei sionista?" as a question, not an accusation [3:05:11]–[3:08:22].
-- Franchino claims [[People/Lorenzo Tripi\|Lorenzo Tripi]], former face of Italy Food Porn in Sicily, now runs marketing at a communication agency of which 50% is held by another person with the Tripi surname; he says he surfaced this in a DBG live and it partly favours Ciccio's side (unverified) [3:28:26]–[3:34:46].
-- Franchino says he will not reconcile with [[People/CiccioGamer89\|CiccioGamer89]] despite Ciccio's apology, because Ciccio insulted [[People/Giulia Crossbow\|Giulia Crossbow]] for days [3:26:17]–[3:30:33].
+## Affermazioni principali
+- [[People/Flame\|Flame]] afferma che [[People/Vittorio Gucci\|Vittorio Gucci]] gli ha offerto in privato di pagare andata e ritorno e hotel per venire a mangiare da [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] (viale Bligny, Milano) e che il contatto di Gucci è poi passato da un referente di "21 marketing" [00:01], [3:11:31].
+- [[People/Secondo Luca\|Secondo Luca]] afferma che per circa 6 mesi [[People/DBG\|DBG]] e la sua chat lo hanno deriso ripetutamente come "imboccato da Habibi" e che la miniatura di DBG lasciava intendere che avesse vandalizzato [[Venues/Space Patty\|Space Patty]]; i conduttori notano che DBG si è scusato e ha rimosso quella miniatura [14:56]–[16:00].
+- Una verifica con uno strumento, citata dalla chat, afferma che DBG ha usato la battuta "imboccato" solo nella live su Habibi; Flame conferma che è stata detta anche nell'ultima live di DBG con Franchino [46:50]–[47:57].
+- Luca, nella clip mostrata, avverte che qualcuno di fragile potrebbe "fare il grande salto dalla finestra" a causa della chat di DBG, definendolo "irresponsabile"; nega di riferirsi al suicidio [59:38]–[1:03:50].
+- Luca dice di aver collaborato con Gucci dopo che Gucci lo ha contattato e gli ha proposto un format in stile televisivo; ammette che il video rischiava di essere frainteso e che ha in programma altri contenuti con Gucci [19:10]–[21:18], [1:21:51].
+- Luca dice che [[People/Senza Luci\|Senza Luci]] lo ha invitato a confrontarsi con [[People/Il Mori\|Il Mori]] in live, e che Danny Mello ha commentato che avrebbe dovuto "combatterli, non unirsi a loro" [1:05:57].
+- Luca dice che Il Mori ha affermato che appartenesse a [[Companies/21 Agency\|21 Agency]]; lo nega, e Flame dice che le sue verifiche non hanno trovato alcun legame oltre ai frequenti lavori con Gucci [1:34:38]–[1:38:51].
+- Luca afferma che il suo video con Gucci sul workshop del tonno Rio Mare in un Metro Cash & Carry (zona Sesto San Giovanni) non era sponsorizzato; vi ha partecipato come cliente Metro dopo un messaggio promozionale, e Gucci aveva un legame contrattuale con Rio Mare [1:39:55]–[1:42:01].
+- Luca dice che multinazionali (ad esempio Jollibee, una catena di taco) lo hanno contattato dopo le recensioni e che molti recensori food su TikTok accettano denaro/favori dai brand senza dichiararlo [2:00:01]–[2:01:05].
+- [[People/Franchino Er Criminale\|Franchino]] ha pubblicato una storia su Instagram il 1 febbraio alle 14:53 definendo Luca e altri "cialtroni... mistificatori ridicoli" dopo il video di Luca su Space Patty; Franchino conferma di aver bloccato il profilo personale di Luca ma non il suo profilo "[[Venues/Pro Kitchen\|Pro Kitchen]]" [1:14:28], [2:32:03].
+- Franchino dice che Gucci ha affermato di aver mangiato male alla trattoria di Franchino e che sarebbe "uscito un video", cosa che non è mai avvenuta; Franchino e i conduttori lo definiscono una potenziale falsa recensione, e Flame nota di aver chiesto in privato a un avvocato le possibili conseguenze penali [2:19:15]–[2:21:23], [3:11:31].
+- Franchino afferma che il video di Luca sull'agriturismo con Gucci era una "marchetta" di amicizia (promesse di TV), che elogiava cibo mediocre e conteneva errori tecnici (zucchine fuori stagione, frutti di bosco "km0") [2:27:47]–[2:29:56].
+- Franchino dice di avere circa cinque denunce/cause in corso e di spendere migliaia di euro l'anno in avvocati; aggiunge di aver vinto cause per diffamazione legate alla critica gastronomica [3:13:35], [3:30:33].
+- Franchino racconta che la sua faida con Habibi è iniziata quando ha definito pubblicamente una panatura "finto crunch" presumibilmente pubblicità ingannevole; dice che Habibi lo ha insultato per mesi e che ha chiesto "sei sionista?" come domanda, non come accusa [3:05:11]–[3:08:22].
+- Franchino afferma che [[People/Lorenzo Tripi\|Lorenzo Tripi]], ex volto di Italy Food Porn in Sicilia, ora gestisce il marketing di un'agenzia di comunicazione di cui il 50% è detenuto da un'altra persona con il cognome Tripi; dice di averlo fatto emergere in una live di DBG e che in parte favorisce la posizione di Ciccio (non verificato) [3:28:26]–[3:34:46].
+- Franchino dice che non si riconcilierà con [[People/CiccioGamer89\|CiccioGamer89]] nonostante le scuse di Ciccio, perché Ciccio ha insultato [[People/Giulia Crossbow\|Giulia Crossbow]] per giorni [3:26:17]–[3:30:33].
 
-## People & entities
-- [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]] – channel hosting the live.
-- [[People/Flame\|Flame]] – host ("Mister Flame"/Gianluca); interviews Luca and then Franchino.
-- [[People/Secondo Luca\|Secondo Luca]] – main guest; defends his DBG outburst and Gucci collaboration.
-- [[People/DBG\|DBG]] – reaction streamer ("Lele") targeted by Luca's video; absent.
-- [[People/Franchino Er Criminale\|Franchino Er Criminale]] – joins late, attacks Luca and Gucci.
-- [[People/Vittorio Gucci\|Vittorio Gucci]] – owner of [[Venues/Il Panino Perfetto\|Il Panino Perfetto]]; Luca's collaborator; accused of a false review.
-- [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] – Gucci's Milan sandwich shop where he invites creators.
-- [[People/Giulia Crossbow\|Giulia Crossbow]] – her Space Patty review was misrepresented by Luca, per Franchino.
-- [[Venues/Space Patty\|Space Patty]] – Dose & Dadda's burger venue reviewed by Luca, Giulia and Gucci.
-- [[People/Riccardo Dose\|Riccardo Dose]] / [[People/Dadda\|Dadda]] – Space Patty owners; Dose invited but in Paris.
-- [[People/Senza Luci\|Senza Luci]] – podcast whose members (Pancio, Danny Mello) dealt with Luca.
-- [[People/Il Mori\|Il Mori]] – Guido Mori; linked Luca to 21 Agency, per Luca.
-- [[Companies/21 Agency\|21 Agency]] – agency Luca denies belonging to; criticised as "faction" marketing.
-- [[People/Habibi\|Habibi]] – kebab restaurateur; "imboccata" meme; feud with Franchino.
-- [[People/CiccioGamer89\|CiccioGamer89]] – Franchino refuses to reconcile with him.
-- [[People/Lorenzo Tripi\|Lorenzo Tripi]] – ex Italy Food Porn Sicily, now at a marketing agency (Franchino's claim).
-- [[Venues/Pro Kitchen\|Pro Kitchen]] – Secondo Luca's other Instagram profile/business.
-- [[People/Arkanight\|Arkanight]] – streamer mentioned (shares Discord server; live ended earlier).
-- Plain mentions: Fabrizio Corona, Rio Mare, Metro Cash & Carry, Jollibee, Ivan Grieco, Italy Food Porn, Danny Mello, Giovanni Fois, Bruce Pappalardo.
+## Persone ed entità
+- [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]] – canale che ospita la live.
+- [[People/Flame\|Flame]] – conduttore ("Mister Flame"/Gianluca); intervista Luca e poi Franchino.
+- [[People/Secondo Luca\|Secondo Luca]] – ospite principale; difende il suo sfogo contro DBG e la collaborazione con Gucci.
+- [[People/DBG\|DBG]] – streamer di reaction ("Lele") preso di mira dal video di Luca; assente.
+- [[People/Franchino Er Criminale\|Franchino Er Criminale]] – si unisce a fine live, attacca Luca e Gucci.
+- [[People/Vittorio Gucci\|Vittorio Gucci]] – titolare di [[Venues/Il Panino Perfetto\|Il Panino Perfetto]]; collaboratore di Luca; accusato di una falsa recensione.
+- [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] – paninoteca milanese di Gucci dove invita i creator.
+- [[People/Giulia Crossbow\|Giulia Crossbow]] – la sua recensione di Space Patty è stata travisata da Luca, secondo Franchino.
+- [[Venues/Space Patty\|Space Patty]] – locale di hamburger di Dose e Dadda recensito da Luca, Giulia e Gucci.
+- [[People/Riccardo Dose\|Riccardo Dose]] / [[People/Dadda\|Dadda]] – titolari di Space Patty; Dose invitato ma a Parigi.
+- [[People/Senza Luci\|Senza Luci]] – podcast i cui membri (Pancio, Danny Mello) hanno avuto a che fare con Luca.
+- [[People/Il Mori\|Il Mori]] – Guido Mori; secondo Luca, ha collegato Luca a 21 Agency.
+- [[Companies/21 Agency\|21 Agency]] – agenzia a cui Luca nega di appartenere; criticata come marketing di "fazione".
+- [[People/Habibi\|Habibi]] – ristoratore di kebab; meme dell'"imboccata"; faida con Franchino.
+- [[People/CiccioGamer89\|CiccioGamer89]] – Franchino rifiuta di riconciliarsi con lui.
+- [[People/Lorenzo Tripi\|Lorenzo Tripi]] – ex Italy Food Porn Sicilia, ora in un'agenzia di marketing (affermazione di Franchino).
+- [[Venues/Pro Kitchen\|Pro Kitchen]] – altro profilo Instagram/attività di Secondo Luca.
+- [[People/Arkanight\|Arkanight]] – streamer menzionato (condivide il server Discord; la live è terminata prima).
+- Menzioni solo testuali: Fabrizio Corona, Rio Mare, Metro Cash & Carry, Jollibee, Ivan Grieco, Italy Food Porn, Danny Mello, Giovanni Fois, Bruce Pappalardo.
 
-## Notable quotes
+## Citazioni rilevanti
 - "Io mi vergognerei a respirare la stessa aria che respiri tu" — Secondo Luca (clip) [32:00]
 - "Il grande salto dalla finestra lo fa per davvero" — Secondo Luca (clip) [1:00:41]
 - "Non è uno chef, è un cuoco" — Franchino Er Criminale [2:25:38]

@@ -1,69 +1,69 @@
 ---
-{"dg-publish":true,"permalink":"/videos/24-lo-space-patty-di-dose-and-dadda/","title":"LO SPACE PATTY DI DOSE & DADDA","tags":["video","reaction","space-patty","21-agency","fake-reviews"],"dg-note-properties":{"type":"video","index":24,"title":"LO SPACE PATTY DI DOSE & DADDA","uploader":"Arkanight Remake","url":"https://www.youtube.com/watch?v=BwY6TmB1GEw","duration":"1:22:22","tags":["video","reaction","space-patty","21-agency","fake-reviews"]}}
+{"dg-publish":true,"permalink":"/videos/24-lo-space-patty-di-dose-and-dadda/","title":"LO SPACE PATTY DI DOSE & DADDA","tags":["video","reaction","space-patty","21-agency","fake-reviews"],"noteIcon":"","dg-note-properties":{"type":"video","index":24,"title":"LO SPACE PATTY DI DOSE & DADDA","uploader":"Arkanight Remake","url":"https://www.youtube.com/watch?v=BwY6TmB1GEw","duration":"1:22:22","tags":["video","reaction","space-patty","21-agency","fake-reviews"]}}
 ---
 
 # LO SPACE PATTY DI DOSE & DADDA
 
-- **Channel:** Arkanight Remake → [[People/Arkanight\|Arkanight]]
+- **Canale:** Arkanight Remake → [[People/Arkanight\|Arkanight]]
 - **URL:** https://www.youtube.com/watch?v=BwY6TmB1GEw
-- **Duration:** 1:22:22
-- **Playlist position:** 24 / 34
-- **Transcript:** [[Sources/Transcripts/24 Transcript - LO SPACE PATTY DI DOSE & DADDA\|24 Transcript - LO SPACE PATTY DI DOSE & DADDA]]
+- **Durata:** 1:22:22
+- **Posizione nella playlist:** 24 / 34
+- **Trascrizione:** [[Sources/Transcripts/24 Transcript - LO SPACE PATTY DI DOSE & DADDA\|24 Transcript - LO SPACE PATTY DI DOSE & DADDA]]
 
-## Summary
-Reaction/commentary video by [[People/Arkanight\|Arkanight]] (Arkanight Remake channel; two hosts, one addressed as Gianluca) recapping the launch of [[Venues/Space Patty\|Space Patty]], the UFO-shaped sealed-burger fast food opened in Milan (Darsena/Navigli area) by [[People/Riccardo Dose\|Riccardo Dose]] and [[People/Dadda\|Dadda]]. They start from the brand trailer, then watch [[People/Giulia Crossbow\|Giulia Crossbow]]'s review (visited on the 2nd–3rd day) interleaved with Dose & Dadda's response video. Giulia criticises unlabelled boxes, poor sealing, small size, "boiled" lettuce and warm tomato, flat-tasting meat, few nuggets for the price and an €81.70 bill; Dose & Dadda concede the labels and sealing, blame kitchen stress (800–1000 sandwiches/day) and defend price and the choice to cut the burgers in half. The hosts find most of Giulia's points fair and mock several justifications (cutting the "UFO" for aesthetics, "buy the UFO Burger machine on Amazon and try yourself"). They also note Dose & Dadda trimmed Giulia's "I wouldn't come back" line.
+## Sintesi
+Video di reaction/commento di [[People/Arkanight\|Arkanight]] (canale Arkanight Remake; due conduttori, uno dei quali chiamato Gianluca) che ripercorre il lancio di [[Venues/Space Patty\|Space Patty]], il fast food di hamburger sigillati a forma di UFO aperto a Milano (zona Darsena/Navigli) da [[People/Riccardo Dose\|Riccardo Dose]] e [[People/Dadda\|Dadda]]. Partono dal trailer del marchio, poi guardano la recensione di [[People/Giulia Crossbow\|Giulia Crossbow]] (visitato il 2º-3º giorno) alternata al video di risposta di Dose & Dadda. Giulia critica le scatole senza etichetta, la scarsa sigillatura, le dimensioni ridotte, la lattuga "bollita" e il pomodoro tiepido, la carne dal sapore piatto, i pochi nugget per il prezzo e un conto di 81,70 euro; Dose & Dadda concedono le etichette e la sigillatura, attribuiscono la colpa allo stress della cucina (800-1000 panini al giorno) e difendono il prezzo e la scelta di tagliare gli hamburger a metà. I conduttori trovano giusta la maggior parte dei punti di Giulia e deridono diverse giustificazioni (tagliare l'"UFO" per estetica, "comprate la macchina dell'UFO Burger su Amazon e provate voi"). Notano anche che Dose & Dadda hanno tagliato la frase di Giulia "non ci tornerei".
 
-The hosts then turn to the wider controversy: [[People/Franchino Er Criminale\|Franchino Er Criminale]]'s Instagram stories attacking the backlash against Giulia and alleging undisclosed connections and fake reviews (suggesting a complaint to the competition authority), and [[People/Vittorio Gucci\|Vittorio Gucci]]'s enthusiastic pre-opening and on-site reels ("I don't know them, I'm seeing them for the first time") contrasted with a [[People/Senza Luci\|Senza Luci]] clip where Gucci says he had talked with them. This leads into [[Companies/21 Agency\|21 Agency]] (21 Marketing): its promo video ("we tell you what to say, what to do"), its roster of food creators including Vittorio Gucci and [[People/Habibi\|Habibi]], and Dose's own "three companies" video announcing [[Companies/Dose S.r.l.\|Dose S.r.l.]], Space Patty and a claimed 40% stake as co-owner of 21 Marketing alongside [[People/Nicolas Zappella\|Nicolas Zappella]]. The hosts frame this as a self-reinforcing ecosystem of food creators reviewing each other and a potential undisclosed-advertising problem.
+I conduttori passano poi alla controversia più ampia: le storie Instagram di [[People/Franchino Er Criminale\|Franchino Er Criminale]] che attaccano la reazione contro Giulia e sostengono l'esistenza di legami non dichiarati e recensioni false (suggerendo una segnalazione all'autorità garante della concorrenza), e i reel entusiasti di [[People/Vittorio Gucci\|Vittorio Gucci]] prima dell'apertura e sul posto ("non li conosco, li vedo per la prima volta"), messi a confronto con una clip di [[People/Senza Luci\|Senza Luci]] in cui Gucci dice di aver parlato con loro. Questo porta a [[Companies/21 Agency\|21 Agency]] (21 Marketing): il suo video promozionale ("ti diciamo cosa devi dire, cosa devi fare"), il suo elenco di creator food tra cui Vittorio Gucci e [[People/Habibi\|Habibi]], e il video "tre società" di Dose stesso che annuncia [[Companies/Dose S.r.l.\|Dose S.r.l.]], Space Patty e una quota dichiarata del 40% come co-proprietario di 21 Marketing insieme a [[People/Nicolas Zappella\|Nicolas Zappella]]. I conduttori inquadrano la vicenda come un ecosistema che si autoalimenta di creator food che si recensiscono a vicenda e un potenziale problema di pubblicità occulta.
 
-In the final part they watch Dose & Dadda's "full menu" video (weighing their burger against McDonald's products, then a segment with visibly pink chicken nuggets later cut after comments), an "Odio Invidia Podcast" segment questioning reviews shown on the Space Patty website (a "Deliveroo" review while delivery was unavailable; Google reviews frozen at ~12), and the [[People/Senza Luci\|Senza Luci]] live with [[People/Charlotte Matteini\|Charlotte Matteini]] and [[People/Il Mori\|Il Mori]], where Charlotte presents chamber-of-commerce records: [[Companies/DND S.r.l.\|DND S.r.l.]] (Space Patty) owned 34/33/33 by Dadda, Dose and Zappella; Zappella holding 8% of [[Companies/10 S.r.l.\|10 S.r.l.]] ([[Venues/Il Tubo\|Il Tubo]]), whose founders also reviewed Space Patty; 21 Agency not existing as an Italian company. They close on Charlotte's written Q&A with Dose and Zappella (21 Agency now a Dubai company; Dose's 40% not yet purchased) and remain sceptical, while acknowledging much is inference.
+Nell'ultima parte guardano il video "menu completo" di Dose & Dadda (che confronta il peso del loro hamburger con prodotti McDonald's, poi un segmento con nugget di pollo visibilmente rosa tagliato in seguito dopo i commenti), un segmento di "Odio Invidia Podcast" che mette in dubbio le recensioni mostrate sul sito di Space Patty (una recensione "Deliveroo" mentre il delivery non era disponibile; recensioni Google ferme a circa 12), e la live di [[People/Senza Luci\|Senza Luci]] con [[People/Charlotte Matteini\|Charlotte Matteini]] e [[People/Il Mori\|Il Mori]], in cui Charlotte presenta le visure camerali: [[Companies/DND S.r.l.\|DND S.r.l.]] (Space Patty) posseduta 34/33/33 da Dadda, Dose e Zappella; Zappella con l'8% di [[Companies/10 S.r.l.\|10 S.r.l.]] ([[Venues/Il Tubo\|Il Tubo]]), i cui fondatori hanno recensito anch'essi Space Patty; 21 Agency non esistente come società italiana. Chiudono sul botta e risposta scritto di Charlotte con Dose e Zappella (21 Agency ora società di Dubai; il 40% di Dose non ancora acquistato) e restano scettici, riconoscendo al contempo che molto è inferenza.
 
-## Key claims
-- Dose & Dadda claim the product-identifying stickers arrived late at the store, and admit they should have written names on the boxes by hand. [03:36]
-- Dose & Dadda claim the kitchen produced 800–1000 sandwiches per day in the first days and that delivery was postponed to reduce stress. [05:44]
-- Dose & Dadda claim patties are 100% beef and the balls are formed in-store every morning. [11:05]
-- Giulia Crossbow reports a total bill of €81.70 (incl. a Millennium Bacon menu at €16.90, and 3 nuggets at €4.90); Dose & Dadda claim average menu price ~€15.90 (range €14.90–17.90) and that prices derive from food cost. [22:33]–[24:38]
-- Dose & Dadda state burgers are cut in half by choice (to show the section/differentiate seven otherwise identical UFOs); original idea was open in store, closed for delivery, "still evaluating". [18:17]–[20:25]
-- Hosts claim Dose & Dadda's response cut Giulia's line that she would not return. [25:44]
-- Franchino Er Criminale (Instagram stories) claims there are "conclamate" lies, conflicts of interest and aggressive marketing, and that fake reviews concealing connections between parties are misleading advertising, suggesting a complaint to the authority. [26:48]–[27:50]
-- Vittorio Gucci, in his reel, claims he doesn't know Dose & Dadda, paid himself, visited "today Monday 26", and says he launched a "space sandwich" on 11 December before them. [32:01]
-- In a Senza Luci clip Vittorio Gucci says he "talked with them" and that they are well structured; hosts argue this contradicts "I don't know them" (claim of undeclared acquaintance, not proven). [35:10]
-- 21 Marketing promo video says the agency writes what clients say and do, films, edits and publishes; claims to have grown Vittorio Gucci from ~800k to 5M+ views. Hosts note Ruzza Orologi and Stefano Corti content is associated with it. [36:12]–[38:18]
-- Hosts state Vittorio Gucci and Habibi are 21 Agency clients and that many of them have long-running feuds with Franchino. [39:23]
-- Dose (own video, recorded Wednesday 21 January, opening "in two days") claims three companies: Dose S.r.l., Space Patty (project started with Dadda early 2025) and 21 Marketing, founded ~1.5 years earlier by Nicolas Zappella (aged 23–24), in which he says he accepted an offer for 40% and calls himself co-owner. [40:24]–[43:31]
-- Hosts speculate the 21 network may trade favourable reviews rather than pay, raising an undisclosed-ADV issue (opinion, no proof). [44:40]–[45:45]
-- Dose & Dadda weigh their burger at 233 g vs Crispy McBacon 162 g and Big Mac 207 g; hosts note it is self-made sample, not verifiable. [47:54]–[50:00]
-- Dose & Dadda say nuggets are now served 4 instead of 3 because pieces vary in size. [53:10]
-- Hosts claim the original full-menu video showed pink/undercooked-looking chicken and the segment was later cut after comments. [54:12]
-- Odio Invidia Podcast (as reported) shows the Space Patty website displaying a Deliveroo customer review although delivery was "coming soon"/unavailable, and a review not found on Google; hosts say Google froze reviews (~12) after suspicious volume. Treated as possible review manipulation, unverified. [58:24]–[1:00:31]
-- Charlotte Matteini (Senza Luci live) reports from company records: DND S.r.l. (Space Patty) partners since May 2025 are Dadda 34%, Dose 33% (via Dose S.r.l.), Nicolas Zappella 33%. [1:01:35]–[1:02:41]
-  - ⚠ Registry check: actual split is [[Companies/Dose S.r.l.\|Dose S.r.l.]] 34%, Dadda 33%, Zappella 33% — the 34% to Dadda is a slip (Matteini corrects it elsewhere). See [[Registry/Registry analysis\|Registry analysis]].
-- Charlotte reports that no "21 Agency" company appears in Italian registers and that the 21 Marketing site footer showed a personal sole-proprietor VAT number of Zappella. [1:03:44]–[1:07:00]
-- Charlotte reports Zappella holds 8% of 10 S.r.l. (Il Tubo, said to be next to Vittorio Gucci's venue); its founders (Beppe Trebeschi and "Pawi") made Space Patty videos at launch without disclosing ties. [1:04:49]–[1:06:58]
-- Hosts report that on 5 February the 21 Agency site replaced Zappella's VAT number with a Dubai-based company; client logos and creator photos also disappeared. [1:09:04], [1:20:39]
-- Dose (written reply to Charlotte) claims 21 Agency was only a brand used by Zappella as a sole trader (contracts signed in his name) and that his 40% purchase from the new foreign company is delayed for bureaucratic reasons, expected within weeks. [1:10:08]–[1:12:11]
-- Zappella claims creators made their videos independently and the team "lost the reins" of communication; Dose claims nobody was invited and some 21 clients complained about queueing/paying. [1:16:28]–[1:18:33]
+## Affermazioni principali
+- Dose & Dadda affermano che gli adesivi di identificazione dei prodotti sono arrivati in ritardo al locale e ammettono che avrebbero dovuto scrivere a mano i nomi sulle scatole. [03:36]
+- Dose & Dadda affermano che la cucina ha prodotto 800-1000 panini al giorno nei primi giorni e che il delivery è stato rinviato per ridurre lo stress. [05:44]
+- Dose & Dadda affermano che i burger sono 100% manzo e che le palline vengono formate in negozio ogni mattina. [11:05]
+- Giulia Crossbow riferisce un conto totale di 81,70 euro (incluso un menu Millennium Bacon a 16,90 euro e 3 nugget a 4,90 euro); Dose & Dadda affermano che il prezzo medio dei menu è circa 15,90 euro (intervallo 14,90-17,90 euro) e che i prezzi derivano dal food cost. [22:33]–[24:38]
+- Dose & Dadda dichiarano che gli hamburger sono tagliati a metà per scelta (per mostrare la sezione/differenziare sette UFO altrimenti identici); l'idea originale era aperto in negozio, chiuso per il delivery, "ancora in valutazione". [18:17]–[20:25]
+- I conduttori affermano che la risposta di Dose & Dadda ha tagliato la frase di Giulia in cui diceva che non sarebbe tornata. [25:44]
+- Franchino Er Criminale (storie Instagram) afferma che ci sono bugie "conclamate", conflitti di interessi e marketing aggressivo, e che le recensioni false che nascondono i legami tra le parti sono pubblicità ingannevole, suggerendo una segnalazione all'autorità. [26:48]–[27:50]
+- Vittorio Gucci, nel suo reel, afferma di non conoscere Dose & Dadda, di aver pagato di tasca propria, di aver visitato il locale "oggi lunedì 26" e dice di aver lanciato un "panino spaziale" l'11 dicembre prima di loro. [32:01]
+- In una clip di Senza Luci Vittorio Gucci dice di aver "parlato con loro" e che sono ben strutturati; i conduttori sostengono che ciò contraddice "non li conosco" (affermazione di una conoscenza non dichiarata, non provata). [35:10]
+- Il video promozionale di 21 Marketing dice che l'agenzia scrive ciò che i clienti dicono e fanno, riprende, monta e pubblica; afferma di aver portato Vittorio Gucci da circa 800 mila a oltre 5 milioni di visualizzazioni. I conduttori notano che ad essa sono associati contenuti di Ruzza Orologi e Stefano Corti. [36:12]–[38:18]
+- I conduttori affermano che Vittorio Gucci e Habibi sono clienti di 21 Agency e che molti di loro hanno faide di lunga data con Franchino. [39:23]
+- Dose (video proprio, registrato mercoledì 21 gennaio, apertura "tra due giorni") afferma l'esistenza di tre società: Dose S.r.l., Space Patty (progetto iniziato con Dadda a inizio 2025) e 21 Marketing, fondata circa un anno e mezzo prima da Nicolas Zappella (23-24 anni), in cui dice di aver accettato un'offerta per il 40% e si definisce co-proprietario. [40:24]–[43:31]
+- I conduttori ipotizzano che la rete 21 possa scambiarsi recensioni favorevoli invece di pagare, sollevando un problema di ADV non dichiarata (opinione, nessuna prova). [44:40]–[45:45]
+- Dose & Dadda pesano il loro hamburger a 233 g contro i 162 g del Crispy McBacon e i 207 g del Big Mac; i conduttori notano che è un campione autoprodotto, non verificabile. [47:54]–[50:00]
+- Dose & Dadda dicono che i nugget ora vengono serviti 4 invece di 3 perché i pezzi variano di dimensione. [53:10]
+- I conduttori affermano che il video originale del menu completo mostrava pollo rosa/dall'aspetto poco cotto e che il segmento è stato poi tagliato dopo i commenti. [54:12]
+- Odio Invidia Podcast (come riportato) mostra che il sito di Space Patty visualizza una recensione di un cliente Deliveroo benché il delivery fosse "in arrivo"/non disponibile, e una recensione non trovata su Google; i conduttori dicono che Google ha congelato le recensioni (circa 12) dopo un volume sospetto. Trattato come possibile manipolazione delle recensioni, non verificato. [58:24]–[1:00:31]
+- Charlotte Matteini (live di Senza Luci) riferisce, dai registri societari: i soci di DND S.r.l. (Space Patty) da maggio 2025 sono Dadda 34%, Dose 33% (tramite Dose S.r.l.), Nicolas Zappella 33%. [1:01:35]–[1:02:41]
+  - ⚠ Verifica di registro: la ripartizione effettiva è [[Companies/Dose S.r.l.\|Dose S.r.l.]] 34%, Dadda 33%, Zappella 33% — il 34% attribuito a Dadda è un lapsus (Matteini lo corregge altrove). Vedi [[Registry/Registry analysis\|Analisi del registro]].
+- Charlotte riferisce che nessuna società "21 Agency" compare nei registri italiani e che il piè di pagina del sito di 21 Marketing riportava una partita IVA personale da ditta individuale di Zappella. [1:03:44]–[1:07:00]
+- Charlotte riferisce che Zappella detiene l'8% di 10 S.r.l. (Il Tubo, che si dice sia accanto al locale di Vittorio Gucci); i suoi fondatori (Beppe Trebeschi e "Pawi") hanno realizzato video su Space Patty al lancio senza dichiarare i legami. [1:04:49]–[1:06:58]
+- I conduttori riferiscono che il 5 febbraio il sito di 21 Agency ha sostituito la partita IVA di Zappella con una società con sede a Dubai; sono scomparsi anche i loghi dei clienti e le foto dei creator. [1:09:04], [1:20:39]
+- Dose (risposta scritta a Charlotte) afferma che 21 Agency era solo un marchio usato da Zappella come ditta individuale (contratti firmati a suo nome) e che l'acquisto del suo 40% dalla nuova società estera è ritardato per ragioni burocratiche, atteso entro poche settimane. [1:10:08]–[1:12:11]
+- Zappella afferma che i creator hanno realizzato i loro video in modo indipendente e che il team ha "perso le redini" della comunicazione; Dose afferma che nessuno è stato invitato e che alcuni clienti di 21 si sono lamentati per la coda/il pagamento. [1:16:28]–[1:18:33]
 
-## People & entities
-- [[People/Riccardo Dose\|Riccardo Dose]] — co-founder of Space Patty; responds to Giulia; announces 21 Marketing stake
-- [[People/Dadda\|Dadda]] — co-founder and 33% partner of Space Patty (DND S.r.l.; registry)
-- [[People/Arkanight\|Arkanight]] — channel hosting this reaction
-- [[People/Giulia Crossbow\|Giulia Crossbow]] — reviewed Space Patty on its 2nd–3rd day
-- [[People/Franchino Er Criminale\|Franchino Er Criminale]] — attacks the backlash in stories, alleges fake reviews/conflicts
-- [[People/Vittorio Gucci\|Vittorio Gucci]] — 21 Agency client; positive reel on Space Patty
-- [[People/Habibi\|Habibi]] — cited as 21 Agency client
-- [[People/Nicolas Zappella\|Nicolas Zappella]] — 21 Agency founder; 33% of DND S.r.l.; 8% of 10 S.r.l.
-- [[People/Charlotte Matteini\|Charlotte Matteini]] — journalist who ran the company-record searches
-- [[People/Senza Luci\|Senza Luci]] / [[People/Il Mori\|Il Mori]] — live where Gucci and later Charlotte appeared
-- [[People/Stefano Corti\|Stefano Corti]] — creator whose videos are tied to 21 Marketing's voice/content
-- [[Companies/21 Agency\|21 Agency]] — agency (21 Marketing) at the centre of the conflict-of-interest claims
-- [[Venues/Space Patty\|Space Patty]] / [[Companies/DND S.r.l.\|DND S.r.l.]] — the restaurant and its company
-- [[Companies/Dose S.r.l.\|Dose S.r.l.]] — Dose's company holding his DND share
-- [[Companies/10 S.r.l.\|10 S.r.l.]] / [[Venues/Il Tubo\|Il Tubo]] — venue partly owned by Zappella, founders reviewed Space Patty
-- [[Venues/UFO Burger\|UFO Burger]] — sealing-machine concept referenced
+## Persone ed entità
+- [[People/Riccardo Dose\|Riccardo Dose]] — cofondatore di Space Patty; risponde a Giulia; annuncia la quota in 21 Marketing
+- [[People/Dadda\|Dadda]] — cofondatore e socio al 33% di Space Patty (DND S.r.l.; registro)
+- [[People/Arkanight\|Arkanight]] — canale che ospita questa reaction
+- [[People/Giulia Crossbow\|Giulia Crossbow]] — ha recensito Space Patty al 2º-3º giorno
+- [[People/Franchino Er Criminale\|Franchino Er Criminale]] — attacca la reazione contro Giulia nelle storie, sostiene l'esistenza di recensioni false/conflitti di interessi
+- [[People/Vittorio Gucci\|Vittorio Gucci]] — cliente di 21 Agency; reel positivo su Space Patty
+- [[People/Habibi\|Habibi]] — citato come cliente di 21 Agency
+- [[People/Nicolas Zappella\|Nicolas Zappella]] — fondatore di 21 Agency; 33% di DND S.r.l.; 8% di 10 S.r.l.
+- [[People/Charlotte Matteini\|Charlotte Matteini]] — giornalista che ha condotto le ricerche sui registri societari
+- [[People/Senza Luci\|Senza Luci]] / [[People/Il Mori\|Il Mori]] — live in cui sono apparsi Gucci e poi Charlotte
+- [[People/Stefano Corti\|Stefano Corti]] — creator i cui video sono legati alla voce/ai contenuti di 21 Marketing
+- [[Companies/21 Agency\|21 Agency]] — agenzia (21 Marketing) al centro delle affermazioni sul conflitto di interessi
+- [[Venues/Space Patty\|Space Patty]] / [[Companies/DND S.r.l.\|DND S.r.l.]] — il ristorante e la sua società
+- [[Companies/Dose S.r.l.\|Dose S.r.l.]] — società di Dose che detiene la sua quota in DND
+- [[Companies/10 S.r.l.\|10 S.r.l.]] / [[Venues/Il Tubo\|Il Tubo]] — locale in parte di proprietà di Zappella, i cui fondatori hanno recensito Space Patty
+- [[Venues/UFO Burger\|UFO Burger]] — concept con macchina sigillatrice citato
 - [[Topics/21 Agency conflict of interest\|21 Agency conflict of interest]] · [[Topics/Undisclosed advertising\|Undisclosed advertising]] · [[Topics/Fake reviews\|Fake reviews]] · [[Topics/Food Gate\|Food Gate]]
-- Plain mentions: Iginio Massari (pastry chef, contrast example), Ruzza Orologi (21 client), Beppe Trebeschi and "Pawi" (10 S.r.l. founders), Odio Invidia Podcast
+- Menzioni solo testuali: Iginio Massari (pasticcere, esempio di contrasto), Ruzza Orologi (cliente di 21), Beppe Trebeschi e "Pawi" (fondatori di 10 S.r.l.), Odio Invidia Podcast
 
-## Notable quotes
-- "Veniamo da te e ti diciamo cosa devi dire, cosa devi fare" — 21 Marketing promo video [36:12]
+## Citazioni rilevanti
+- "Veniamo da te e ti diciamo cosa devi dire, cosa devi fare" — video promozionale di 21 Marketing [36:12]
 - "Io non regalo niente a nessuno, neanche ai miei figli" — Vittorio Gucci [34:07]
 - "questa 21 agency come agenzia non esiste" — Charlotte Matteini [1:03:44]

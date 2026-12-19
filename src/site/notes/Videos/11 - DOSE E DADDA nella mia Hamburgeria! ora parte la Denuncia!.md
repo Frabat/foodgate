@@ -1,45 +1,45 @@
 ---
-{"dg-publish":true,"permalink":"/videos/11-dose-e-dadda-nella-mia-hamburgeria-ora-parte-la-denuncia/","title":"DOSE E DADDA nella mia Hamburgeria! ora parte la Denuncia!","tags":["video","reaction","review","ciccio-burger"],"dg-note-properties":{"type":"video","index":11,"title":"DOSE E DADDA nella mia Hamburgeria! ora parte la Denuncia!","uploader":"CiccioGamer89","url":"https://www.youtube.com/watch?v=wafxCBWPVvU","duration":"41:28","tags":["video","reaction","review","ciccio-burger"]}}
+{"dg-publish":true,"permalink":"/videos/11-dose-e-dadda-nella-mia-hamburgeria-ora-parte-la-denuncia/","title":"DOSE E DADDA nella mia Hamburgeria! ora parte la Denuncia!","tags":["video","reaction","review","ciccio-burger"],"noteIcon":"","dg-note-properties":{"type":"video","index":11,"title":"DOSE E DADDA nella mia Hamburgeria! ora parte la Denuncia!","uploader":"CiccioGamer89","url":"https://www.youtube.com/watch?v=wafxCBWPVvU","duration":"41:28","tags":["video","reaction","review","ciccio-burger"]}}
 ---
 
 # DOSE E DADDA nella mia Hamburgeria! ora parte la Denuncia!
 
-- **Channel:** [[People/CiccioGamer89\|CiccioGamer89]]
+- **Canale:** [[People/CiccioGamer89\|CiccioGamer89]]
 - **URL:** https://www.youtube.com/watch?v=wafxCBWPVvU
-- **Duration:** 41:28
-- **Playlist position:** 11 / 34
-- **Transcript:** [[Sources/Transcripts/11 Transcript - DOSE E DADDA nella mia Hamburgeria! ora parte la Denuncia!\|11 Transcript - DOSE E DADDA nella mia Hamburgeria! ora parte la Denuncia!]]
+- **Durata:** 41:28
+- **Posizione nella playlist:** 11 / 34
+- **Trascrizione:** [[Sources/Transcripts/11 Transcript - DOSE E DADDA nella mia Hamburgeria! ora parte la Denuncia!\|11 Transcript - DOSE E DADDA nella mia Hamburgeria! ora parte la Denuncia!]]
 
-## Summary
-A reaction video by [[People/CiccioGamer89\|CiccioGamer89]] on his main channel to the [[People/Riccardo Dose\|Dose]] & [[People/Dadda\|Dadda]] review "Proviamo per la primissima volta il fast food di CiccioGamer – siamo rimasti veramente delusi" (see video 09), shot at [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] in Rome. Despite the clickbait title ("ora parte la Denuncia!"), no lawsuit or legal action is announced: the "denuncia" is a joke. Ciccio says he watches the video for the first time on camera, calls Dose & Dadda "friends of the channel", and says Dose had invited him to join the shoot but he was at his own shops in Chiavari/Genoa. He adds it was better he was absent, so nobody could say he had paid them.
+## Sintesi
+Un video di reazione di [[People/CiccioGamer89\|CiccioGamer89]] sul suo canale principale alla recensione di [[People/Riccardo Dose\|Dose]] e [[People/Dadda\|Dadda]] "Proviamo per la primissima volta il fast food di CiccioGamer – siamo rimasti veramente delusi" (vedi video 09), girata da [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] a Roma. Nonostante il titolo clickbait ("ora parte la Denuncia!"), non viene annunciata alcuna causa o azione legale: la "denuncia" è uno scherzo. Ciccio dice di guardare il video per la prima volta davanti alla telecamera, definisce Dose e Dadda "amici del canale" e dice che Dose lo aveva invitato a partecipare alle riprese, ma lui era nei suoi negozi a Chiavari/Genova. Aggiunge che è stato meglio che fosse assente, così nessuno poteva dire di averli pagati.
 
-In the reviewed video, Dose & Dadda order the whole menu (nuggets, Bacon Bacon, Gamer Pollo, Amatriciccio, Veggy, Chicken Bacon Bacon, the new "Casereccio" named after Ciccio's brother [[People/Joker\|Joker]], the Carbonaro, sides and the "torta della nonna"). Their opinions are mixed. They praise the nuggets, the chicken burgers, the veggie beetroot burger and the cake. They criticise the burger sauce with pickles, the Carbonaro's dry black bun, the Casereccio (ranked last), the mozzarella sticks and an over-spicy sauce. They pay about €120 for the full menu and give an overall grade of "7 meno".
+Nel video recensito, Dose e Dadda ordinano l'intero menu (nuggets, Bacon Bacon, Gamer Pollo, Amatriciccio, Veggy, Chicken Bacon Bacon, il nuovo "Casereccio" intitolato al fratello di Ciccio, [[People/Joker\|Joker]], il Carbonaro, i contorni e la "torta della nonna"). I loro giudizi sono contrastanti. Apprezzano i nuggets, i burger di pollo, il burger vegetariano alla barbabietola e la torta. Criticano la salsa del burger con i cetriolini, il panino nero e secco del Carbonaro, il Casereccio (ultimo in classifica), le mozzarella sticks e una salsa troppo piccante. Pagano circa €120 per l'intero menu e danno un voto complessivo di "7 meno".
 
-Ciccio defends his choices throughout: his sauces are artisanal and made to his own recipes, and his burgers have unusual flavours, so the place "divides" people. He accepts the criticism ("con le critiche si migliora") and says improvements are under way: new mozzarella sticks and a pecorino cream for the Carbonaro. He also rebukes commenters who call the Dose & Dadda video "rage bait", saying nothing hostile happened. The tone is friendly and promotional, well before the later Space Patty and 21 Agency disputes.
+Ciccio difende le proprie scelte per tutto il video: le sue salse sono artigianali e fatte con ricette sue, e i suoi burger hanno sapori insoliti, quindi il locale "divide". Accetta le critiche ("con le critiche si migliora") e dice che i miglioramenti sono in corso: nuove mozzarella sticks e una crema di pecorino per il Carbonaro. Rimprovera inoltre chi nei commenti definisce il video di Dose e Dadda "rage bait", dicendo che non è successo nulla di ostile. Il tono è amichevole e promozionale, ben prima delle successive dispute su Space Patty e 21 Agency.
 
-## Key claims
-- CiccioGamer89 says Dose invited him to the shoot, but he was in Chiavari/Genoa at "i miei negozi" (his shops) [01:05].
-- Ciccio claims Dose & Dadda are "amici del canale" and that he talks with Dose now and then [02:08]; he says that if he had been there, people would have accused him of paying them [02:08].
-- Dose/Dadda say they had already tried a box Ciccio sent to their home, and that the restaurant opened "a few months ago" under the brand "I Burger di CiccioGamer89" [03:11]. They mention the earlier [[People/Franchino Er Criminale\|Franchino]] "dissing" around the venue [04:13].
-- The "Casereccio" burger, named after Ciccio's brother [[People/Joker\|Joker]], was added to the menu that week [07:21].
-- Ciccio claims the restaurant's sauces are all artisanal [08:22]. He says the Bacon Bacon sauce is his own recipe, made with a cook named Federico [10:28], and the amatriciana sauce is produced "per noi da un laboratorio" to his recipe [25:07].
-- Ciccio gives the venue's location as a street in Rome, captioned as "via Mastaciuccoli 48/50" (spelling unverified) [24:03].
-- Dose & Dadda say jokingly that they were not paid to be there [30:23]. No sponsorship is disclosed or alleged in the video.
-- Dose & Dadda say about €120 bought the whole menu. They call the prices broadly fair for fast food, with some items a bit high [37:42].
-- Dose & Dadda report that staff agreed the Carbonaro bun should be replaced because it dries out the burger. Ciccio says a pecorino cream is "work in progress" [38:44]–[39:49].
-- Overall grade from Dose & Dadda: "7 meno" [39:49]. Ciccio says the mozzarella sticks are being changed [35:38], [40:51].
+## Affermazioni principali
+- CiccioGamer89 dice che Dose lo aveva invitato alle riprese, ma lui era a Chiavari/Genova "i miei negozi" [01:05].
+- Ciccio afferma che Dose e Dadda sono "amici del canale" e che ogni tanto sente Dose [02:08]; dice che se fosse stato presente, la gente lo avrebbe accusato di averli pagati [02:08].
+- Dose e Dadda dicono di aver già provato un box che Ciccio aveva mandato a casa loro, e che il ristorante è stato aperto "qualche mese fa" con il marchio "I Burger di CiccioGamer89" [03:11]. Citano il precedente "dissing" di [[People/Franchino Er Criminale\|Franchino]] sul locale [04:13].
+- Il burger "Casereccio", intitolato al fratello di Ciccio, [[People/Joker\|Joker]], è stato aggiunto al menu quella settimana [07:21].
+- Ciccio afferma che le salse del locale sono tutte artigianali [08:22]. Dice che la salsa del Bacon Bacon è una sua ricetta, preparata con un cuoco di nome Federico [10:28], e che la salsa all'amatriciana è prodotta "per noi da un laboratorio" secondo la sua ricetta [25:07].
+- Ciccio indica come sede del locale una via di Roma, riportata nei sottotitoli come "via Mastaciuccoli 48/50" (grafia non verificata) [24:03].
+- Dose e Dadda dicono scherzando di non essere stati pagati per essere lì [30:23]. Nel video non viene dichiarata né sostenuta alcuna sponsorizzazione.
+- Dose e Dadda dicono che con circa €120 hanno comprato l'intero menu. Definiscono i prezzi complessivamente giusti per un fast food, con alcuni articoli un po' alti [37:42].
+- Dose e Dadda riferiscono che il personale era d'accordo sul fatto che il panino del Carbonaro andasse sostituito perché asciuga il burger. Ciccio dice che una crema di pecorino è "work in progress" [38:44]–[39:49].
+- Voto complessivo di Dose e Dadda: "7 meno" [39:49]. Ciccio dice che le mozzarella sticks verranno cambiate [35:38], [40:51].
 
-## People & entities
-- [[People/CiccioGamer89\|CiccioGamer89]]: uploader and reactor, owner/face of the restaurant
-- [[People/Riccardo Dose\|Riccardo Dose]]: co-host of the reviewed video
-- [[People/Dadda\|Dadda]]: co-host of the reviewed video ("Danielson")
-- [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]]: the Rome restaurant reviewed
-- [[People/Joker\|Joker]]: Ciccio's brother; the "Casereccio" burger is named after him
-- [[People/Franchino Er Criminale\|Franchino Er Criminale]]: mentioned for the earlier "dissing" about the venue
-- [[Topics/Food Gate\|Food Gate]]: wider controversy context
-- Flower Burger: vegan chain used as a comparison for the Veggy burger
+## Persone ed entità
+- [[People/CiccioGamer89\|CiccioGamer89]]: autore del video e della reazione, proprietario/volto del ristorante
+- [[People/Riccardo Dose\|Riccardo Dose]]: co-conduttore del video recensito
+- [[People/Dadda\|Dadda]]: co-conduttore del video recensito ("Danielson")
+- [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]]: il ristorante romano recensito
+- [[People/Joker\|Joker]]: fratello di Ciccio; il burger "Casereccio" prende il nome da lui
+- [[People/Franchino Er Criminale\|Franchino Er Criminale]]: citato per il precedente "dissing" sul locale
+- [[Topics/Food Gate\|Food Gate]]: contesto della controversia più ampia
+- Flower Burger: catena vegana usata come termine di paragone per il burger Veggy
 
-## Notable quotes
-- "Ma quanto sperate che possa succedere una roba del genere?" (CiccioGamer89, on "rage bait" comments) [00:00]
+## Citazioni rilevanti
+- "Ma quanto sperate che possa succedere una roba del genere?" (CiccioGamer89, sui commenti "rage bait") [00:00]
 - "è un'amburgeria che divide" (CiccioGamer89) [21:56]
 - "il voto complessivo gli do un 7 meno" (Dose/Dadda) [39:49]

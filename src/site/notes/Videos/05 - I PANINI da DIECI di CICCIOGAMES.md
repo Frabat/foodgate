@@ -1,47 +1,47 @@
 ---
-{"dg-publish":true,"permalink":"/videos/05-i-panini-da-dieci-di-cicciogames/","title":"I PANINI da DIECI di CICCIOGAMES","tags":["video","review","satire","franchino","hamburgeria"],"dg-note-properties":{"type":"video","index":5,"title":"I PANINI da DIECI di CICCIOGAMES","uploader":"Franchino Er Criminale","url":"https://www.youtube.com/watch?v=PcPZKHEk1sc","duration":"25:33","tags":["video","review","satire","franchino","hamburgeria"]}}
+{"dg-publish":true,"permalink":"/videos/05-i-panini-da-dieci-di-cicciogames/","title":"I PANINI da DIECI di CICCIOGAMES","tags":["video","review","satire","franchino","hamburgeria"],"noteIcon":"","dg-note-properties":{"type":"video","index":5,"title":"I PANINI da DIECI di CICCIOGAMES","uploader":"Franchino Er Criminale","url":"https://www.youtube.com/watch?v=PcPZKHEk1sc","duration":"25:33","tags":["video","review","satire","franchino","hamburgeria"]}}
 ---
 
 # I PANINI da DIECI di CICCIOGAMES
 
-- **Channel:** [[People/Franchino Er Criminale\|Franchino Er Criminale]]
+- **Canale:** [[People/Franchino Er Criminale\|Franchino Er Criminale]]
 - **URL:** https://www.youtube.com/watch?v=PcPZKHEk1sc
-- **Duration:** 25:33
-- **Playlist position:** 5 / 34
-- **Transcript:** [[Sources/Transcripts/05 Transcript - I PANINI da DIECI di CICCIOGAMES\|05 Transcript - I PANINI da DIECI di CICCIOGAMES]]
+- **Durata:** 25:33
+- **Posizione nella playlist:** 5 / 34
+- **Trascrizione:** [[Sources/Transcripts/05 Transcript - I PANINI da DIECI di CICCIOGAMES\|05 Transcript - I PANINI da DIECI di CICCIOGAMES]]
 
-## Summary
-[[People/Franchino Er Criminale\|Franchino Er Criminale]]'s response to the Ciccio–Giulia feud, framed as a review of [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] and delivered in heavy deadpan irony. He opens with two serious "precisazioni". First, he objects to [[People/CiccioGamer89\|CiccioGamer89]] publicly calling [[People/Giulia Crossbow\|Giulia Crossbow]] "stronza" and to remarks like "gli spezzo le gambine" and "ti carico". He suggests insults towards third parties have legal limits, adding that Ciccio "with his lawyers" surely knows better. Second, he says he was repeatedly named ("l'innominabile criminale") despite having no relationship with Ciccio. His only contact, he says, was Ciccio asking through [[People/Kodomo\|Kodomo]] whether he could send him burgers, and Franchino answered "no".
+## Sintesi
+La risposta di [[People/Franchino Er Criminale\|Franchino Er Criminale]] alla faida Ciccio–Giulia, presentata come una recensione de [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] e condotta con una forte ironia impassibile. Apre con due "precisazioni" serie. Primo, contesta il fatto che [[People/CiccioGamer89\|CiccioGamer89]] abbia chiamato pubblicamente [[People/Giulia Crossbow\|Giulia Crossbow]] "stronza" e frasi come "gli spezzo le gambine" e "ti carico". Suggerisce che gli insulti rivolti a terzi abbiano limiti legali, aggiungendo che Ciccio "con i suoi avvocati" lo sa sicuramente meglio. Secondo, dice di essere stato nominato ripetutamente ("l'innominabile criminale") pur non avendo alcun rapporto con Ciccio. L'unico contatto, dice, è stato Ciccio che tramite [[People/Kodomo\|Kodomo]] gli ha chiesto se poteva mandargli dei burger, e Franchino ha risposto "no".
 
-He then mocks Ciccio's business ventures (Easter eggs, panettoni, the burger-kit delivery business "worth €1M a year", "two supercars") and his collaborations with "food pornari". He tastes three burgers (Bacon Bacon, Matriciccio, Carbonaro) bought at the restaurant with a friend introduced as a "paguro", a Ciccio fan. Using Ciccio's own reaction clips as a running counterpoint, he points out that the menu board literally says "bacon croccante" and "guanciale croccante". He lavishes exaggerated praise ("identità", "colpo di genio", "magia") on the soft bacon, the differing breads and the hand-cut guanciale, and plays back Ciccio's "come cazzo fai?" lines.
+Poi prende in giro le attività imprenditoriali di Ciccio (uova di Pasqua, panettoni, l'attività di consegna dei kit per burger "da 1 milione di euro l'anno", le "due supercar") e le sue collaborazioni con i "food pornari". Assaggia tre burger (Bacon Bacon, Matriciccio, Carbonaro) acquistati al locale insieme a un amico presentato come un "paguro", fan di Ciccio. Usando le clip di reaction dello stesso Ciccio come controcanto continuo, fa notare che il tabellone del menu riporta letteralmente "bacon croccante" e "guanciale croccante". Si profonde in elogi esagerati ("identità", "colpo di genio", "magia") per il bacon morbido, i diversi pani e il guanciale tagliato a mano, e riproduce le frasi di Ciccio "come cazzo fai?".
 
-They find what appear to be hairs in two burgers and joke about it ("profumo di pavimento pelvico"). Franchino concludes "voto 10" and says sarcastically that he doesn't feel "all'altezza" of a visit from Ciccio to his own restaurant, echoing Ciccio's "chi t'ha invitato" words back at him. He ends by scolding his friend Zano for saying in Atrix's live that friends of his, including Dread, liked the burgers.
+Trovano quelli che sembrano peli in due burger e ci scherzano su ("profumo di pavimento pelvico"). Franchino conclude "voto 10" e dice con sarcasmo di non sentirsi "all'altezza" di una visita di Ciccio al suo ristorante, restituendogli le parole "chi t'ha invitato". Finisce rimproverando il suo amico Zano per aver detto nella live di Atrix che amici suoi, tra cui Dread, avevano apprezzato i burger.
 
-## Key claims
-- Franchino argues that calling Giulia "stronza" publicly, plus "spezzo le gambine"-type remarks, goes beyond acceptable limits, and suggests the law regulates such insults [01:05]–[03:13] (opinion; no formal legal action announced).
-- Franchino denies any relationship with Ciccio. He says Ciccio contacted him via [[People/Kodomo\|Kodomo]] asking to send him burgers, and Franchino replied "no" [04:16]–[05:19] (Franchino's claim, contradicting Ciccio's "I tried to build a relationship" from video 03).
-- Franchino says he always pays for his own food and doesn't accept free products [06:27] (self-declaration).
-- Franchino insinuates that Ciccio's Easter eggs and panettoni "take much inspiration from existing e-commerce sites" and lean "food porn" [05:19]–[06:27] (insinuation).
-- Franchino sarcastically recalls Ciccio's claims of a €1M/year delivery business and "two supercars" [06:27].
-- Restaurant business address shown: Via Massaciuccoli 48, Rome [07:30].
-- Three burgers cost €41.70 (€13.90 each). The app promo saves €2.50 [07:30].
-- Franchino shows that the menu board lists the Bacon Bacon as "bacon croccante" and the Matriciccio/Carbonaro as "guanciale (di Norcia) croccante", contradicting Ciccio's claim that bacon shouldn't be crispy [07:30]–[09:33], [14:49].
-- Franchino says the Matriciccio patty is cooked less than the first burger's, and he prefers the first one's cooking [15:52]–[16:57].
-- Apparent hairs found in two burgers on camera [15:52], [20:12]–[21:21]. Franchino says this "happens to everyone", including at his own restaurant [22:23].
-- Franchino's final "voto 10" is ironic [22:23].
-- Franchino says Zano claimed in Atrix's live that friends such as Dread liked the burgers, and disputes Dread's credibility [24:33].
+## Affermazioni principali
+- Franchino sostiene che chiamare pubblicamente Giulia "stronza", più frasi del tipo "spezzo le gambine", vada oltre i limiti accettabili, e suggerisce che la legge regoli tali insulti [01:05]–[03:13] (opinione; nessuna azione legale formale annunciata).
+- Franchino nega qualsiasi rapporto con Ciccio. Dice che Ciccio lo ha contattato tramite [[People/Kodomo\|Kodomo]] chiedendo di mandargli dei burger, e che Franchino ha risposto "no" [04:16]–[05:19] (affermazione di Franchino, in contraddizione con il "ho provato a costruire un rapporto" di Ciccio nel video 03).
+- Franchino dice di pagare sempre il proprio cibo e di non accettare prodotti gratuiti [06:27] (autodichiarazione).
+- Franchino insinua che le uova di Pasqua e i panettoni di Ciccio "si ispirino molto a siti e-commerce esistenti" e tendano al "food porn" [05:19]–[06:27] (insinuazione).
+- Franchino ricorda con sarcasmo le affermazioni di Ciccio su un'attività di consegne da 1 milione di euro l'anno e sulle "due supercar" [06:27].
+- Indirizzo dell'attività mostrato: Via Massaciuccoli 48, Roma [07:30].
+- Tre burger costano €41.70 (€13.90 ciascuno). La promozione dell'app fa risparmiare €2.50 [07:30].
+- Franchino mostra che il tabellone del menu indica il Bacon Bacon come "bacon croccante" e il Matriciccio/Carbonaro come "guanciale (di Norcia) croccante", in contraddizione con l'affermazione di Ciccio secondo cui il bacon non dovrebbe essere croccante [07:30]–[09:33], [14:49].
+- Franchino dice che l'hamburger del Matriciccio è cotto meno di quello del primo burger, e che preferisce la cottura del primo [15:52]–[16:57].
+- Sulla telecamera si vedono quelli che sembrano peli in due burger [15:52], [20:12]–[21:21]. Franchino dice che "succede a tutti", anche nel suo ristorante [22:23].
+- Il "voto 10" finale di Franchino è ironico [22:23].
+- Franchino dice che Zano ha affermato nella live di Atrix che amici come Dread hanno apprezzato i burger, e contesta la credibilità di Dread [24:33].
 
-## People & entities
-- [[People/Franchino Er Criminale\|Franchino Er Criminale]]: host and (ironic) reviewer.
-- [[People/CiccioGamer89\|CiccioGamer89]]: owner, target of the satire (called "Ciccio Games" throughout).
-- [[People/Giulia Crossbow\|Giulia Crossbow]]: defended by Franchino against Ciccio's insults.
-- [[People/Kodomo\|Kodomo]]: named as the intermediary Ciccio used to contact Franchino.
-- [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]]: the restaurant reviewed.
-- [[Venues/Franchino's trattoria\|Franchino's trattoria]]: Franchino's own restaurant, referenced in his sarcastic closing.
+## Persone ed entità
+- [[People/Franchino Er Criminale\|Franchino Er Criminale]]: conduttore e recensore (ironico).
+- [[People/CiccioGamer89\|CiccioGamer89]]: proprietario, bersaglio della satira (chiamato "Ciccio Games" per tutto il video).
+- [[People/Giulia Crossbow\|Giulia Crossbow]]: difesa da Franchino contro gli insulti di Ciccio.
+- [[People/Kodomo\|Kodomo]]: indicata come l'intermediaria usata da Ciccio per contattare Franchino.
+- [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]]: il ristorante recensito.
+- [[Venues/Franchino's trattoria\|Franchino's trattoria]]: il ristorante di Franchino, richiamato nella sua chiusura sarcastica.
 - [[Topics/Food Gate\|Food Gate]]
-- Others (plain text): Zano (streamer Franchino calls his "brother"/friend); Atrix (streamer whose live is cited); Dread (said to have liked the burgers); an unnamed "paguro" friend who co-tastes.
+- Altri (testo semplice): Zano (streamer che Franchino chiama "fratello"/amico); Atrix (streamer la cui live è citata); Dread (che si dice abbia apprezzato i burger); un amico "paguro" non nominato che assaggia con lui.
 
-## Notable quotes
+## Citazioni rilevanti
 - "Ciccio Games mi contattò attraverso Kodomo... Io ho semplicemente risposto no." (Franchino, [04:16])
 - "Noi parliamo di panini... non parliamo delle persone." (Franchino, [03:13])
-- "Rà m voto 10." (Franchino, ironic verdict, [22:23])
+- "Rà m voto 10." (Franchino, verdetto ironico, [22:23])
