@@ -4,6 +4,7 @@
 
 # Il Mori
 
+![[guido-mori.jpeg \| 200]]
 ## Biografia
 Content creator. Ha affiancato [[People/Charlotte Matteini\|Charlotte Matteini]] da [[People/Senza Luci\|Senza Luci]] nella puntata su se [[Companies/21 Agency\|21 Agency]] esista davvero.
 

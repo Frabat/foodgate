@@ -19,7 +19,7 @@ Trovano quelli che sembrano peli in due burger e ci scherzano su ("profumo di pa
 
 ## Affermazioni principali
 - Franchino sostiene che chiamare pubblicamente Giulia "stronza", più frasi del tipo "spezzo le gambine", vada oltre i limiti accettabili, e suggerisce che la legge regoli tali insulti [01:05]–[03:13] (opinione; nessuna azione legale formale annunciata).
-- Franchino nega qualsiasi rapporto con Ciccio. Dice che Ciccio lo ha contattato tramite [[People/Kodomo\|Kodomo]] chiedendo di mandargli dei burger, e che Franchino ha risposto "no" [04:16]–[05:19] (affermazione di Franchino, in contraddizione con il "ho provato a costruire un rapporto" di Ciccio nel video 03).
+- Franchino nega qualsiasi rapporto con Ciccio. Dice che Ciccio lo ha contattato tramite [[People/Kodomo\|Kodomo]] chiedendo di mandargli dei burger, e che Franchino ha risposto "no" [04:16]–[05:19] (affermazione di Franchino, in contraddizione con il "ho provato ad allacciare qualcosa" di Ciccio nel video 03).
 - Franchino dice di pagare sempre il proprio cibo e di non accettare prodotti gratuiti [06:27] (autodichiarazione).
 - Franchino insinua che le uova di Pasqua e i panettoni di Ciccio "si ispirino molto a siti e-commerce esistenti" e tendano al "food porn" [05:19]–[06:27] (insinuazione).
 - Franchino ricorda con sarcasmo le affermazioni di Ciccio su un'attività di consegne da 1 milione di euro l'anno e sulle "due supercar" [06:27].

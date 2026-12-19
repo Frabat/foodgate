@@ -18,14 +18,14 @@ I conduttori deridono l'insistenza di Ciccio sul fatto che il suo problema sia l
 Fanno riferimento anche ad altre reaction: Gianmaria mostra un commento sarcastico lasciato da Giulia sotto la reaction di "Nanni", e un messaggio in chat dice che Nanni, che ha lavorato nella ristorazione, ha "smentito" la maggior parte delle affermazioni di Ciccio. L'episodio termina a metà, con una Parte 2 implicita.
 
 ## Affermazioni principali
-- I conduttori datano la registrazione a circa il 5 luglio: "il video era del 20 giugno… siamo al 5 luglio… 15 giorni" [35:12] (fornisce il contesto dell'anno insieme a "nel 2025" [09:39]).
+- I conduttori datano la registrazione a circa il 5 luglio: "il 20 giugno, cioè stiamo al 2 luglio, no, scusate, 5 luglio… siamo a 15 giorni fa" [35:12] (fornisce il contesto dell'anno insieme a "nel 2025" [09:39]).
 - Un conduttore sostiene che Ciccio abbia cambiato il pane solo in quel periodo, quindi i primi clienti hanno avuto un prodotto peggiore e "ti bruci la clientela iniziale" [35:12]–[36:16] (opinione).
 - Un conduttore nota che il tabellone del menu riporta "bacon croccante", quindi il "il bacon non deve essere croccante" di Ciccio contraddice il suo stesso menu [42:38] (la stessa osservazione fatta da Franchino nel video 05).
 - I conduttori dicono che i prodotti surgelati dovrebbero essere segnalati sul menu [43:41] (opinione sulla trasparenza).
 - Un conduttore concorda con Ciccio che i problemi vadano segnalati al personale nel locale, non solo davanti alla telecamera [28:48]–[29:52] (opinione).
 - Un conduttore elenca le passate polemiche di Ciccio (supercar, aver detto che un rivale "dovrebbe morire", commenti sui guadagni, comportamento in Giappone) come prova che non accetta le critiche [25:36], [05:24] (accuse su episodi passati, non verificate in questa sede).
 - Prezzi del menu letti sullo schermo: Menu Ciccio €18.90, patatine normali €3.90, nuggets circa €10.90 [20:16].
-- Gianmaria mostra che Giulia ha lasciato un commento sarcastico sotto la reaction di Nanni, del tipo "il paguro si è offeso per il mio atteggiamento verso i paguri" [45:45].
+- Gianmaria mostra che Giulia ha lasciato un commento sarcastico sotto la reaction di Nanni: "il paguro non se l'è presa per la recensione in sé, ma per l'atteggiamento sotto i social che io ho avuto nei confronti dei paguri" [45:45].
 - La chat sostiene che Nanni, che ha lavorato per anni nella ristorazione, ha "smentito" la maggior parte delle dichiarazioni di Ciccio [1:12:10]–[1:13:12] (affermazione riferita).
 
 ## Persone ed entità

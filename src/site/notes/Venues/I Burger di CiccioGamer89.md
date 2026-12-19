@@ -4,7 +4,7 @@
 
 # I Burger di CiccioGamer89
 
-Hamburgheria in **Via Massaciuccoli 50, Roma** (Quartiere Trieste). Gestita da [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]] (registro: unità aperta il 29 maggio 2025; apertura al pubblico il 15 giu 2025). Volto: [[People/CiccioGamer89\|CiccioGamer89]].
+Hamburgheria in **Via Massaciuccoli 48/50, Roma** (Quartiere Trieste). Gestita da [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]] (registro: unità aperta il 29 maggio 2025; apertura al pubblico il 15 giu 2025). Volto: [[People/CiccioGamer89\|CiccioGamer89]].
 
 ## Recensioni e visite
 - [[People/Giulia Crossbow\|Giulia Crossbow]] + [[People/Kodomo\|Kodomo]] — video 01 (critica)

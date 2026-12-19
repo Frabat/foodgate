@@ -4,14 +4,14 @@
 
 # RISPONDO PER L'ULTIMA VOLTA a Secondo Luca FINE DELLA POLEMICA
 
-- **Canale:** DBG Archives → [[People/DBG\|DBG]]
+- **Canale:** DBG Archives → [[People/DBG Lelex\|DBG Lelex]]
 - **URL:** https://www.youtube.com/watch?v=K2rCO-icanQ
 - **Durata:** 2:01:51
 - **Posizione nella playlist:** 26 / 34
 - **Trascrizione:** [[Sources/Transcripts/26 Transcript - RISPONDO PER L'ULTIMA VOLTA a Secondo Luca FINE DELLA POLEMICA\|26 Transcript - RISPONDO PER L'ULTIMA VOLTA a Secondo Luca FINE DELLA POLEMICA]]
 
 ## Sintesi
-Una **reaction in diretta** di circa 2h02m archiviata su DBG Archives. [[People/DBG\|DBG]] ("Lele") guarda un episodio del podcast [[People/Senza Luci\|Senza Luci]] uscito circa sei ore prima, in cui gli host di Senza Luci (Delly/Deli, Pantano, Canella, con altri) hanno intervistato [[People/Secondo Luca\|Secondo Luca]] dopo lo scoppio del caso legato al suo video di accuse contro DBG. DBG dice di aver rifiutato di partecipare alla precedente diretta di [[People/Flame\|Flame]] con Luca (vedi video 22) perché non riteneva possibile un confronto equo, e che Delly lo aveva avvisato in anticipo che Senza Luci lo avrebbe difeso. Spera in delle scuse, ma soprattutto vuole sapere se Luca ha ripensato alla sua collaborazione con [[People/Vittorio Gucci\|Vittorio Gucci]].
+Una **reaction in diretta** di circa 2h02m archiviata su DBG Archives. [[People/DBG Lelex\|DBG Lelex]] ("Lele") guarda un episodio del podcast [[People/Senza Luci\|Senza Luci]] uscito circa sei ore prima, in cui gli host di Senza Luci (Delly/Deli, Pantano, Canella, con altri) hanno intervistato [[People/Secondo Luca\|Secondo Luca]] dopo lo scoppio del caso legato al suo video di accuse contro DBG. DBG dice di aver rifiutato di partecipare alla precedente diretta di [[People/Flame\|Flame]] con Luca (vedi video 22) perché non riteneva possibile un confronto equo, e che Delly lo aveva avvisato in anticipo che Senza Luci lo avrebbe difeso. Spera in delle scuse, ma soprattutto vuole sapere se Luca ha ripensato alla sua collaborazione con [[People/Vittorio Gucci\|Vittorio Gucci]].
 
 Nell'intervista a Senza Luci, Luca dice di aver reso privato il suo Instagram e di aver cancellato TikTok (compresi video da 1,5M di visualizzazioni), e di essere stato insultato per strada a Milano. Ammette di non essere stato del tutto libero durante le riprese all'agriturismo [[Venues/Melo Rosso\|Melo Rosso]] con Gucci, dice che i prodotti di stagione nei campi non corrispondevano a quanto servito, e che Gucci in seguito ha rimosso il tag di collaborazione dal video su Instagram e YouTube. Luca ammette inoltre che Gucci gli aveva chiesto di inserire nel menu di Gucci un panino in co-branding. Delly dice che la collaborazione con Gucci è stata un errore di branding, che ha tradito la promessa di Luca di essere uno "chef fuori dal gioco degli influencer", e che è arrivata nel momento sbagliato. Luca concede che rifarebbe il format, ma in un posto scelto da lui.
 
@@ -22,7 +22,7 @@ Gli host spingono Luca a scusarsi con DBG per la battuta sulla "finestra". Si sc
 - Luca (clip di Senza Luci) dice di aver reso privato Instagram e cancellato TikTok, compreso un video da 1,5M di visualizzazioni, a causa degli insulti quotidiani [04:13]–[07:21].
 - Luca dice che Gucci lo ha contattato per primo, ha insistito ripetutamente per collaborare e ha perfino chiesto di inserire un panino congiunto nel menu di Gucci; Luca ora pensa che Gucci volesse "le chiavi di YouTube" (il pubblico dei contenuti lunghi) [25:15]–[28:26].
 - Luca dice che Gucci ha rimosso il tag di collaborazione dal video su [[Venues/Melo Rosso\|Melo Rosso]] su Instagram e YouTube dopo le polemiche, e il giorno dopo lo ha chiamato dicendo "stiamo andando fortissimo", anche se era il video meno visto di Luca [26:18]–[30:36].
-- Luca ammette di "non essere stato libero di dire quello che volevo" durante le riprese a Melo Rosso: Gucci gli stava addosso ogni volta che Luca parlava, e "quello che c'era nei campi non era quello che c'era nel piatto" [33:43]–[35:49].
+- Luca ammette, a proposito delle riprese a Melo Rosso, "Non ero libero di fare dire quello che volevo": Gucci gli stava addosso ogni volta che Luca parlava, e "quello che c'era nei campi non era quello che c'era nel piatto" [33:43]–[35:49].
 - Luca dice di non aver pagato di persona a Melo Rosso; c'era un evento più grande (circa 40 persone), e "suppone" che sia stato pagato. Delly dice che, se era un omaggio, andava dichiarato [1:24:21]–[1:26:31].
 - Luca dice di pubblicare ogni giovedì e domenica; il video su Gucci è uscito di domenica, e la sua risposta il giovedì successivo [24:13].
 - Luca dice di essere stato insultato per strada a Milano, e attribuisce alcuni messaggi alla community di DBG; DBG rifiuta ogni responsabilità [1:02:18]–[1:04:24].
@@ -32,7 +32,7 @@ Gli host spingono Luca a scusarsi con DBG per la battuta sulla "finestra". Si sc
 - Delly dice che l'inchiesta di Senza Luci ha messo la deontologia del gruppo di Gucci "fortemente in crisi" [1:23:18].
 
 ## Persone ed entità
-- [[People/DBG\|DBG]] – streamer che commenta; bersaglio delle precedenti accuse di Luca.
+- [[People/DBG Lelex\|DBG Lelex]] – streamer che commenta; bersaglio delle precedenti accuse di Luca.
 - [[People/Senza Luci\|Senza Luci]] – podcast che intervista Luca (Delly, Pantano, Canella, Pancio).
 - [[People/Secondo Luca\|Secondo Luca]] – ospite; si scusa in parte, riflette sulla collaborazione con Gucci.
 - [[People/Vittorio Gucci\|Vittorio Gucci]] – detto aver fatto pressioni su Luca e poi rimosso il tag di collaborazione.

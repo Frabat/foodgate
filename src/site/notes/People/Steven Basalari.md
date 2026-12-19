@@ -4,6 +4,7 @@
 
 # Steven Basalari
 
+![steven-basalari.jpeg\|200](/img/user/Assets/people/steven-basalari.jpeg)
 ## Biografia
 Imprenditore a cui viene attribuita l'idea di [[Venues/Con Mollica o Senza\|Con Mollica o Senza]] e, secondo le sue stesse affermazioni, socio di [[Venues/Gelateria Olimpo\|Gelateria Olimpo]].
 

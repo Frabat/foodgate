@@ -4,6 +4,7 @@
 
 # Stefano Corti
 
+![stefano-corti.jpeg\|200](/img/user/Assets/people/stefano-corti.jpeg)
 ## Biografia
 Personaggio televisivo. Secondo il video 18 (affermazioni) è socio di [[Venues/Gelateria Olimpo\|Gelateria Olimpo]] con [[People/Steven Basalari\|Steven Basalari]] e cliente di [[Companies/21 Agency\|21 Agency]].
 

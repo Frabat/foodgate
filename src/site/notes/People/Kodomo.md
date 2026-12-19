@@ -4,6 +4,7 @@
 
 # Kodomo
 
+![[kodomo.jpg \| 200]]
 ## Biografia
 Content creator che ha accompagnato [[People/Giulia Crossbow\|Giulia Crossbow]] nella sua prima recensione di [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]].
 

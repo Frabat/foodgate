@@ -36,7 +36,7 @@ Matteini, Flame e i conduttori discutono poi di esposizione pubblica contro vie 
 - Flame accenna a un collegamento simile a 21 Agency tra Italy Food Porn e una nuova apertura di tipo Space Patty a Catania. I conduttori anticipano per la seconda stagione un collegamento tra Italy Food Porn e [[Venues/Kebhouze\|Kebhouze]] `[1:15:14]`–`[1:17:26]`.
 - Flame afferma che un forno (Forno Ceralli) ha pubblicato un "diss" della recensione per lo più positiva di [[People/Giulia Crossbow\|Giulia Crossbow]], e che è stato ripostato da Riccardo Dose e [[People/CiccioGamer89\|CiccioGamer89]]. Il repost non è stato trovato in diretta. Flame dice che il forno è seguito da una piccola "N agency" `[1:18:32]`–`[1:23:55]`.
 - Flame dice di essere stato "l'unico denunciato da Ciccio" `[1:26:02]`.
-- I conduttori riconoscono i contributi di [[People/DBG\|DBG]] e [[People/Arkanight\|Arkanight]] e menzionano la visita di [[People/Ciccios\|Ciccios]] a CiccioGamer89, che sarà mostrata in una puntata successiva `[1:16:18]`, `[1:26:02]`.
+- I conduttori riconoscono i contributi di [[People/DBG Lelex\|DBG Lelex]] e [[People/Arkanight\|Arkanight]] e menzionano la visita di [[People/Ciccios\|Ciccios]] a CiccioGamer89, che sarà mostrata in una puntata successiva `[1:16:18]`, `[1:26:02]`.
 
 ## Persone ed entità
 - [[People/Senza Luci\|Senza Luci]]: canale ospitante; live finale della stagione 1.
@@ -54,7 +54,7 @@ Matteini, Flame e i conduttori discutono poi di esposizione pubblica contro vie 
 - [[People/Giulia Crossbow\|Giulia Crossbow]]: bersaglio del "diss" del forno.
 - [[People/CiccioGamer89\|CiccioGamer89]]: presunto repost del diss; avrebbe denunciato Flame.
 - [[People/Ciccios\|Ciccios]]: ha visitato CiccioGamer89 (anticipato).
-- [[People/DBG\|DBG]] / [[People/Arkanight\|Arkanight]]: riconosciuti come collaboratori della stagione 1.
+- [[People/DBG Lelex\|DBG Lelex]] / [[People/Arkanight\|Arkanight]]: riconosciuti come collaboratori della stagione 1.
 - [[People/Il Masseo\|Il Masseo]]: richiamato tramite un tormentone citato `[06:18]`.
 
 ## Citazioni rilevanti

@@ -4,6 +4,7 @@
 
 # Nicolas Zappella
 
+![nicolas-zappella.jpeg\|200](/img/user/Assets/people/nicolas-zappella.jpeg)
 ## Biografia
 Giovane imprenditore e fondatore di [[Companies/21 Agency\|21 Agency]], agenzia di marketing e talent. Secondo il registro detiene il 33% di [[Companies/DND S.r.l.\|DND S.r.l.]] ([[Venues/Space Patty\|Space Patty]]).
 

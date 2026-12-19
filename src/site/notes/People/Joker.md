@@ -4,6 +4,7 @@
 
 # Joker
 
+![j0kerone.jpg](/img/user/Assets/people/j0kerone.jpg)
 ## Biografia
 Simone Alessandrini, YouTuber e fratello di [[People/CiccioGamer89\|CiccioGamer89]]. Il burger "Casereccio" del ristorante prende il nome da lui.
 

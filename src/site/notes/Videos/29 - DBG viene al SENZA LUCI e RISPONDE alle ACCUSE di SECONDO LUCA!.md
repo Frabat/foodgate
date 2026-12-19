@@ -11,7 +11,7 @@
 - **Trascrizione:** [[Sources/Transcripts/29 Transcript - DBG viene al SENZA LUCI e RISPONDE alle ACCUSE di SECONDO LUCA!\|29 Transcript - DBG viene al SENZA LUCI e RISPONDE alle ACCUSE di SECONDO LUCA!]]
 
 ## Sintesi
-Un episodio podcast di circa 40 minuti di [[People/Senza Luci\|Senza Luci]] (host tra cui Andre/Andrea, Pantano, Canella, il "direttore" Manu/Emanuele e Spadone), con [[People/DBG\|DBG]] ("Lele") come ospite tramite il suo avatar VTuber. Si apre con una clip d'intro canzonatoria di [[People/Vittorio Gucci\|Vittorio Gucci]] che dice di aver "cambiato le regole del game" dello street food italiano un anno fa, e anticipa uno speciale di Senza Luci su Gucci il giorno dopo.
+Un episodio podcast di circa 40 minuti di [[People/Senza Luci\|Senza Luci]] (host tra cui Andre/Andrea, Pantano, Canella, il "direttore" Manu/Emanuele e Spadone), con [[People/DBG Lelex\|DBG Lelex]] ("Lele") come ospite tramite il suo avatar VTuber. Si apre con una clip d'intro canzonatoria di [[People/Vittorio Gucci\|Vittorio Gucci]] che dice di aver "cambiato le regole del game" dello street food italiano un anno fa, e anticipa uno speciale di Senza Luci su Gucci il giorno dopo.
 
 L'argomento principale è un nuovo round della faida DBG contro [[People/Secondo Luca\|Secondo Luca]]. Luca aveva pubblicato un video di recensione del locale di burger appena aperto da Giovanni Fois, in cui Fois, telefonandogli in favore di camera, gli diceva di pagare o no come preferiva ("io pago sempre"). DBG ha reagito, chiedendosi se un creator riconosciuto possa dare un test "valido". Luca ha poi pubblicato delle storie Instagram (DBG ne conta circa 15) taggando DBG e condividendo il messaggio di un follower che definiva la reazione di DBG molestia e bullismo, con un saluto per il Lunedì dell'Angelo. DBG legge la sua storia di risposta: un mese prima Luca lo aveva accusato di istigare al suicidio; DBG dice di aver solo scherzato sulla battuta della "finestra", di avere un avvocato a disposizione ma di non voler denunciare, e chiede a Luca di lasciarlo lavorare nell'ambito del diritto di critica.
 
@@ -32,7 +32,7 @@ Gli host sono solidali con entrambe le parti. Descrivono Luca come inesperto del
 
 ## Persone ed entità
 - [[People/Senza Luci\|Senza Luci]] – podcast che ospita l'episodio (Andre, Pantano, Canella, Manu, Spadone).
-- [[People/DBG\|DBG]] – ospite ("Lele"), streamer di commento VTuber.
+- [[People/DBG Lelex\|DBG Lelex]] – ospite ("Lele"), streamer di commento VTuber.
 - [[People/Secondo Luca\|Secondo Luca]] – assente; si discutono le sue storie Instagram contro DBG.
 - [[People/Vittorio Gucci\|Vittorio Gucci]] – clip d'intro canzonatoria; annunciato uno speciale su di lui.
 - [[People/Franchino Er Criminale\|Franchino Er Criminale]] – visto come alleato di DBG; ha bloccato Luca.

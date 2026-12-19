@@ -39,23 +39,23 @@ Quaderno di ricerca sulla vicenda dei food influencer italiani del 2025–2026, 
 | 09 | [[Videos/09 - PROVIAMO PER LA PRIMISSIMA VOLTA IL FASTFOOD DI CICCIOGAMER - ODDIO SIAMO RIMASTI VERAMENT\|PROVIAMO PER LA PRIMISSIMA VOLTA IL FASTFOOD DI CICCIOGAMER ]] | [[People/Riccardo Dose\|Riccardo Dose]] |
 | 10 | [[Videos/10 - Habibi ha fatto il bullo TUTTA LA VERITA'\|Habibi ha fatto il bullo TUTTA LA VERITA']] | [[People/Secondo Luca\|Secondo Luca]] |
 | 11 | [[Videos/11 - DOSE E DADDA nella mia Hamburgeria! ora parte la Denuncia!\|DOSE E DADDA nella mia Hamburgeria! ora parte la Denuncia!]] | [[People/CiccioGamer89\|CiccioGamer89]] |
-| 12 | [[Videos/12 - Secondo Luca SVELA TUTTA LA VERITÀ su Habibi e CRITICA Franchino, NON HA CAPITO IL SUO ERR\|Secondo Luca SVELA TUTTA LA VERITÀ su Habibi e CRITICA Franc]] | [[People/DBG\|DBG]] |
+| 12 | [[Videos/12 - Secondo Luca SVELA TUTTA LA VERITÀ su Habibi e CRITICA Franchino, NON HA CAPITO IL SUO ERR\|Secondo Luca SVELA TUTTA LA VERITÀ su Habibi e CRITICA Franc]] | [[People/DBG Lelex\|DBG Lelex]] |
 | 13 | [[Videos/13 - VITTORIO GUCCI distrugge CICCIOGAMER89 e difende DOSE e DADDA ESCLUSIVA\|VITTORIO GUCCI distrugge CICCIOGAMER89 e difende DOSE e DADD]] | [[People/Senza Luci\|Senza Luci]] |
-| 14 | [[Videos/14 - TUTTO ARCHITETTATO Secondo Luca TESTA Vittorio Gucci, MA C'è un SEGRETO\|TUTTO ARCHITETTATO Secondo Luca TESTA Vittorio Gucci, MA C'è]] | [[People/DBG\|DBG]] |
+| 14 | [[Videos/14 - TUTTO ARCHITETTATO Secondo Luca TESTA Vittorio Gucci, MA C'è un SEGRETO\|TUTTO ARCHITETTATO Secondo Luca TESTA Vittorio Gucci, MA C'è]] | [[People/DBG Lelex\|DBG Lelex]] |
 | 15 | [[Videos/15 - VITTORIO GUCCI e HABIBI cacciati da FRANCHINO! Noi sappiamo LA VERITÀ!!!\|VITTORIO GUCCI e HABIBI cacciati da FRANCHINO! Noi sappiamo ]] | [[People/Senza Luci\|Senza Luci]] |
 | 16 | [[Videos/16 - HO TENUTO SEGRETA QUESTA COSA PER MOLTO TEMPO (VI CHIEDO SCUSA) - SONO PROPRIETARIO DI TRE\|HO TENUTO SEGRETA QUESTA COSA PER MOLTO TEMPO (VI CHIEDO SCU]] | [[People/Riccardo Dose\|Riccardo Dose]] |
 | 17 | [[Videos/17 - INTERVISTA ESCLUSIVA a RICCARDO DOSE su SPACE PATTY e 21 Agency\|INTERVISTA ESCLUSIVA a RICCARDO DOSE su SPACE PATTY e 21 Age]] | [[People/Senza Luci\|Senza Luci]] |
 | 18 | [[Videos/18 - LA 21 AGENCY di RICCARDO DOSE esiste davvero Con Il Mori e Charlotte Matteini\|LA 21 AGENCY di RICCARDO DOSE esiste davvero Con Il Mori e C]] | [[People/Senza Luci\|Senza Luci]] |
 | 19 | [[Videos/19 - FLAME vs HABIBI BANDITO BURRITO vs ILKINGOBIZ GRAN FINALE STAGIONE 1\|FLAME vs HABIBI BANDITO BURRITO vs ILKINGOBIZ GRAN FINALE ST]] | [[People/Senza Luci\|Senza Luci]] |
-| 20 | [[Videos/20 - Franchino OSPITE IN LIVE per COMMENTARE il Video PROBLEMATICO di Secondo Luca e Vittorio G\|Franchino OSPITE IN LIVE per COMMENTARE il Video PROBLEMATIC]] | [[People/DBG\|DBG]] |
-| 21 | [[Videos/21 - TUTTE LE BUGIE DI SECONDO LUCA\|TUTTE LE BUGIE DI SECONDO LUCA]] | [[People/DBG\|DBG]] |
+| 20 | [[Videos/20 - Franchino OSPITE IN LIVE per COMMENTARE il Video PROBLEMATICO di Secondo Luca e Vittorio G\|Franchino OSPITE IN LIVE per COMMENTARE il Video PROBLEMATIC]] | [[People/DBG Lelex\|DBG Lelex]] |
+| 21 | [[Videos/21 - TUTTE LE BUGIE DI SECONDO LUCA\|TUTTE LE BUGIE DI SECONDO LUCA]] | [[People/DBG Lelex\|DBG Lelex]] |
 | 22 | [[Videos/22 - Secondo Luca VS Franchino Er Criminale Entrano in LIVE per BLASTARSI e RISPONDERE alle ACC\|Secondo Luca VS Franchino Er Criminale Entrano in LIVE per B]] | [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]] |
-| 23 | [[Videos/23 - SMONTO TUTTE LE BUGIE di Secondo Luca e LE ACCUSE GRAVI Che mi Ha Rivolto! - VIDEO COMPLET\|SMONTO TUTTE LE BUGIE di Secondo Luca e LE ACCUSE GRAVI Che ]] | [[People/DBG\|DBG]] |
+| 23 | [[Videos/23 - SMONTO TUTTE LE BUGIE di Secondo Luca e LE ACCUSE GRAVI Che mi Ha Rivolto! - VIDEO COMPLET\|SMONTO TUTTE LE BUGIE di Secondo Luca e LE ACCUSE GRAVI Che ]] | [[People/DBG Lelex\|DBG Lelex]] |
 | 24 | [[Videos/24 - LO SPACE PATTY DI DOSE & DADDA\|LO SPACE PATTY DI DOSE & DADDA]] | [[People/Arkanight\|Arkanight]] |
 | 25 | [[Videos/25 - FRANCHINO - IL MONDO DEL FOOD Ospite a @Arkanight\|FRANCHINO - IL MONDO DEL FOOD Ospite a @Arkanight]] | [[People/Arkanight\|Arkanight]] |
-| 26 | [[Videos/26 - RISPONDO PER L'ULTIMA VOLTA a Secondo Luca FINE DELLA POLEMICA\|RISPONDO PER L'ULTIMA VOLTA a Secondo Luca FINE DELLA POLEMI]] | [[People/DBG\|DBG]] |
+| 26 | [[Videos/26 - RISPONDO PER L'ULTIMA VOLTA a Secondo Luca FINE DELLA POLEMICA\|RISPONDO PER L'ULTIMA VOLTA a Secondo Luca FINE DELLA POLEMI]] | [[People/DBG Lelex\|DBG Lelex]] |
 | 27 | [[Videos/27 - Riccardo Dose in Live per RISPONDERE agli SCANDALI Space Patty, 21 Agency, Giulia e Franch\|Riccardo Dose in Live per RISPONDERE agli SCANDALI Space Pat]] | [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]] |
-| 28 | [[Videos/28 - Dose e Dadda RECENSISCONO Vittorio Gucci ABBIAMO UN PROBLEMA, Anzi 21\|Dose e Dadda RECENSISCONO Vittorio Gucci ABBIAMO UN PROBLEMA]] | [[People/DBG\|DBG]] |
+| 28 | [[Videos/28 - Dose e Dadda RECENSISCONO Vittorio Gucci ABBIAMO UN PROBLEMA, Anzi 21\|Dose e Dadda RECENSISCONO Vittorio Gucci ABBIAMO UN PROBLEMA]] | [[People/DBG Lelex\|DBG Lelex]] |
 | 29 | [[Videos/29 - DBG viene al SENZA LUCI e RISPONDE alle ACCUSE di SECONDO LUCA!\|DBG viene al SENZA LUCI e RISPONDE alle ACCUSE di SECONDO LU]] | [[People/Senza Luci\|Senza Luci]] |
 | 30 | [[Videos/30 - IL Senza Luci vola da CICCIOGAMER89 per provare i PANINI il dietro le quinte\|IL Senza Luci vola da CICCIOGAMER89 per provare i PANINI il ]] | [[People/Senza Luci\|Senza Luci]] |
 | 31 | [[Videos/31 - CICCIOGAMER89 ecco la recensione DEFINITIVA del Senza Luci VLOG\|CICCIOGAMER89 ecco la recensione DEFINITIVA del Senza Luci V]] | [[People/Senza Luci\|Senza Luci]] |
