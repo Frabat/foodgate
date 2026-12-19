@@ -4,8 +4,7 @@
 
 # Arkanight
 
-![[[[arkanight.jpg\|[[arkanight.jpg]]|200]]
-
+![arkanight.jpg\|300](/img/user/Assets/people/arkanight.jpg)
 ## Biografia
 Canale YouTube ("Arkanight Remake") gestito da tre conduttori: Livio, content creator di lungo corso; Meliador, campione del mondo di Warhammer e Confrontation; e Maggi, personal trainer (descrizione del canale). Ha trattato [[Venues/Space Patty\|Space Patty]] e intervistato [[People/Franchino Er Criminale\|Franchino Er Criminale]].
 

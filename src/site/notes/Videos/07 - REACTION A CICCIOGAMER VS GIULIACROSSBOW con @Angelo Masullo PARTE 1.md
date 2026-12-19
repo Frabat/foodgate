@@ -4,14 +4,14 @@
 
 # REACTION A CICCIOGAMER VS GIULIACROSSBOW con @Angelo Masullo  PARTE 1
 
-- **Canale:** [[People/CavernaRewinD\|CavernaRewinD]]
+- **Canale:** [[People/Caverna DI Platone\|Caverna DI Platone]]
 - **URL:** https://www.youtube.com/watch?v=KWbuyf8PIEk
 - **Durata:** 1:17:17
 - **Posizione nella playlist:** 7 / 34
 - **Trascrizione:** [[Sources/Transcripts/07 Transcript - REACTION A CICCIOGAMER VS GIULIACROSSBOW con @Angelo Masullo PARTE 1\|07 Transcript - REACTION A CICCIOGAMER VS GIULIACROSSBOW con @Angelo Masullo PARTE 1]]
 
 ## Sintesi
-Parte 1 di una reaction sul canale di [[People/CavernaRewinD\|CavernaRewinD]]. Il conduttore Domenico ("Cave"), creator nerd/anime di Napoli, guarda la reaction arrabbiata di [[People/CiccioGamer89\|CiccioGamer89]] a [[People/Giulia Crossbow\|Giulia Crossbow]] (video 02) insieme ad [[People/Angelo Masullo\|Angelo Masullo]]; intervengono anche un produttore, Gianmaria, e un altro amico. Il tono è per lo più di battute comiche, con gag ricorrenti (Dragon Ball "Vegito/Vegeku", il calcio del Napoli, Ciccio come "alpino"), inframmezzate da commenti veri e propri. Datano la registrazione a circa il 5 luglio, "15 giorni" dopo la visita di Giulia del 20 giugno.
+Parte 1 di una reaction sul canale di [[People/Caverna DI Platone\|Caverna DI Platone]]. Il conduttore Domenico ("Cave"), creator nerd/anime di Napoli, guarda la reaction arrabbiata di [[People/CiccioGamer89\|CiccioGamer89]] a [[People/Giulia Crossbow\|Giulia Crossbow]] (video 02) insieme ad [[People/Angelo Masullo\|Angelo Masullo]]; intervengono anche un produttore, Gianmaria, e un altro amico. Il tono è per lo più di battute comiche, con gag ricorrenti (Dragon Ball "Vegito/Vegeku", il calcio del Napoli, Ciccio come "alpino"), inframmezzate da commenti veri e propri. Datano la registrazione a circa il 5 luglio, "15 giorni" dopo la visita di Giulia del 20 giugno.
 
 I conduttori deridono l'insistenza di Ciccio sul fatto che il suo problema sia l'atteggiamento di Giulia sui social e non la recensione. Fanno notare che lo dice "una volta" e poi attacca comunque la recensione, e leggono la sua risposta sull'"asciugare le lacrime" come una battuta innocua. Tuttavia Domenico è d'accordo con Ciccio su due punti. Usando un'analogia con Dragon Ball, sostiene che un recensore professionista di cibo dovrebbe saper distinguere il guanciale dal bacon. È anche d'accordo sul fatto che problemi come l'hamburger vegano mezzo surgelato vadano segnalati al personale sul momento, e definisce "senza palle" i food blogger che restano in silenzio nel locale. L'altro conduttore è più critico verso Ciccio. Nota che il tabellone del menu dice "bacon croccante", dice che i menu dovrebbero segnalare i prodotti surgelati, trova €18.90 per un menu "assai", ed elenca le passate polemiche di Ciccio (supercar, i suoi commenti sui guadagni, il comportamento durante un viaggio in Giappone) come prova che Ciccio non accetta davvero le critiche.
 
@@ -29,7 +29,7 @@ Fanno riferimento anche ad altre reaction: Gianmaria mostra un commento sarcasti
 - La chat sostiene che Nanni, che ha lavorato per anni nella ristorazione, ha "smentito" la maggior parte delle dichiarazioni di Ciccio [1:12:10]–[1:13:12] (affermazione riferita).
 
 ## Persone ed entità
-- [[People/CavernaRewinD\|CavernaRewinD]]: canale ospitante (Domenico, "Cave").
+- [[People/Caverna DI Platone\|Caverna DI Platone]]: canale ospitante (Domenico, "Cave").
 - [[People/Angelo Masullo\|Angelo Masullo]]: co-conduttore.
 - [[People/CiccioGamer89\|CiccioGamer89]]: oggetto della reaction (video 02 riprodotto).
 - [[People/Giulia Crossbow\|Giulia Crossbow]]: oggetto dell'attacco di Ciccio; i conduttori ne difendono per lo più il tono.

@@ -4,7 +4,7 @@
 
 # Vittorio Gucci
 
-![[vittorio-gucci.jpg \|200]]
+![vittorio-gucci.jpg\|200](/img/user/Assets/people/vittorio-gucci.jpg)
 ## Biografia
 Panino-maker e personaggio televisivo, in passato nel programma "Il Panino Perfetto" di Food Network. Gestisce [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] in Viale Bligny a Milano ed è cliente di [[Companies/21 Agency\|21 Agency]].
 

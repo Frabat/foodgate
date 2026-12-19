@@ -4,7 +4,8 @@
 
 # Habibi
 
-![[habibi.jpeg \|200]]
+![habibi.jpeg\|200](/img/user/Assets/people/habibi.jpeg)
+
 ## Biografia
 Ristoratore di shawarma e kebab nell'area milanese (San Donato Milanese), in cucina dal 1999. I suoi social sono gestiti da [[People/NAS\|NAS]]. È diventato una figura ricorrente nella vicenda per le dispute con [[People/Franchino Er Criminale\|Franchino Er Criminale]] e [[People/Flame\|Flame]].
 

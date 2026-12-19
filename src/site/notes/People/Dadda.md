@@ -4,7 +4,7 @@
 
 # Dadda
 
-![[dadda.jpeg \|200]]
+![dadda.jpeg\|200](/img/user/Assets/people/dadda.jpeg)
 ## Biografia
 Daniel D'Addetta, YouTuber e socio creativo di lunga data di [[People/Riccardo Dose\|Riccardo Dose]]. Ha cofondato [[Venues/Space Patty\|Space Patty]] e detiene il 33% di [[Companies/DND S.r.l.\|DND S.r.l.]] (registro).
 

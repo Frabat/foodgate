@@ -34,7 +34,7 @@ Quaderno di ricerca sulla vicenda dei food influencer italiani del 2025–2026, 
 | 04 | [[Videos/04 - CiccioGamer89 BLASTA GiuliaCrossbow MAI VISTO COSÌ ARRABBIATO NONè il Cerbero Podcast 109\|CiccioGamer89 BLASTA GiuliaCrossbow MAI VISTO COSÌ ARRABBIAT]] | [[People/NONè il Cerbero Podcast\|NONè il Cerbero Podcast]] |
 | 05 | [[Videos/05 - I PANINI da DIECI di CICCIOGAMES\|I PANINI da DIECI di CICCIOGAMES]] | [[People/Franchino Er Criminale\|Franchino Er Criminale]] |
 | 06 | [[Videos/06 - REAGIAMO A I PANINI da DIECI di CICCIOGAMES DI FRANCHINO Reaction con Dario Moccia\|REAGIAMO A I PANINI da DIECI di CICCIOGAMES DI FRANCHINO Rea]] | [[People/Dario Moccia\|Dario Moccia]] |
-| 07 | [[Videos/07 - REACTION A CICCIOGAMER VS GIULIACROSSBOW con @Angelo Masullo PARTE 1\|REACTION A CICCIOGAMER VS GIULIACROSSBOW con @Angelo Masullo]] | [[People/CavernaRewinD\|CavernaRewinD]] |
+| 07 | [[Videos/07 - REACTION A CICCIOGAMER VS GIULIACROSSBOW con @Angelo Masullo PARTE 1\|REACTION A CICCIOGAMER VS GIULIACROSSBOW con @Angelo Masullo]] | [[People/Caverna DI Platone\|Caverna DI Platone]] |
 | 08 | [[Videos/08 - Faccia a faccia con Habibi, mi stava aspettando ma\|Faccia a faccia con Habibi, mi stava aspettando ma]] | [[People/Secondo Luca\|Secondo Luca]] |
 | 09 | [[Videos/09 - PROVIAMO PER LA PRIMISSIMA VOLTA IL FASTFOOD DI CICCIOGAMER - ODDIO SIAMO RIMASTI VERAMENT\|PROVIAMO PER LA PRIMISSIMA VOLTA IL FASTFOOD DI CICCIOGAMER ]] | [[People/Riccardo Dose\|Riccardo Dose]] |
 | 10 | [[Videos/10 - Habibi ha fatto il bullo TUTTA LA VERITA'\|Habibi ha fatto il bullo TUTTA LA VERITA']] | [[People/Secondo Luca\|Secondo Luca]] |
