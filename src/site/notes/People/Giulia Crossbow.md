@@ -4,6 +4,11 @@
 
 # Giulia Crossbow
 
+![giulia-crossbow.jpg\|200](/img/user/Assets/people/giulia-crossbow.jpg)
+
+## Bio
+Rome-based food creator and one of the best-known in Italy, known for an ironic style. Her review of [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] with [[People/Kodomo\|Kodomo]] started the [[Topics/Food Gate\|Food Gate]].
+
 Roman food creator, one of the best-known in Italy. Her review of [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] with [[People/Kodomo\|Kodomo]] (video 01) started [[Topics/Food Gate\|Food Gate]]: criticism of bread, cooking, non-crispy bacon.
 
 - Target of Ciccio's angry reaction (videos 03, 04, 07).

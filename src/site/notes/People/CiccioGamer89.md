@@ -4,6 +4,11 @@
 
 # CiccioGamer89
 
+![cicciogamer89.jpg\|200](/img/user/Assets/people/cicciogamer89.jpg)
+
+## Bio
+Mirko Alessandrini, one of Italy's longest-running YouTubers. His channel mixes gaming, cooking and personal content. He is the public face of [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] in Rome, which opened in June 2025 and became the starting point of the [[Topics/Food Gate\|Food Gate]].
+
 Mirko Alessandrini, one of Italy's longest-running gaming YouTubers (since early 2010s). Side channel: CiccioReaction89. Face of [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] (Rome, opened 15 Jun 2025).
 
 ## Business

@@ -4,6 +4,9 @@
 
 # Habibi
 
+## Bio
+Shawarma and kebab restaurateur in the Milan area (San Donato Milanese), cooking since 1999. His social media are run by [[People/NAS\|NAS]]. He became a recurring figure in the saga through disputes with [[People/Franchino Er Criminale\|Franchino Er Criminale]] and [[People/Flame\|Flame]].
+
 Shawarma/kebab restaurateur in the Milan area (San Donato Milanese per video 32), cooking since 1999, imports Middle-Eastern ingredients (video 08).
 
 - Social media run by [[People/NAS\|NAS]]; linked to [[Companies/21 Agency\|21 Agency]] (videos 15, 19, 33).

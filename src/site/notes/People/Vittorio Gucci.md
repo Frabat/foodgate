@@ -4,6 +4,9 @@
 
 # Vittorio Gucci
 
+## Bio
+Sandwich maker and TV personality, formerly of Food Network's "Il Panino Perfetto". He runs [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] on Viale Bligny in Milan and is a client of [[Companies/21 Agency\|21 Agency]].
+
 Sandwich maker / creator, ex Food Network "Il Panino Perfetto". Legal name very likely **Vito Plescia** (registry birth data matches the transcripts) → owns 90% of [[Companies/V.G. Food Image S.r.l.\|V.G. Food Image S.r.l.]].
 
 ## Business

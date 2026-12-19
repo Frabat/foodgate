@@ -4,4 +4,7 @@
 
 # Flame
 
+## Bio
+Content creator who faced [[People/Habibi\|Habibi]] in [[People/Senza Luci\|Senza Luci]]'s season-one finale (video 19).
+
 Faced [[People/Habibi\|Habibi]] at [[People/Senza Luci\|Senza Luci]] season finale (video 19).

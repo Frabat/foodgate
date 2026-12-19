@@ -4,6 +4,11 @@
 
 # Secondo Luca
 
+![secondo-luca.jpg\|200](/img/user/Assets/people/secondo-luca.jpg)
+
+## Bio
+Luca De Martino, restaurateur and chef with about twenty years' experience. He describes his channel as honest food reviews where judgement "can't be bought". He runs [[Venues/Pro Kitchen\|Pro Kitchen]] and had a long feud with [[People/Franchino Er Criminale\|Franchino Er Criminale]] and [[People/DBG\|DBG]].
+
 Luca De Martino, chef/consultant/creator; business [[Venues/Pro Kitchen\|Pro Kitchen]] (private dinners, catering, consulting).
 
 - Face-to-face with [[People/Habibi\|Habibi]] (video 08), "Habibi ha fatto il bullo?" (video 10).

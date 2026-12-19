@@ -4,6 +4,11 @@
 
 # Franchino Er Criminale
 
+![franchino-er-criminale.jpg\|200](/img/user/Assets/people/franchino-er-criminale.jpg)
+
+## Bio
+Roman street-food reviewer and creator (legal name Alessandro Bologna, per video 34), registered with AGCOM as a video producer. He also runs [[Venues/Franchino's trattoria\|Franchino's trattoria]] in Turin. His July 2025 review of CiccioGamer89's burgers led to a public legal threat and to long feuds with [[People/Secondo Luca\|Secondo Luca]] and [[People/Vittorio Gucci\|Vittorio Gucci]].
+
 Roman street-food reviewer (legal name Alessandro Bologna, per video 34). Owns [[Venues/Franchino's trattoria\|Franchino's trattoria]] in Turin — self-declared S.r.l. with 12 staff where he's majority partner (video 20).
 
 ## Role in the saga

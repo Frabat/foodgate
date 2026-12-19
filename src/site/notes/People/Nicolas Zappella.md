@@ -4,6 +4,9 @@
 
 # Nicolas Zappella
 
+## Bio
+Young entrepreneur and founder of [[Companies/21 Agency\|21 Agency]], a marketing and talent agency. He holds 33% of [[Companies/DND S.r.l.\|DND S.r.l.]] ([[Venues/Space Patty\|Space Patty]]) according to the registry.
+
 Young founder of [[Companies/21 Agency\|21 Agency]] (marketing/talent agency).
 
 ## Business (registry + [[People/Charlotte Matteini\|Charlotte Matteini]])

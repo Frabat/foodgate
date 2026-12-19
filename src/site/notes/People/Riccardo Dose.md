@@ -4,6 +4,11 @@
 
 # Riccardo Dose
 
+![riccardo-dose.jpg\|200](/img/user/Assets/people/riccardo-dose.jpg)
+
+## Bio
+Italian YouTuber and entrepreneur, and director of [[Companies/DND S.r.l.\|DND S.r.l.]] through his production company [[Companies/Dose S.r.l.\|Dose S.r.l.]]. He co-founded [[Venues/Space Patty\|Space Patty]] with [[People/Dadda\|Dadda]], and his ties to [[Companies/21 Agency\|21 Agency]] became one of the saga's main threads.
+
 YouTuber, co-founder of [[Venues/Space Patty\|Space Patty]] with [[People/Dadda\|Dadda]].
 
 ## Business
