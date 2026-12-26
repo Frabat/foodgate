@@ -8,7 +8,7 @@ Società dietro [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] / [[People/Vit
 
 ## Dati del registro
 - **Sede legale:** Via Carlo Torre 29, Milano. Costituita l'1 ott 2024, attività dall'11 ott 2024.
-- **Soci:** Vito Plescia 90% · Filippo Leonardo Plescia 10%. Amministratore: Filippo Leonardo Plescia.
+- **Soci:** Vito Plescia 90% · Filippo Leonardo Plescia 10%. Amministratore: Filippo Leonardo Plescia → [[People/Filippo Plescia\|Filippo Plescia]], figlio di Gucci (video 36).
   - I dati anagrafici di Vito Plescia risultanti dal registro (25/05/1975, Piana degli Albanesi) corrispondono a quanto le trascrizioni dicono su **Vittorio Gucci** → molto probabilmente il suo nome anagrafico.
 - **Attività principale: campagne di marketing (ATECO 73.11.02)** — non ristorazione. Secondaria: catering mobile (da giu 2026).
 - **Sedi operative:**

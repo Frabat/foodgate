@@ -15,3 +15,11 @@ Agenzia di marketing e talent specializzata in video verticali, fondata da [[Peo
 
 ## Perché è rilevante
 I clienti hanno pubblicato recensioni positive non dichiarate come tali su [[Venues/Space Patty\|Space Patty]], di cui Zappella è co-proprietario → [[Topics/21 Agency conflict of interest\|Conflitto di interessi di 21 Agency]], [[Topics/Undisclosed advertising\|Pubblicità non dichiarata]]. Ha inoltre gestito il lancio di [[Venues/UFO Burger\|UFO Burger]].
+
+## Altri legami citati
+- Il buttafuori [[People/Bob\|Bob]] avrebbe detto a [[People/Dennix\|Dennix]] di lavorare per 21 Agency, prima a [[Venues/Space Patty\|Space Patty]] e poi come guardia del corpo di [[People/Vittorio Gucci\|Vittorio Gucci]] (affermazione, video 36).
+- Dennix sostiene che Gucci, [[People/Pawi\|Pawi]], Space Patty e il ramen Shifu siano "nella stessa agenzia" (video 36): è 21 Agency (fonte: utente).
+
+## Metodo e altri clienti (fonte: utente)
+- Segue anche [[People/Mattia Berveglieri\|Mattia Berveglieri]], fuori dal food (brand di abbigliamento).
+- Schema ricorrente tra i clienti: comunicazione aggressiva, callout aggressivi verso altri creator, brand personale del volto spinto molto sui suoi canali.

@@ -11,3 +11,5 @@
 **Difesa (Dose, video 27):** non era nascosto — Zappella era seguito su IG come fondatore; registro pubblico.
 
 **Altri filoni:** il 40% di 21 Agency affermato da Dose non sarebbe mai stato formalizzato; agenzia = partita IVA personale → società di Dubai (feb. 2026). Indagine di [[People/Charlotte Matteini\|Charlotte Matteini]] (video 18, 19, 24). Possibile profilo di concorrenza sleale (video 18).
+
+**Nuovo elemento (video 36, affermazione):** secondo [[People/Dennix\|Dennix]], il buttafuori di Space Patty [[People/Bob\|Bob]] gli ha detto di lavorare per 21 Agency e di essere poi passato a fare la guardia del corpo di Gucci.

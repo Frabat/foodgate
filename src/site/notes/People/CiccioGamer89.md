@@ -23,3 +23,6 @@ Mirko Alessandrini, uno dei più longevi YouTuber di gaming italiani (dall'inizi
 - Ha ospitato [[People/Riccardo Dose\|Riccardo Dose]] e [[People/Dadda\|Dadda]] al ristorante (video 11).
 - A maggio 2026 da [[People/Senza Luci\|Senza Luci]]: ha ammesso che i primi panini erano scadenti, dando la colpa a un'agenzia food milanese che dice di aver licenziato (video 34).
 - Il fratello [[People/Joker\|Joker]] ha promosso il ristorante senza dichiarare la pubblicità (video 34) → [[Topics/Undisclosed advertising\|Pubblicità non dichiarata]].
+- Apr 2026: va da [[People/Vittorio Gucci\|Vittorio Gucci]] con la compagna [[People/Veronica Lauretti\|Veronica Lauretti]], paga e lo elogia (video 38); il giorno dopo Gucci si scusa su TikTok (video 34).
+- 30 nov 2026: visita "gifted" il secondo locale di Gucci; "miglior smash di Milano" (video 39).
+- 12 dic 2026: apre il secondo [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] a Milano, Via Federico Confalonieri 15 (Garibaldi/Isola); presenti Gucci e [[People/GrenBaud\|GrenBaud]]; prezzi +1 € rispetto a Roma (video 35). Dic 2026: panettoni su TikTok Shop.

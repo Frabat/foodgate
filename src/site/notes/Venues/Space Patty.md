@@ -16,4 +16,6 @@ Fast food di burger a forma di UFO di [[People/Riccardo Dose\|Riccardo Dose]] e 
 - Il sito mostrava recensioni di piattaforme di consegna prima che il delivery fosse attivo; poche recensioni Google, alcune antecedenti all'apertura (video 18, 24) → [[Topics/Fake reviews\|Recensioni false]].
 - Video dei nugget di pollo crudo (video 25). Vandalismo segnalato (video 21).
 - 2° posto nel test alla cieca di [[People/Senza Luci\|Senza Luci]] (video 32).
+- [[People/Dennix\|Dennix]]: "La falsità di Space Patty" (sala vuota dietro vetri a specchio) e accusa il buttafuori [[People/Bob\|Bob]] di averlo preso per il collo da minorenne; Bob avrebbe poi detto di lavorare per [[Companies/21 Agency\|21 Agency]] (affermazione, video 36).
+- [[People/CiccioGamer89\|CiccioGamer89]] critica il vanto di "non fare fix" ai panini (video 35).
 - Vedi anche [[Venues/UFO Burger\|UFO Burger]].

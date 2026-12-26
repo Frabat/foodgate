@@ -4,7 +4,7 @@
 
 # Norimburger — Quaderno sul Food Gate
 
-Quaderno di ricerca sulla vicenda dei food influencer italiani del 2025–2026, costruito a partire da 34 video (playlist YouTube "Norimburger"), dalle relative trascrizioni e da visure camerali ufficiali.
+Quaderno di ricerca sulla vicenda dei food influencer italiani del 2025–2026, costruito a partire da 39 video (playlist YouTube "Norimburger"), dalle relative trascrizioni e da visure camerali ufficiali.
 
 ## Da dove iniziare
 - [[Topics/Food Gate\|Food Gate]] — panoramica dei filoni
@@ -20,7 +20,7 @@ Quaderno di ricerca sulla vicenda dei food influencer italiani del 2025–2026, 
 [[Companies/Ciccio Gamer Food S.r.l.\|Ciccio Gamer Food S.r.l.]] · [[Companies/Star Kitchen S.r.l.\|Star Kitchen S.r.l.]] · [[Companies/In-Sane S.r.l.\|In-Sane S.r.l.]] · [[Companies/Kuiri S.r.l.\|Kuiri S.r.l.]] · [[Companies/IDNTT SA\|IDNTT SA]] · [[Companies/Cicciogamer89 S.r.l.s.\|Cicciogamer89 S.r.l.s.]] · [[Companies/DND S.r.l.\|DND S.r.l.]] · [[Companies/Dose S.r.l.\|Dose S.r.l.]] · [[Companies/10 S.r.l.\|10 S.r.l.]] · [[Companies/V.G. Food Image S.r.l.\|V.G. Food Image S.r.l.]] · [[Companies/21 Agency\|21 Agency]]
 
 ## Persone principali
-[[People/CiccioGamer89\|CiccioGamer89]] · [[People/Giulia Crossbow\|Giulia Crossbow]] · [[People/Franchino Er Criminale\|Franchino Er Criminale]] · [[People/Riccardo Dose\|Riccardo Dose]] · [[People/Dadda\|Dadda]] · [[People/Nicolas Zappella\|Nicolas Zappella]] · [[People/Vittorio Gucci\|Vittorio Gucci]] · [[People/Habibi\|Habibi]] · [[People/Secondo Luca\|Secondo Luca]] · [[People/Charlotte Matteini\|Charlotte Matteini]] · [[People/Marco Gentile\|Marco Gentile]]
+[[People/CiccioGamer89\|CiccioGamer89]] · [[People/Giulia Crossbow\|Giulia Crossbow]] · [[People/Franchino Er Criminale\|Franchino Er Criminale]] · [[People/Riccardo Dose\|Riccardo Dose]] · [[People/Dadda\|Dadda]] · [[People/Nicolas Zappella\|Nicolas Zappella]] · [[People/Vittorio Gucci\|Vittorio Gucci]] · [[People/Habibi\|Habibi]] · [[People/Secondo Luca\|Secondo Luca]] · [[People/Charlotte Matteini\|Charlotte Matteini]] · [[People/Marco Gentile\|Marco Gentile]] · [[People/Dennix\|Dennix]] · [[People/Mattia Berveglieri\|Mattia Berveglieri]]
 
 ## Locali
 [[Venues/I Burger di CiccioGamer89\|I Burger di CiccioGamer89]] · [[Venues/Space Patty\|Space Patty]] · [[Venues/Il Panino Perfetto\|Il Panino Perfetto]] · [[Venues/Habibi restaurant\|Habibi restaurant]] · [[Venues/Franchino's trattoria\|Franchino's trattoria]] · [[Venues/Il Tubo\|Il Tubo]]
@@ -62,8 +62,14 @@ Quaderno di ricerca sulla vicenda dei food influencer italiani del 2025–2026, 
 | 32 | [[Videos/32 - PROVIAMO in STUDIO TUTTI i PANINI del FOOD GATE! ft. @ilMasseo\|PROVIAMO in STUDIO TUTTI i PANINI del FOOD GATE! ft. @ilMass]] | [[People/Senza Luci\|Senza Luci]] |
 | 33 | [[Videos/33 - ANDIAMO da HABIBI per un CONFRONTO FACCIA a FACCIA! la confessione\|ANDIAMO da HABIBI per un CONFRONTO FACCIA a FACCIA! la confe]] | [[People/Senza Luci\|Senza Luci]] |
 | 34 | [[Videos/34 - La folle spirale dei food influencer italiani\|La folle spirale dei food influencer italiani]] | [[People/Robugin\|Robugin]] |
+| 35 | [[Videos/35 - Vittorio Gucci TORNA DA CICCIOGAMER a Milano UN NUOVO DELIRIO DI ONNIPOTENZA\|Vittorio Gucci TORNA DA CICCIOGAMER a Milano UN NUOVO DELIRIO]] | [[People/DBG Lelex\|DBG Lelex]] |
+| 36 | [[Videos/36 - Ragazzo CENSURATO da Vittorio Gucci OSPITE PER RACCONTARE RETROSCENA INQUIETANTI dopo IL S\|Ragazzo CENSURATO da Vittorio Gucci OSPITE PER RACCONTARE RE]] | [[People/DBG Lelex\|DBG Lelex]] |
+| 37 | [[Videos/37 - Secondo Luca AMMETTE TUTTO su Vittorio Gucci Io e Franchino AVEVAMO RAGIONE!\|Secondo Luca AMMETTE TUTTO su Vittorio Gucci Io e Franchino A]] | [[People/DBG Lelex\|DBG Lelex]] |
+| 38 | [[Videos/38 - IL PANINO PERFETTO DI Vittorio Gucci è una M\|IL PANINO PERFETTO DI Vittorio Gucci è una M]] | [[People/CiccioGamer89\|CiccioGamer89]] |
+| 39 | [[Videos/39 - Ho provato il nuovo locale di Vittorio Gucci a Milano Vi dico la verità!\|Ho provato il nuovo locale di Vittorio Gucci a Milano Vi dic]] | [[People/CiccioGamer89\|CiccioGamer89]] |
+| 40 | [[Videos/40 - L'Ipocrisia di Vittorio Gucci Confronto Faccia a Faccia!\|L'Ipocrisia di Vittorio Gucci: Confronto Faccia a Faccia!]] | [[People/Dennix\|Dennix]] |
 
-Il video 35 della playlist è privato (nessuna trascrizione).
+I video 35–39 sono stati aggiunti dopo la playlist originale (caricati tra apr e dic 2026).
 
 ## Convenzioni
 - **Affermazioni e fatti:** le dichiarazioni tratte dai video sono affermazioni attribuite; `verified: registry` nel frontmatter = confermato da una visura.

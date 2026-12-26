@@ -15,3 +15,5 @@ Luca De Martino, chef/consulente/creator; attività [[Venues/Pro Kitchen\|Pro Ki
 - Collaborazioni con [[People/Vittorio Gucci\|Vittorio Gucci]] ([[Venues/Melo Rosso\|Melo Rosso]], Ayo Tacos, masterclass Rio Mare/Metro) — accusato di contenuti non dichiarati/a pagamento.
 - Nega di far parte di [[Companies/21 Agency\|21 Agency]].
 - Faida con [[People/Franchino Er Criminale\|Franchino Er Criminale]] / [[People/DBG Lelex\|DBG Lelex]] → [[Topics/Secondo Luca vs Franchino\|Secondo Luca contro Franchino]].
+- Feb 2026: video con Gucci al [[Venues/Melo Rosso\|Melo Rosso]], criticato da [[People/DBG Lelex\|DBG Lelex]] e Franchino; poi rottura con Gucci. Dic 2026, dal nuovo canale: Gucci lo "perculava", prodotti "dei sacchetti dell'Esselunga"; promette la verità su "quel giorno" (affermazione, video 37).
+- Ospita [[People/Dennix\|Dennix]] in live dopo il suo video su Gucci (video 36).
